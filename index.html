@@ -36,6 +36,9 @@ a{color:inherit}
 .col{padding:clamp(22px,3.5vw,44px) clamp(18px,4vw,48px)}
 .en{border-right:1px solid var(--line)}
 .lab{font-size:13px;font-weight:500;color:var(--mute);margin:0 0 12px}
+.thread{display:flex;flex-wrap:wrap;gap:2px 8px;align-items:baseline;font-size:13px;font-weight:500;color:var(--ind);margin:-6px 0 14px}
+.thread a{color:inherit}
+.thread rt{color:inherit;opacity:.7}
 h2{font:600 clamp(28px,3.3vw,38px)/1.1 Spectral,Georgia,serif;margin:0 0 6px;text-wrap:balance}
 .ja h2{font:600 clamp(24px,2.6vw,30px)/1.5 'Shippori Mincho',serif}
 .by{color:var(--mute);margin:0 0 22px}
@@ -117,6 +120,15 @@ const bind='<div class="bind" aria-hidden="true">'+'<i></i>'.repeat(6)+'</div>';
 let furi=true;try{furi=localStorage.getItem('mp-furi')!=='off'}catch(e){}
 let entries=[];
 
+const thread=t=>{
+  if(!t||!t.name)return'';
+  const pos=t.n?`${+t.n||''}${t.of?` of ${+t.of||''}`:''}`:'';
+  const ok=/^\d{4}-\d{2}-\d{2}$/.test(t.prev||'');
+  const pd=ok?day(t.prev):null;
+  const prev=ok?`<a href="#d-${t.prev}">← ${pd.getDate()} ${MON[pd.getMonth()].slice(0,3)}</a>`:'';
+  return`<p class="thread"><span>Thread: ${ruby(t.name)}</span>${pos?`<span>${pos}</span>`:''}${prev}</p>`;
+};
+
 const enHtml=e=>{
   if(!e)return'';
   const src=e.source?` · ${esc(e.source)}`:'';
@@ -124,7 +136,7 @@ const enHtml=e=>{
   const by=[e.author,e.year].filter(Boolean).map(esc).join(', ')+(e.part?` · Part ${esc(e.part)}`:'');
   const body=Array.isArray(e.text)&&e.text.length?`<div class="poem">${e.text.map(s=>`<p>${esc(s)}</p>`).join('')}</div>`:(e.quote?`<blockquote class="pull">${esc(e.quote)}</blockquote>`:'');
   const go=e.url?`<a class="go" href="${url(e.url)}">${e.text?'Source':'Read the poem'} on ${esc(e.source||'the web')} →</a>`:'';
-  return`<p class="lab">English · Poem${src}</p><h2>${esc(e.title)}</h2><p class="by">${by}</p>${body}${e.note?`<p class="note">${esc(e.note)}</p>`:''}${go}`;
+  return`<p class="lab">English · Poem${src}</p>${thread(e.thread)}<h2>${esc(e.title)}</h2><p class="by">${by}</p>${body}${e.note?`<p class="note">${esc(e.note)}</p>`:''}${go}`;
 };
 
 const jaHtml=j=>{
@@ -135,7 +147,7 @@ const jaHtml=j=>{
   const [jpName,roman]=String(j.author||'').split(' · ');
   if(!news){
     const meta=[roman||plain(jpName),j.year].filter(Boolean).map(esc).join(', ');
-    return`<p class="lab">日本語 · 詩${meta?` · ${meta}`:''}${src}</p><h2 class="sr">${esc(plain(j.title))}</h2>
+    return`<p class="lab">日本語 · 詩${meta?` · ${meta}`:''}${src}</p>${thread(j.thread)}<h2 class="sr">${esc(plain(j.title))}</h2>
     <div class="tatewrap" lang="ja">${j.title?`<p class="mae">${gloss(j.title,j.vocab)}</p>`:'<span></span>'}<div class="tate">${lines}</div>${jpName?`<p class="sig">${ruby(jpName)}</p>`:'<span></span>'}</div>
     ${jaTail(j,false)}`;
   }
