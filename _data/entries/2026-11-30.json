@@ -15,19 +15,29 @@
  },
  "ja": {
   "type": "poem",
-  "title": "{一握|いちあく}の{砂|すな}",
+  "title": "[[{一握|いちあく}|0]]の[[{砂|すな}|1]]",
   "author": "{石川|いしかわ}{啄木|たくぼく} · Ishikawa Takuboku",
   "year": "1910",
   "source": "National Diet Library (1910 first edition)",
   "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000000503022",
   "lines": [
-   "[[はたらけど|0]]",
-   "[[はたらけど|0]][[{猶|なお}|1]][[わが|2]][[{生活|くらし}|3]][[{楽|らく}|4]]にならざり",
-   "[[ぢつと|5]][[{手|て}|6]]を[[{見|み}る|7]]"
+   "[[はたらけど|2]]",
+   "[[はたらけど|2]][[{猶|なお}|3]][[わが|4]][[{生活|くらし}|5]][[{楽|らく}|6]]にならざり",
+   "[[ぢつと|7]][[{手|て}|8]]を[[{見|み}る|9]]"
   ],
   "translation": "I work and work, / and still my life gets no easier. / I stare at my hands.",
   "grammar": "Two old endings to know. 〜ど means \"even though\" (modern 〜ても), so はたらけど はたらけど ≈ {働|はたら}いても{働|はたら}いても. 〜ざり is a negative (modern 〜ない), so {楽|らく}にならざり ≈ {楽|らく}にならない. ぢつと is the old spelling of じっと.",
   "vocab": [
+   {
+    "w": "一握",
+    "r": "いちあく",
+    "m": "a handful (literally \"one grasp\")"
+   },
+   {
+    "w": "砂",
+    "r": "すな",
+    "m": "sand"
+   },
    {
     "w": "はたらく",
     "r": "はたらく",

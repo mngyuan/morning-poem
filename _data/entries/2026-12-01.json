@@ -15,19 +15,24 @@
  },
  "ja": {
   "type": "poem",
-  "title": "{寒山落木|かんざんらくぼく}",
+  "title": "[[{寒山落木|かんざんらくぼく}|0]]",
   "author": "{正岡|まさおか}{子規|しき} · Masaoka Shiki",
   "year": "1892",
   "source": "Aozora Bunko (Kanzan Rakuboku, vol. 1)",
   "url": "https://www.aozora.gr.jp/cards/000305/card1896.html",
   "lines": [
-   "[[{誰|だれ}か|0]][[ある|1]]",
-   "[[{初雪|はつゆき}|2]]の[[{深|ふか}さ|3]]",
-   "[[{見|み}て|4]][[{參|まい}れ|5]]"
+   "[[{誰|だれ}か|1]][[ある|2]]",
+   "[[{初雪|はつゆき}|3]]の[[{深|ふか}さ|4]]",
+   "[[{見|み}て|5]][[{參|まい}れ|6]]"
   ],
   "translation": "Is anyone there? / Go and see how deep / the first snow is.",
   "grammar": "{誰|だれ}かある is an old way of calling for a servant, \"Is anyone there?\" (modern {誰|だれ}かいないか). {參|まい}れ is the command form of {参|まい}る, a humble verb for \"go\", and {參|さん} is the old form of the kanji {参|さん}. So {見|み}て{參|まい}れ means about the same as {見|み}てきなさい, \"go and look\".",
   "vocab": [
+   {
+    "w": "寒山落木",
+    "r": "かんざんらくぼく",
+    "m": "Kanzan Rakuboku, Shiki's own haiku notebooks; literally \"cold mountain, fallen trees\""
+   },
    {
     "w": "誰か",
     "r": "だれか",

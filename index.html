@@ -45,7 +45,10 @@ h2{font:600 clamp(28px,3.3vw,38px)/1.1 Spectral,Georgia,serif;margin:0 0 6px;tex
 .note{max-width:62ch;margin:0 0 22px}
 .go{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:500;font-size:15px}
 .go:focus-visible,button:focus-visible,summary:focus-visible,.arch a:focus-visible{outline:3px solid var(--ind);outline-offset:3px}
-.tatewrap{display:flex;justify-content:center;padding:8px 0 26px}
+.tatewrap{display:flex;flex-direction:row-reverse;justify-content:space-between;align-items:stretch;gap:14px;padding:6px 2px 28px;margin:0 0 4px}
+.mae{writing-mode:vertical-rl;align-self:flex-start;font:500 17px/1.9 'Shippori Mincho',serif;letter-spacing:.14em;margin:0}
+.sig{writing-mode:vertical-rl;align-self:flex-end;font:500 16px/1.9 'Shippori Mincho',serif;letter-spacing:.22em;margin:0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .tate{writing-mode:vertical-rl;font:600 clamp(25px,2.7vw,31px)/2.1 'Shippori Mincho',serif;letter-spacing:.1em;margin:0}
 .tate p{margin:0}
 .tate p+p{margin-right:.15em}
@@ -86,7 +89,7 @@ td.r{color:var(--mute);white-space:nowrap}
 .foot{color:var(--mute);font-size:13px;text-align:center;padding:0 16px 40px}
 .empty{padding:48px clamp(18px,4vw,48px);color:var(--mute)}
 @media(max-width:760px){.body{grid-template-columns:minmax(0,1fr)}.en{border-right:0;border-bottom:1px solid var(--line)}}
-@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:5.5em;margin-inline-start:-6em;font:500 12px 'Zen Kaku Gothic New';color:var(--mute)}.kind{margin-left:0}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:88px;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:80px;margin-inline-start:-88px;font:500 12px/2 'Zen Kaku Gothic New',sans-serif;color:var(--mute)}.kind{margin-left:0}}
 @media(prefers-reduced-motion:no-preference){.sheet{animation:drop .5s ease-out both}@keyframes drop{from{transform:translateY(-10px);opacity:0}}}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
 <body>
@@ -128,11 +131,22 @@ const jaHtml=j=>{
   if(!j)return'';
   const src=j.source?` · ${esc(j.source)}`:'';
   const news=j.type==='news';
-  const text=news?`<div class="yoko" lang="ja">${(j.lines||[]).map(l=>`<p>${gloss(l,j.vocab)}</p>`).join('')}</div>`:`<div class="tatewrap"><div class="tate" lang="ja">${(j.lines||[]).map(l=>`<p>${gloss(l,j.vocab)}</p>`).join('')}</div></div>`;
+  const lines=(j.lines||[]).map(l=>`<p>${gloss(l,j.vocab)}</p>`).join('');
+  const [jpName,roman]=String(j.author||'').split(' · ');
+  if(!news){
+    const meta=[roman||plain(jpName),j.year].filter(Boolean).map(esc).join(', ');
+    return`<p class="lab">日本語 · 詩${meta?` · ${meta}`:''}${src}</p><h2 class="sr">${esc(plain(j.title))}</h2>
+    <div class="tatewrap" lang="ja">${j.title?`<p class="mae">${gloss(j.title,j.vocab)}</p>`:'<span></span>'}<div class="tate">${lines}</div>${jpName?`<p class="sig">${ruby(jpName)}</p>`:'<span></span>'}</div>
+    ${jaTail(j,false)}`;
+  }
+  const text=`<div class="yoko" lang="ja">${lines}</div>`;
   const by=[j.author,j.year].filter(Boolean).map(ruby).join(', ');
+  return`<p class="lab">日本語 · ニュース${src}</p><h2 lang="ja">${ruby(j.title)}</h2><p class="by">${by}</p>${text}${jaTail(j,true)}`;
+};
+
+const jaTail=(j,news)=>{
   const voc=(j.vocab||[]).length?`<table class="stack"><thead><tr><th>Word</th><th>Reading</th><th>Meaning</th></tr></thead><tbody>${j.vocab.map(v=>`<tr><td class="w" lang="ja">${esc(v.w)}</td><td class="r" lang="ja">${esc(v.r)}</td><td>${ruby(v.m)}</td></tr>`).join('')}</tbody></table>`:'';
-  return`<p class="lab">日本語 · ${news?'ニュース':'詩'}${src}</p><h2 lang="ja">${ruby(j.title)}</h2><p class="by">${by}</p>${text}
-  <div class="tools"><button type="button" id="furi" aria-pressed="${furi}">Furigana ${furi?'on':'off'}</button></div>
+  return`<div class="tools"><button type="button" id="furi" aria-pressed="${furi}">Furigana ${furi?'on':'off'}</button></div>
   ${j.translation?`<details class="tr"><summary>Show translation</summary><p>${esc(j.translation).replace(/ \/ /g,'\n')}</p></details>`:''}
   ${j.grammar?`<p class="gram" lang="ja">${ruby(j.grammar)}</p>`:''}${voc}${j.note?`<p class="note">${ruby(j.note)}</p>`:''}
   ${j.url?`<a class="go" href="${url(j.url)}">${news?'Read on':'Source:'} ${esc(j.source||'the web')} →</a>`:''}`;
@@ -148,7 +162,7 @@ const show=el=>{
   const r=el.getBoundingClientRect(),t=tip.getBoundingClientRect(),vw=innerWidth,vh=innerHeight;
   let x,y;
   const below=()=>{x=r.left+r.width/2-t.width/2;y=r.bottom+8;if(y+t.height>vh-8)y=r.top-t.height-8};
-  if(el.closest('.tate')){
+  if(el.closest('.tatewrap')){
     y=r.top+r.height/2-t.height/2;
     if(r.left-t.width-10>=8)x=r.left-t.width-10;
     else if(r.right+10+t.width<=vw-8)x=r.right+10;
