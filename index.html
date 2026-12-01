@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morning Poem</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;800&family=Spectral:ital,wght@0,400;0,600;1,400&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet and unhurried, a small morning ritual
+   IDEA: a Japanese tear-off daily calendar (日めくり), one sheet per morning, older sheets kept below
+   PICTURE: today's sheet: punched vermilion binding strip, huge date numeral, the Japanese poem set vertically in mincho
+   COLOUR and TYPE: paper white on cool grey, sumi ink, hanko vermilion, indigo support; Shippori Mincho, Spectral, Zen Kaku Gothic New
+   LAYOUT: one sheet at the top, English left and Japanese right, stacking under 760px; past sheets as a list underneath */
+:root{color-scheme:light dark;
+--bg:light-dark(#e4e6ea,#0f1114);--paper:light-dark(#fff,#1a1d22);--ink:light-dark(#16171a,#ecebe6);
+--mute:light-dark(#5b5f67,#a2a6ae);--line:light-dark(#dfe1e5,#2b2f37);--red:light-dark(#d4361e,#ff6b4f);
+--ind:light-dark(#21416d,#a3bde3);--tint:light-dark(#f2f4f8,#20242b);--rt:light-dark(#b0391f,#ffad99)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Zen Kaku Gothic New',system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,4vw,56px) max(4vw,12px)}
+a{color:inherit}
+.sheet{background:var(--paper);max-width:1120px;margin:0 auto;border-radius:6px;box-shadow:0 1px 0 var(--line),0 24px 48px -28px rgb(0 0 0/.4);overflow:hidden}
+.bind{height:30px;background:var(--red);display:flex;justify-content:space-evenly;align-items:center}
+.bind i{width:11px;height:11px;border-radius:50%;background:var(--bg);box-shadow:inset 0 1px 2px rgb(0 0 0/.35)}
+.head{display:flex;flex-wrap:wrap;align-items:flex-end;gap:8px 22px;padding:22px clamp(18px,4vw,48px) 20px;border-bottom:1px solid var(--line)}
+.num{font:800 clamp(92px,15vw,164px)/.78 'Shippori Mincho',serif;letter-spacing:-.02em}
+.num.sun{color:var(--red)}
+.dl{display:grid;gap:2px;padding-bottom:4px}
+.dl b{font-size:20px;font-weight:700}
+.dl span{color:var(--mute);font-size:15px}
+.kind{margin-left:auto;align-self:flex-start;font-size:13px;font-weight:500;color:var(--red);border:1.5px solid var(--red);border-radius:4px;padding:3px 9px;transform:rotate(-4deg)}
+.body{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}
+.col{padding:clamp(22px,3.5vw,44px) clamp(18px,4vw,48px)}
+.en{border-right:1px solid var(--line)}
+.lab{font-size:13px;font-weight:500;color:var(--mute);margin:0 0 12px}
+h2{font:600 clamp(28px,3.3vw,38px)/1.1 Spectral,Georgia,serif;margin:0 0 6px;text-wrap:balance}
+.ja h2{font:600 clamp(24px,2.6vw,30px)/1.5 'Shippori Mincho',serif}
+.by{color:var(--mute);margin:0 0 22px}
+.pull{font:italic 400 clamp(20px,2vw,23px)/1.45 Spectral,Georgia,serif;border-left:3px solid var(--red);padding:2px 0 2px 18px;margin:0 0 22px}
+.poem{font:400 18px/1.65 Spectral,Georgia,serif;margin:0 0 22px}
+.poem p{margin:0 0 1.1em;white-space:pre-line}
+.note{max-width:62ch;margin:0 0 22px}
+.go{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:500;font-size:15px}
+.go:focus-visible,button:focus-visible,summary:focus-visible,.arch a:focus-visible{outline:3px solid var(--ind);outline-offset:3px}
+.tatewrap{display:flex;justify-content:center;padding:8px 0 26px}
+.tate{writing-mode:vertical-rl;font:600 clamp(25px,2.7vw,31px)/2.1 'Shippori Mincho',serif;letter-spacing:.1em;margin:0}
+.tate p{margin:0}
+.tate p+p{margin-right:.15em}
+.yoko{font:500 21px/2.15 'Shippori Mincho',serif;margin:0 0 22px}
+.yoko p{margin:0 0 .6em}
+rt{font:500 .46em 'Zen Kaku Gothic New',sans-serif;color:var(--rt);letter-spacing:0}
+.nofuri rt{visibility:hidden}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px}
+button{font:500 15px 'Zen Kaku Gothic New',sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{border-color:var(--ind);color:var(--ind)}
+details.tr{border:1.5px solid var(--line);border-radius:8px;margin:0 0 18px}
+details.tr summary{min-height:44px;display:flex;align-items:center;padding:0 16px;cursor:pointer;font-weight:500}
+details.tr p{margin:0;padding:0 16px 14px;font:italic 19px/1.55 Spectral,Georgia,serif;white-space:pre-line}
+.gram{background:var(--tint);border-left:3px solid var(--ind);padding:12px 16px;margin:0 0 20px;font-size:15px;line-height:1.9}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:0 0 22px}
+th{font-size:13px;font-weight:500;color:var(--mute);text-align:left;padding:0 12px 6px 0;border-bottom:1.5px solid var(--ink)}
+td{padding:9px 12px 9px 0;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.75}
+td.w{font:600 19px/1.4 'Shippori Mincho',serif;white-space:nowrap}
+td.r{color:var(--mute);white-space:nowrap}
+.arch{max-width:1120px;margin:0 auto}
+.arch h3{font:600 22px/1.2 Spectral,Georgia,serif;margin:0 0 14px}
+.arch ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:10px}
+.arch a{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:center;text-decoration:none;background:var(--paper);border-radius:6px;padding:12px 14px;border-top:4px solid var(--line);min-height:44px}
+.arch a[aria-current=true]{border-top-color:var(--red)}
+.arch .d{font:800 34px/1 'Shippori Mincho',serif;grid-row:span 2}
+.arch .t{font:600 16px/1.3 Spectral,Georgia,serif;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.arch .s{font-size:13px;color:var(--mute)}
+.foot{color:var(--mute);font-size:13px;text-align:center;padding:0 16px 40px}
+.empty{padding:48px clamp(18px,4vw,48px);color:var(--mute)}
+@media(max-width:760px){.body{grid-template-columns:minmax(0,1fr)}.en{border-right:0;border-bottom:1px solid var(--line)}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:5.5em;margin-inline-start:-6em;font:500 12px 'Zen Kaku Gothic New';color:var(--mute)}.kind{margin-left:0}}
+@media(prefers-reduced-motion:no-preference){.sheet{animation:drop .5s ease-out both}@keyframes drop{from{transform:translateY(-10px);opacity:0}}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
+<body>
+<main>
+<section class="band"><article class="sheet" id="sheet" aria-live="polite"><div class="bind" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="empty">Opening today's sheet…</p></article></section>
+<section class="band" style="padding-top:0"><nav class="arch" aria-label="Earlier mornings"><h3>Earlier mornings</h3><ol id="arch"></ol></nav></section>
+<p class="foot">A new sheet is added every morning at about 6:45 London time.</p>
+</main>
+<script>
+{
+const sheet=document.getElementById('sheet'),arch=document.getElementById('arch');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ruby=s=>esc(s).replace(/\{([^|{}]+)\|([^{}]+)\}/g,'<ruby>$1<rt>$2</rt></ruby>');
+const plain=s=>String(s??'').replace(/\{([^|{}]+)\|([^{}]+)\}/g,'$1');
+const url=u=>/^https?:\/\//.test(u||'')?esc(u):'#';
+const MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const WD=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],WJ='日月火水木金土';
+const day=s=>{const[y,m,d]=String(s).split('-').map(Number);return new Date(y,(m||1)-1,d||1)};
+const bind='<div class="bind" aria-hidden="true">'+'<i></i>'.repeat(6)+'</div>';
+let furi=true;try{furi=localStorage.getItem('mp-furi')!=='off'}catch(e){}
+let entries=[];
+
+const enHtml=e=>{
+  if(!e)return'';
+  const src=e.source?` · ${esc(e.source)}`:'';
+  if(e.type==='news')return`<p class="lab">English · News${src}</p><h2>${esc(e.title)}</h2><div class="note">${(e.summary||[]).map(p=>`<p>${esc(p)}</p>`).join('')}</div><a class="go" href="${url(e.url)}">Read the full story →</a>`;
+  const by=[e.author,e.year].filter(Boolean).map(esc).join(', ')+(e.part?` · Part ${esc(e.part)}`:'');
+  const body=Array.isArray(e.text)&&e.text.length?`<div class="poem">${e.text.map(s=>`<p>${esc(s)}</p>`).join('')}</div>`:(e.quote?`<blockquote class="pull">${esc(e.quote)}</blockquote>`:'');
+  const go=e.url?`<a class="go" href="${url(e.url)}">${e.text?'Source':'Read the poem'} on ${esc(e.source||'the web')} →</a>`:'';
+  return`<p class="lab">English · Poem${src}</p><h2>${esc(e.title)}</h2><p class="by">${by}</p>${body}${e.note?`<p class="note">${esc(e.note)}</p>`:''}${go}`;
+};
+
+const jaHtml=j=>{
+  if(!j)return'';
+  const src=j.source?` · ${esc(j.source)}`:'';
+  const news=j.type==='news';
+  const text=news?`<div class="yoko">${(j.lines||[]).map(l=>`<p>${ruby(l)}</p>`).join('')}</div>`:`<div class="tatewrap"><div class="tate" lang="ja">${(j.lines||[]).map(l=>`<p>${ruby(l)}</p>`).join('')}</div></div>`;
+  const by=[j.author,j.year].filter(Boolean).map(ruby).join(', ');
+  const voc=(j.vocab||[]).length?`<table class="stack"><thead><tr><th>Word</th><th>Reading</th><th>Meaning</th></tr></thead><tbody>${j.vocab.map(v=>`<tr><td class="w" lang="ja">${esc(v.w)}</td><td class="r" lang="ja">${esc(v.r)}</td><td>${ruby(v.m)}</td></tr>`).join('')}</tbody></table>`:'';
+  return`<p class="lab">日本語 · ${news?'ニュース':'詩'}${src}</p><h2 lang="ja">${ruby(j.title)}</h2><p class="by">${by}</p>${text}
+  <div class="tools"><button type="button" id="furi" aria-pressed="${furi}">Furigana ${furi?'on':'off'}</button></div>
+  ${j.translation?`<details class="tr"><summary>Show translation</summary><p>${esc(j.translation).replace(/ \/ /g,'\n')}</p></details>`:''}
+  ${j.grammar?`<p class="gram" lang="ja">${ruby(j.grammar)}</p>`:''}${voc}${j.note?`<p class="note">${ruby(j.note)}</p>`:''}
+  ${j.url?`<a class="go" href="${url(j.url)}">${news?'Read on':'Source:'} ${esc(j.source||'the web')} →</a>`:''}`;
+};
+
+const render=()=>{
+  if(!entries.length){sheet.innerHTML=bind+'<p class="empty">No sheets yet. The first one arrives tomorrow morning.</p>';arch.innerHTML='';return}
+  const id=location.hash.startsWith('#d-')?location.hash.slice(3):'';
+  const e=entries.find(x=>x.date===id)||entries[0];
+  const d=day(e.date);
+  sheet.innerHTML=`${bind}<header class="head"><div class="num${d.getDay()===0?' sun':''}">${d.getDate()}</div><div class="dl"><b>${WD[d.getDay()]}, ${MON[d.getMonth()]} ${d.getFullYear()}</b><span lang="ja">${d.getMonth()+1}月${d.getDate()}日(${WJ[d.getDay()]})</span></div><span class="kind">${e.kind==='news'?'News morning':'Poem morning'}</span></header>
+  <div class="body${furi?'':' nofuri'}" id="bodyEl"><section class="col en" lang="en">${enHtml(e.en)}</section><section class="col ja">${jaHtml(e.ja)}</section></div>`;
+  arch.innerHTML=entries.map(x=>{const xd=day(x.date);return`<li><a href="#d-${esc(x.date)}" aria-current="${x===e}"><span class="d">${xd.getDate()}</span><span class="t">${esc(x.en?.title||plain(x.ja?.title))}</span><span class="s">${MON[xd.getMonth()].slice(0,3)} ${xd.getFullYear()} · ${esc(plain(x.ja?.author||'').split(' · ')[0])}</span></a></li>`}).join('');
+  const b=document.getElementById('furi');
+  if(b)b.addEventListener('click',()=>{furi=!furi;try{localStorage.setItem('mp-furi',furi?'on':'off')}catch(err){}document.getElementById('bodyEl').classList.toggle('nofuri',!furi);b.setAttribute('aria-pressed',furi);b.textContent='Furigana '+(furi?'on':'off')});
+};
+
+window.addEventListener('hashchange',()=>{render();sheet.scrollIntoView({behavior:'smooth',block:'start'})});
+fetch('entries.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(list=>{
+  entries=(Array.isArray(list)?list:Object.values(list||{})).filter(x=>x&&x.date).sort((a,b)=>a.date<b.date?1:-1);render();
+}).catch(()=>{sheet.innerHTML=bind+'<p class="empty">Couldn\'t load the sheets just now. Try reloading the page.</p>'});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+{
+ "date": "2026-11-30",
+ "kind": "poem",
+ "en": {
+  "type": "poem",
+  "title": "Instructions on Not Giving Up",
+  "author": "Ada Limón",
+  "year": "2017",
+  "source": "Poets.org",
+  "url": "https://poets.org/poem/instructions-not-giving",
+  "text": null,
+  "part": null,
+  "quote": "a new slick leaf / unfurling like a fist to an open palm",
+  "note": "Fourteen lines, first published in the Academy of American Poets' Poem-a-Day and later collected in The Carrying. Limón studied with Sharon Olds at NYU, and you can hear it: plain speech, close attention to the body and the garden. She wrote it after a winter that wore her down. It isn't about the showy blossoms but about the stubborn green that comes back after them. A good one for the last day of November."
+ },
+ "ja": {
+  "type": "poem",
+  "title": "{一握|いちあく}の{砂|すな}",
+  "author": "{石川|いしかわ}{啄木|たくぼく} · Ishikawa Takuboku",
+  "year": "1910",
+  "source": "National Diet Library (1910 first edition)",
+  "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000000503022",
+  "lines": [
+   "はたらけど",
+   "はたらけど{猶|なお}わが{生活|くらし}{楽|らく}にならざり",
+   "ぢつと{手|て}を{見|み}る"
+  ],
+  "translation": "I work and work, / and still my life gets no easier. / I stare at my hands.",
+  "grammar": "Two old endings to know. 〜ど means \"even though\" (modern 〜ても), so はたらけど はたらけど ≈ {働|はたら}いても{働|はたら}いても. 〜ざり is a negative (modern 〜ない), so {楽|らく}にならざり ≈ {楽|らく}にならない. ぢつと is the old spelling of じっと.",
+  "vocab": [
+   {
+    "w": "はたらく",
+    "r": "はたらく",
+    "m": "to work (written {働|はたら}く today)"
+   },
+   {
+    "w": "猶",
+    "r": "なお",
+    "m": "still, even so (old spelling なほ)"
+   },
+   {
+    "w": "わが",
+    "r": "わが",
+    "m": "my (我が)"
+   },
+   {
+    "w": "生活",
+    "r": "くらし",
+    "m": "daily life, living. Takuboku's own reading; usually read せいかつ"
+   },
+   {
+    "w": "楽",
+    "r": "らく",
+    "m": "easy, comfortable. 楽になる: to get easier"
+   },
+   {
+    "w": "じっと",
+    "r": "じっと",
+    "m": "fixedly, without moving"
+   },
+   {
+    "w": "手",
+    "r": "て",
+    "m": "hand"
+   },
+   {
+    "w": "見る",
+    "r": "みる",
+    "m": "to look, to see"
+   }
+  ],
+  "note": "From Takuboku's first tanka collection. He set each tanka over three lines and wrote close to spoken Japanese, which broke with the tradition of poems about flowers and the moon. This is one of the most widely taught poems in Japan. He died in 1912, aged 26, still poor."
+ }
+}
