@@ -80,5 +80,95 @@
    }
   ],
   "note": "From Takuboku's first tanka collection. He set each tanka over three lines and wrote close to spoken Japanese, which broke with the tradition of poems about flowers and the moon. This is one of the most widely taught poems in Japan. He died in 1912, aged 26, still poor."
+ },
+ "huangli": {
+  "year": {
+   "w": "丙午年",
+   "py": "bǐngwǔnián",
+   "jp": "bing2 ng5 nin4",
+   "m": "Fire Horse year in the 60-year cycle"
+  },
+  "date": {
+   "w": "十月廿二",
+   "py": "shíyuèniànèr",
+   "jp": "sap6 jyut6 jaa6 ji6",
+   "m": "22nd day of the 10th lunar month"
+  },
+  "day": {
+   "w": "戊申日",
+   "py": "wùshēnrì",
+   "jp": "mou6 san1 jat6",
+   "m": "Earth Monkey day in the 60-day cycle"
+  },
+  "term": {
+   "w": "小雪",
+   "py": "xiǎoxuě",
+   "jp": "siu2 syut3",
+   "m": "Minor Snow, the solar term since 22 Nov"
+  },
+  "yi": [
+   {
+    "w": "祭祀",
+    "py": "jìsì",
+    "jp": "zai3 zi6",
+    "m": "making offerings to ancestors and gods"
+   },
+   {
+    "w": "沐浴",
+    "py": "mùyù",
+    "jp": "muk6 juk6",
+    "m": "bathing"
+   },
+   {
+    "w": "捕捉",
+    "py": "bǔzhuō",
+    "jp": "bou6 zuk1",
+    "m": "catching pests and animals"
+   },
+   {
+    "w": "畋獵",
+    "py": "tiánliè",
+    "jp": "tin4 lip6",
+    "m": "hunting"
+   },
+   {
+    "w": "結網",
+    "py": "jiéwǎng",
+    "jp": "git3 mong5",
+    "m": "making nets"
+   },
+   {
+    "w": "掃舍",
+    "py": "sǎoshě",
+    "jp": "sou3 se3",
+    "m": "cleaning the house"
+   }
+  ],
+  "ji": [
+   {
+    "w": "嫁娶",
+    "py": "jiàqǔ",
+    "jp": "gaa3 ceoi2",
+    "m": "weddings"
+   },
+   {
+    "w": "納采",
+    "py": "nàcǎi",
+    "jp": "naap6 coi2",
+    "m": "sending betrothal gifts"
+   },
+   {
+    "w": "訂盟",
+    "py": "dìngméng",
+    "jp": "ding6 mang4",
+    "m": "making a formal agreement or engagement"
+   },
+   {
+    "w": "安牀",
+    "py": "ānchuáng",
+    "jp": "on1 cong4",
+    "m": "setting up a bed"
+   }
+  ]
  }
 }

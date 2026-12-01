@@ -1,0 +1,4 @@
+lunar_python
+pypinyin
+pycantonese
+opencc-python-reimplemented

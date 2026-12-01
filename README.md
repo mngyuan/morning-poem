@@ -14,3 +14,8 @@ Contemporary English poems appear as a short excerpt, a note and a link to the f
 
 - `feedback.md` is read by every run before it chooses poems. Add a dated line to steer the picks.
 - An entry can carry `"thread": {"name", "n", "of", "prev"}` on `en` or `ja` when it continues a sequence from an earlier day. The page shows the thread and links back to the previous part.
+
+## On this day and 黃曆
+
+- `history`: `{"year", "text", "source", "url"}`, an on-this-day fact shown at the foot of the English column.
+- `huangli`: the output of `python3 tools/huangli.py YYYY-MM-DD` (install `tools/requirements.txt` first). The 宜/忌 terms come from lunar_python, with readings and meanings from `tools/huangli_glossary.json`.

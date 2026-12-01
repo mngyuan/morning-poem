@@ -1,5 +1,6 @@
 title: Morning Poem
 description: A poem in English and Japanese every morning.
 exclude:
+  - tools
   - feedback.md
   - README.md

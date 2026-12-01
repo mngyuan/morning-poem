@@ -65,5 +65,101 @@
    }
   ],
   "note": "From the winter of 1892 in Kanzan Rakuboku, the notebooks where Shiki copied out his haiku year by year. He plays at being a lord who calls out for someone to go and measure the first snow. Four years later, bedridden, he wrote his most famous snow haiku, about asking again and again how deep the snow was, and the same question was no longer a game."
+ },
+ "huangli": {
+  "year": {
+   "w": "丙午年",
+   "py": "bǐngwǔnián",
+   "jp": "bing2 ng5 nin4",
+   "m": "Fire Horse year in the 60-year cycle"
+  },
+  "date": {
+   "w": "十月廿三",
+   "py": "shíyuèniànsān",
+   "jp": "sap6 jyut6 jaa6 saam1",
+   "m": "23rd day of the 10th lunar month"
+  },
+  "day": {
+   "w": "己酉日",
+   "py": "jǐyǒurì",
+   "jp": "gei2 jau5 jat6",
+   "m": "Earth Rooster day in the 60-day cycle"
+  },
+  "term": {
+   "w": "小雪",
+   "py": "xiǎoxuě",
+   "jp": "siu2 syut3",
+   "m": "Minor Snow, the solar term since 22 Nov"
+  },
+  "yi": [
+   {
+    "w": "開市",
+    "py": "kāishì",
+    "jp": "hoi1 si5",
+    "m": "opening a business"
+   },
+   {
+    "w": "納財",
+    "py": "nàcái",
+    "jp": "naap6 coi4",
+    "m": "bringing in money"
+   },
+   {
+    "w": "出行",
+    "py": "chūxíng",
+    "jp": "ceot1 hang4",
+    "m": "setting out on a journey"
+   },
+   {
+    "w": "祭祀",
+    "py": "jìsì",
+    "jp": "zai3 zi6",
+    "m": "making offerings to ancestors and gods"
+   },
+   {
+    "w": "祈福",
+    "py": "qífú",
+    "jp": "kei4 fuk1",
+    "m": "praying for blessings"
+   },
+   {
+    "w": "求嗣",
+    "py": "qiúsì",
+    "jp": "kau4 zi6",
+    "m": "praying for children"
+   }
+  ],
+  "ji": [
+   {
+    "w": "移徙",
+    "py": "yíxǐ",
+    "jp": "ji4 saai2",
+    "m": "moving house"
+   },
+   {
+    "w": "入宅",
+    "py": "rùzhái",
+    "jp": "jap6 zaak6",
+    "m": "moving into a new home"
+   },
+   {
+    "w": "出火",
+    "py": "chūhuǒ",
+    "jp": "ceot1 fo2",
+    "m": "moving the household shrine out"
+   },
+   {
+    "w": "入殮",
+    "py": "rùliàn",
+    "jp": "jap6 lim5",
+    "m": "placing the dead in a coffin"
+   }
+  ]
+ },
+ "history": {
+  "year": "1955",
+  "text": "Rosa Parks refused to give up her Montgomery bus seat. Not a tired seamstress but a trained organiser: NAACP secretary since 1943, she had investigated the 1944 gang rape of Recy Taylor.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Rosa_Parks"
  }
 }
