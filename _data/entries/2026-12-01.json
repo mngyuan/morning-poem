@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-01",
+ "kind": "poem",
+ "en": {
+  "type": "poem",
+  "title": "Let Evening Come",
+  "author": "Jane Kenyon",
+  "year": "1990",
+  "source": "Poetry Foundation",
+  "url": "https://www.poetryfoundation.org/poems/46431/let-evening-come",
+  "text": null,
+  "part": null,
+  "quote": "as a woman takes up her needles",
+  "note": "Jane Kenyon wrote this at Eagle Pond Farm in New Hampshire, the old family farmhouse she shared with the poet Donald Hall, and it gave its title to her 1990 collection. It is a quiet run of invitations, letting the ordinary things of a farm at dusk each take their turn, and only near the end do you feel what else the poem is making its peace with. Kenyon died in 1995 at 47, and the poem is often read at funerals, but it is less sad than steadying. On the first day of December, with the light gone before four, it makes a good companion."
+ },
+ "ja": {
+  "type": "poem",
+  "title": "{寒山落木|かんざんらくぼく}",
+  "author": "{正岡|まさおか}{子規|しき} · Masaoka Shiki",
+  "year": "1892",
+  "source": "Aozora Bunko (Kanzan Rakuboku, vol. 1)",
+  "url": "https://www.aozora.gr.jp/cards/000305/card1896.html",
+  "lines": [
+   "[[{誰|だれ}か|0]][[ある|1]]",
+   "[[{初雪|はつゆき}|2]]の[[{深|ふか}さ|3]]",
+   "[[{見|み}て|4]][[{參|まい}れ|5]]"
+  ],
+  "translation": "Is anyone there? / Go and see how deep / the first snow is.",
+  "grammar": "{誰|だれ}かある is an old way of calling for a servant, \"Is anyone there?\" (modern {誰|だれ}かいないか). {參|まい}れ is the command form of {参|まい}る, a humble verb for \"go\", and {參|さん} is the old form of the kanji {参|さん}. So {見|み}て{參|まい}れ means about the same as {見|み}てきなさい, \"go and look\".",
+  "vocab": [
+   {
+    "w": "誰か",
+    "r": "だれか",
+    "m": "someone, anyone"
+   },
+   {
+    "w": "ある",
+    "r": "ある",
+    "m": "to be, to exist. {誰|だれ}かある: \"Is anyone there?\""
+   },
+   {
+    "w": "初雪",
+    "r": "はつゆき",
+    "m": "the first snow of the winter ({初|はつ} first + {雪|ゆき} snow)"
+   },
+   {
+    "w": "深さ",
+    "r": "ふかさ",
+    "m": "depth (from {深|ふか}い, deep)"
+   },
+   {
+    "w": "見る",
+    "r": "みる",
+    "m": "to look, to see"
+   },
+   {
+    "w": "参る",
+    "r": "まいる",
+    "m": "to go or come (humble). Written 參る in old texts"
+   }
+  ],
+  "note": "From the winter of 1892 in Kanzan Rakuboku, the notebooks where Shiki copied out his haiku year by year. He plays at being a lord who calls out for someone to go and measure the first snow. Four years later, bedridden, he wrote his most famous snow haiku, about asking again and again how deep the snow was, and the same question was no longer a game."
+ }
+}
