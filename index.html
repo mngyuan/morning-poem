@@ -65,6 +65,16 @@ th{font-size:13px;font-weight:500;color:var(--mute);text-align:left;padding:0 12
 td{padding:9px 12px 9px 0;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.75}
 td.w{font:600 19px/1.4 'Shippori Mincho',serif;white-space:nowrap}
 td.r{color:var(--mute);white-space:nowrap}
+.g{cursor:help;text-decoration:underline dotted var(--rt);text-decoration-thickness:1.5px;text-underline-offset:.3em;text-underline-position:left;border-radius:3px;outline:none;-webkit-tap-highlight-color:transparent}
+.g:hover,.g[aria-expanded=true]{background:light-dark(#fbe6e1,#3a2621)}
+.g:focus-visible{outline:2px solid var(--ind);outline-offset:2px}
+.yoko .g{text-underline-position:under}
+#tip{position:fixed;z-index:10;left:0;top:0;max-width:min(300px,calc(100vw - 16px));background:var(--ink);color:var(--paper);border-radius:8px;padding:10px 14px;font-size:15px;line-height:1.5;box-shadow:0 12px 30px -12px rgb(0 0 0/.55);pointer-events:none}
+#tip[hidden]{display:none}
+#tip b{font:600 21px/1.3 'Shippori Mincho',serif;margin-right:10px}
+#tip span{opacity:.75}
+#tip p{margin:4px 0 0}
+#tip rt{color:inherit;opacity:.7}
 .arch{max-width:1120px;margin:0 auto}
 .arch h3{font:600 22px/1.2 Spectral,Georgia,serif;margin:0 0 14px}
 .arch ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:10px}
@@ -89,8 +99,13 @@ td.r{color:var(--mute);white-space:nowrap}
 {
 const sheet=document.getElementById('sheet'),arch=document.getElementById('arch');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const ruby=s=>esc(s).replace(/\{([^|{}]+)\|([^{}]+)\}/g,'<ruby>$1<rt>$2</rt></ruby>');
-const plain=s=>String(s??'').replace(/\{([^|{}]+)\|([^{}]+)\}/g,'$1');
+const GL=/\[\[(.+?)\|(\d+)\]\]/g;
+const rb=h=>h.replace(/\{([^|{}]+)\|([^{}]+)\}/g,'<ruby>$1<rt>$2</rt></ruby>');
+const ruby=s=>rb(esc(s).replace(GL,'$1'));
+const gloss=(s,voc)=>rb(esc(s).replace(GL,(m,t,i)=>voc&&voc[+i]?`<span class="g" tabindex="0" role="button" aria-expanded="false" data-v="${+i}">${t}</span>`:t));
+const plain=s=>String(s??'').replace(GL,'$1').replace(/\{([^|{}]+)\|([^{}]+)\}/g,'$1');
+let curVoc=[],open=null,lastPT='mouse';
+const tip=document.createElement('div');tip.id='tip';tip.setAttribute('role','tooltip');tip.hidden=true;document.body.append(tip);
 const url=u=>/^https?:\/\//.test(u||'')?esc(u):'#';
 const MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
 const WD=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],WJ='日月火水木金土';
@@ -113,7 +128,7 @@ const jaHtml=j=>{
   if(!j)return'';
   const src=j.source?` · ${esc(j.source)}`:'';
   const news=j.type==='news';
-  const text=news?`<div class="yoko">${(j.lines||[]).map(l=>`<p>${ruby(l)}</p>`).join('')}</div>`:`<div class="tatewrap"><div class="tate" lang="ja">${(j.lines||[]).map(l=>`<p>${ruby(l)}</p>`).join('')}</div></div>`;
+  const text=news?`<div class="yoko" lang="ja">${(j.lines||[]).map(l=>`<p>${gloss(l,j.vocab)}</p>`).join('')}</div>`:`<div class="tatewrap"><div class="tate" lang="ja">${(j.lines||[]).map(l=>`<p>${gloss(l,j.vocab)}</p>`).join('')}</div></div>`;
   const by=[j.author,j.year].filter(Boolean).map(ruby).join(', ');
   const voc=(j.vocab||[]).length?`<table class="stack"><thead><tr><th>Word</th><th>Reading</th><th>Meaning</th></tr></thead><tbody>${j.vocab.map(v=>`<tr><td class="w" lang="ja">${esc(v.w)}</td><td class="r" lang="ja">${esc(v.r)}</td><td>${ruby(v.m)}</td></tr>`).join('')}</tbody></table>`:'';
   return`<p class="lab">日本語 · ${news?'ニュース':'詩'}${src}</p><h2 lang="ja">${ruby(j.title)}</h2><p class="by">${by}</p>${text}
@@ -123,10 +138,41 @@ const jaHtml=j=>{
   ${j.url?`<a class="go" href="${url(j.url)}">${news?'Read on':'Source:'} ${esc(j.source||'the web')} →</a>`:''}`;
 };
 
+const hide=()=>{if(open)open.setAttribute('aria-expanded','false');open=null;tip.hidden=true};
+const show=el=>{
+  const v=curVoc[+el.dataset.v];if(!v)return;
+  if(open&&open!==el)open.setAttribute('aria-expanded','false');
+  open=el;el.setAttribute('aria-expanded','true');
+  tip.innerHTML=`<b lang="ja">${esc(v.w)}</b><span lang="ja">${esc(v.r)}</span><p>${ruby(v.m)}</p>`;
+  tip.hidden=false;
+  const r=el.getBoundingClientRect(),t=tip.getBoundingClientRect(),vw=innerWidth,vh=innerHeight;
+  let x,y;
+  const below=()=>{x=r.left+r.width/2-t.width/2;y=r.bottom+8;if(y+t.height>vh-8)y=r.top-t.height-8};
+  if(el.closest('.tate')){
+    y=r.top+r.height/2-t.height/2;
+    if(r.left-t.width-10>=8)x=r.left-t.width-10;
+    else if(r.right+10+t.width<=vw-8)x=r.right+10;
+    else below();
+  }else below();
+  tip.style.left=Math.max(8,Math.min(x,vw-t.width-8))+'px';
+  tip.style.top=Math.max(8,Math.min(y,vh-t.height-8))+'px';
+};
+sheet.addEventListener('pointerdown',e=>{lastPT=e.pointerType||'mouse'});
+sheet.addEventListener('pointerover',e=>{const g=e.target.closest?.('.g');if(g&&e.pointerType==='mouse')show(g)});
+sheet.addEventListener('pointerout',e=>{const g=e.target.closest?.('.g');if(g&&e.pointerType==='mouse'&&!g.contains(e.relatedTarget))hide()});
+sheet.addEventListener('click',e=>{const g=e.target.closest?.('.g');if(!g)return;if(open===g&&lastPT!=='mouse')hide();else show(g)});
+sheet.addEventListener('keydown',e=>{const g=e.target.closest?.('.g');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();open===g?hide():show(g)}});
+document.addEventListener('click',e=>{if(!e.target.closest?.('.g'))hide()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')hide()});
+window.addEventListener('scroll',hide,{passive:true});
+window.addEventListener('resize',hide);
+
 const render=()=>{
+  hide();
   if(!entries.length){sheet.innerHTML=bind+'<p class="empty">No sheets yet. The first one arrives tomorrow morning.</p>';arch.innerHTML='';return}
   const id=location.hash.startsWith('#d-')?location.hash.slice(3):'';
   const e=entries.find(x=>x.date===id)||entries[0];
+  curVoc=e.ja?.vocab||[];
   const d=day(e.date);
   sheet.innerHTML=`${bind}<header class="head"><div class="num${d.getDay()===0?' sun':''}">${d.getDate()}</div><div class="dl"><b>${WD[d.getDay()]}, ${MON[d.getMonth()]} ${d.getFullYear()}</b><span lang="ja">${d.getMonth()+1}月${d.getDate()}日(${WJ[d.getDay()]})</span></div><span class="kind">${e.kind==='news'?'News morning':'Poem morning'}</span></header>
   <div class="body${furi?'':' nofuri'}" id="bodyEl"><section class="col en" lang="en">${enHtml(e.en)}</section><section class="col ja">${jaHtml(e.ja)}</section></div>`;
