@@ -18,4 +18,4 @@ Contemporary English poems appear as a short excerpt, a note and a link to the f
 ## On this day and 黃曆
 
 - `history`: `{"year", "text", "source", "url"}`, an on-this-day fact shown at the foot of the English column.
-- `huangli`: the output of `python3 tools/huangli.py YYYY-MM-DD` (install `tools/requirements.txt` first). The 宜/忌 terms come from lunar_python, with readings and meanings from `tools/huangli_glossary.json`.
+- `huangli` (shown at the top right, beside the date): the output of `python3 tools/huangli.py YYYY-MM-DD` (install `tools/requirements.txt` first). The 宜/忌 terms come from lunar_python, with readings and meanings from `tools/huangli_glossary.json`.
