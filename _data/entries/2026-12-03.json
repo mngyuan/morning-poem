@@ -1,0 +1,170 @@
+{
+ "date": "2026-12-03",
+ "kind": "poem",
+ "en": {
+  "type": "poem",
+  "title": "The Acceptance",
+  "author": "Raymond Antrobus",
+  "year": "2020",
+  "source": "Poets.org",
+  "url": "https://poets.org/poem/acceptance",
+  "text": null,
+  "part": null,
+  "quote": "With shining hands, she signs: Welcome.",
+  "note": "Raymond Antrobus was born in Hackney in 1986 to an English mother and a Jamaican father, and nobody realised he was deaf until he was six; his debut, The Perseverance, made him the first poet to win the Rathbones Folio Prize. This poem, first published in Poetry in May 2020, is a grief dream: a demolished house standing again, a dead father who has simply been away, a son with news of Jamaica. Then the dream drifts to a river and to Oshun, the speaker's orisha, and mourning turns into something closer to a homecoming, said in sign. Today is the UN's International Day of Persons with Disabilities, a good morning for a poet who writes about sound and its absence, and on a grey, drizzly Thursday its warmth goes a long way."
+ },
+ "ja": {
+  "type": "poem",
+  "title": "[[{百人一首|ひゃくにんいっしゅ}|0]]",
+  "author": "{源|みなもとの}{宗于|むねゆき} · Minamoto no Muneyuki",
+  "year": "c. 905",
+  "source": "Saga Arashiyama Museum of Arts and Culture (Ogura Hyakunin Isshu, poem 28)",
+  "url": "https://www.samac.jp/search/poems_detail.php?id=28",
+  "lines": [
+   "[[{山里|やまざと}|1]]は",
+   "[[{冬|ふゆ}|2]][[ぞ|3]][[さびしさ|4]]",
+   "[[まさりける|5]]",
+   "[[{人|ひと}め|6]]も[[{草|くさ}|7]]も",
+   "[[かれぬ|8]]と[[{思|おも}へば|9]]"
+  ],
+  "translation": "A mountain village / is lonelier still / in winter, / when I think how the visitors and the grass / have both dried up and gone.",
+  "grammar": "ぞ…ける is {係|かか}り{結|むす}び: the emphatic ぞ makes the sentence end in the attributive form ける instead of けり, so {冬|ふゆ}ぞさびしさまさりける ≈ modern {冬|ふゆ}こそ{寂|さび}しさが{増|ま}すのだなあ. In かれぬ the ぬ means \"has done\" (≈ {枯|か}れてしまった), not \"not\". {思|おも}へば is old kana for {思|おも}えば, \"when I think\".",
+  "vocab": [
+   {
+    "w": "百人一首",
+    "r": "ひゃくにんいっしゅ",
+    "m": "\"One Hundred Poets, One Poem Each\", the classic anthology of 100 waka"
+   },
+   {
+    "w": "山里",
+    "r": "やまざと",
+    "m": "mountain village ({山|やま} mountain + {里|さと} village)"
+   },
+   {
+    "w": "冬",
+    "r": "ふゆ",
+    "m": "winter"
+   },
+   {
+    "w": "ぞ",
+    "r": "ぞ",
+    "m": "classical emphatic particle (≈ modern こそ)"
+   },
+   {
+    "w": "さびしさ",
+    "r": "さびしさ",
+    "m": "loneliness (from {寂|さび}しい, lonely)"
+   },
+   {
+    "w": "まさる",
+    "r": "まさる",
+    "m": "to grow greater, increase. まさりける: \"grows all the more\""
+   },
+   {
+    "w": "人め",
+    "r": "ひとめ",
+    "m": "people's eyes; here, people coming to visit (modern {人目|ひとめ})"
+   },
+   {
+    "w": "草",
+    "r": "くさ",
+    "m": "grass"
+   },
+   {
+    "w": "かれる",
+    "r": "かれる",
+    "m": "a pun: {離|か}れる, to drift away (visitors), and {枯|か}れる, to wither (grass)"
+   },
+   {
+    "w": "思う",
+    "r": "おもう",
+    "m": "to think"
+   }
+  ],
+  "note": "Poem 28 of the Hyakunin Isshu, first collected in the winter book of the Kokinshū. Minamoto no Muneyuki was a grandson of Emperor Kōkō, but his court rank stayed low, and the Yamato Monogatari keeps stories of his hard luck. The single word かれ does double work, people drifting away and grass withering; with {大雪|たいせつ}, Major Snow, four days off, it is a poem for the turn into real winter, even on a mild, grey London morning."
+ },
+ "history": {
+  "year": "1984",
+  "text": "Gas leaked from Union Carbide's Bhopal plant, killing thousands. CEO Warren Anderson was arrested days later, bailed for $2,100, flown out on a state plane, and the US later refused to extradite him.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Bhopal_disaster"
+ },
+ "huangli": {
+  "year": {
+   "w": "丙午年",
+   "py": "bǐngwǔnián",
+   "jp": "bing2 ng5 nin4",
+   "m": "Fire Horse year in the 60-year cycle"
+  },
+  "date": {
+   "w": "十月廿五",
+   "py": "shíyuèniànwǔ",
+   "jp": "sap6 jyut6 jaa6 ng5",
+   "m": "25th day of the 10th lunar month"
+  },
+  "day": {
+   "w": "辛亥日",
+   "py": "xīnhàirì",
+   "jp": "san1 hoi6 jat6",
+   "m": "Metal Pig day in the 60-day cycle"
+  },
+  "term": {
+   "w": "小雪",
+   "py": "xiǎoxuě",
+   "jp": "siu2 syut3",
+   "m": "Minor Snow, the solar term since 22 Nov"
+  },
+  "yi": [
+   {
+    "w": "祭祀",
+    "py": "jìsì",
+    "jp": "zai3 zi6",
+    "m": "making offerings to ancestors and gods"
+   },
+   {
+    "w": "沐浴",
+    "py": "mùyù",
+    "jp": "muk6 juk6",
+    "m": "bathing"
+   },
+   {
+    "w": "出行",
+    "py": "chūxíng",
+    "jp": "ceot1 hang4",
+    "m": "setting out on a journey"
+   },
+   {
+    "w": "餘事勿取",
+    "py": "yúshìwùqǔ",
+    "jp": "jyu4 si6 mat6 ceoi2",
+    "m": "nothing else is advised"
+   }
+  ],
+  "ji": [
+   {
+    "w": "開市",
+    "py": "kāishì",
+    "jp": "hoi1 si5",
+    "m": "opening a business"
+   },
+   {
+    "w": "動土",
+    "py": "dòngtǔ",
+    "jp": "dung6 tou2",
+    "m": "breaking ground"
+   },
+   {
+    "w": "破土",
+    "py": "pòtǔ",
+    "jp": "po3 tou2",
+    "m": "digging the ground for a grave"
+   },
+   {
+    "w": "行喪",
+    "py": "xíngsāng",
+    "jp": "hang4 song1",
+    "m": "funeral processions"
+   }
+  ]
+ }
+}
