@@ -1,0 +1,165 @@
+{
+ "date": "2026-12-04",
+ "kind": "poem",
+ "en": {
+  "type": "poem",
+  "title": "What the Living Do",
+  "author": "Marie Howe",
+  "year": "1998",
+  "source": "Poets.org",
+  "url": "https://poets.org/poem/what-living-do",
+  "text": null,
+  "part": null,
+  "quote": "I am living. I remember you.",
+  "note": "Marie Howe's younger brother John died of AIDS-related complications in 1989, and a few years later she wrote him this poem in the form of a letter. Nothing in it is grand: a clogged kitchen sink, a bag of groceries dropped in the street, coffee spilled on a Cambridge sidewalk, a glimpse of her own face in a window. Out of the small chores of being alive in winter she makes an elegy that refuses to look away from either the grief or the ordinary day. On a foggy Friday in December, with errands still to run, it is a good poem to carry around, and it walks home with its shopping just like this morning's Buson."
+ },
+ "ja": {
+  "type": "poem",
+  "title": "[[{蕪村句集|ぶそんくしゅう}|0]]",
+  "author": "{与謝|よさ}{蕪村|ぶそん} · Yosa Buson",
+  "year": "1784",
+  "source": "Kigosai BASE (Buson Kushū by season word, under 葱)",
+  "url": "https://kigosai.sub.jp/bs/?page_id=25582",
+  "lines": [
+   "[[{葱|ねぶか}|1]][[{買|こう}て|2]]",
+   "[[{枯木|かれき}|3]]の[[{中|なか}|4]]を",
+   "[[{帰|かえ}り|5]][[けり|6]]"
+  ],
+  "translation": "I bought leeks / and walked home / through the bare trees.",
+  "grammar": "{買|こう}て (written without the う in the original) is the old Kansai-style te-form of {買|か}う, spelled かうて and said こうて, where standard modern Japanese has {買|か}って. けり is a classical ending for something noticed or felt as it happens, so {帰|かえ}りけり is close to modern {帰|かえ}った(なあ), \"(so) I went home\".",
+  "vocab": [
+   {
+    "w": "蕪村句集",
+    "r": "ぶそんくしゅう",
+    "m": "Buson Kushū, the collected haiku of Buson ({句集|くしゅう}: haiku collection)"
+   },
+   {
+    "w": "葱",
+    "r": "ねぶか",
+    "m": "leek, Welsh onion; an old name for what is now called ねぎ. A winter season word"
+   },
+   {
+    "w": "買う",
+    "r": "かう",
+    "m": "to buy"
+   },
+   {
+    "w": "枯木",
+    "r": "かれき",
+    "m": "bare, withered tree ({枯|か}れる to wither + {木|き} tree)"
+   },
+   {
+    "w": "中",
+    "r": "なか",
+    "m": "inside, among"
+   },
+   {
+    "w": "帰る",
+    "r": "かえる",
+    "m": "to go home, to return"
+   },
+   {
+    "w": "けり",
+    "r": "けり",
+    "m": "classical sentence ending for something noticed or felt, roughly 〜た(なあ)"
+   }
+  ],
+  "note": "Buson made his living as a painter in Kyoto, and the haiku is a small picture: a bunch of green leeks carried through brown, leafless trees, with the plain pleasure of going home for supper. It comes from the collection of his haiku compiled by Takai Kitō, with a postscript dated 1784, the year Buson died, and the Kigosai saijiki lists it under leeks, a winter word. On a mild, foggy Friday in London it suits the end of the week better than Shiki's snow, which can wait for a colder day."
+ },
+ "history": {
+  "year": "1981",
+  "text": "South Africa declared the Ciskei bantustan \"independent\". Over a million Black South Africans were declared its citizens and stripped of South African citizenship, made foreigners in their own country; no other state recognised it.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ciskei"
+ },
+ "huangli": {
+  "year": {
+   "w": "丙午年",
+   "py": "bǐngwǔnián",
+   "jp": "bing2 ng5 nin4",
+   "m": "Fire Horse year in the 60-year cycle"
+  },
+  "date": {
+   "w": "十月廿六",
+   "py": "shíyuèniànliù",
+   "jp": "sap6 jyut6 jaa6 luk6",
+   "m": "26th day of the 10th lunar month"
+  },
+  "day": {
+   "w": "壬子日",
+   "py": "rénzirì",
+   "jp": "jam4 zi2 jat6",
+   "m": "Water Rat day in the 60-day cycle"
+  },
+  "term": {
+   "w": "小雪",
+   "py": "xiǎoxuě",
+   "jp": "siu2 syut3",
+   "m": "Minor Snow, the solar term since 22 Nov"
+  },
+  "yi": [
+   {
+    "w": "嫁娶",
+    "py": "jiàqǔ",
+    "jp": "gaa3 ceoi2",
+    "m": "weddings"
+   },
+   {
+    "w": "造車器",
+    "py": "zàochēqì",
+    "jp": "zou6 ce1 hei3",
+    "m": "making carts and tools"
+   },
+   {
+    "w": "出行",
+    "py": "chūxíng",
+    "jp": "ceot1 hang4",
+    "m": "setting out on a journey"
+   },
+   {
+    "w": "會親友",
+    "py": "huìqīnyǒu",
+    "jp": "wui6 can1 jau5",
+    "m": "seeing relatives and friends"
+   },
+   {
+    "w": "移徙",
+    "py": "yíxǐ",
+    "jp": "ji4 saai2",
+    "m": "moving house"
+   },
+   {
+    "w": "入宅",
+    "py": "rùzhái",
+    "jp": "jap6 zaak6",
+    "m": "moving into a new home"
+   }
+  ],
+  "ji": [
+   {
+    "w": "開市",
+    "py": "kāishì",
+    "jp": "hoi1 si5",
+    "m": "opening a business"
+   },
+   {
+    "w": "納采",
+    "py": "nàcǎi",
+    "jp": "naap6 coi2",
+    "m": "sending betrothal gifts"
+   },
+   {
+    "w": "造廟",
+    "py": "zàomiào",
+    "jp": "zou6 miu2",
+    "m": "building a temple"
+   },
+   {
+    "w": "安牀",
+    "py": "ānchuáng",
+    "jp": "on1 cong4",
+    "m": "setting up a bed"
+   }
+  ]
+ }
+}
