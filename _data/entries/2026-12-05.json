@@ -1,0 +1,172 @@
+{
+ "date": "2026-12-05",
+ "kind": "poem",
+ "en": {
+  "type": "poem",
+  "title": "Eating Alone",
+  "author": "Li-Young Lee",
+  "year": "1986",
+  "source": "Poets.org",
+  "url": "https://poets.org/poem/eating-alone",
+  "text": null,
+  "part": null,
+  "quote": "I've pulled the last of the year's young onions.",
+  "note": "Li-Young Lee was born in Jakarta in 1957 to Chinese parents; his father had been a physician to Mao, and the family fled anti-Chinese sentiment in Indonesia and spent five years crossing Asia before settling in the United States in 1964. This poem from his first book, Rose (1986), begins in a cold, bare garden at the end of the growing year and ends at the stove. In between, a memory of his father rises up and is gently put back in its place by the ordinary world, and grief is folded into the plain business of cooking supper for one. On a still, grey, foggy Saturday, a day for staying in and making something warm, it is a quiet poem to keep company with."
+ },
+ "ja": {
+  "type": "poem",
+  "title": "[[{百人一首|ひゃくにんいっしゅ}|0]]",
+  "author": "{権中納言|ごんちゅうなごん}{定頼|さだより} · Fujiwara no Sadayori",
+  "year": "11th c.",
+  "source": "Serai (Hyakunin Isshu, poem 64)",
+  "url": "https://serai.jp/hobby/1196998",
+  "lines": [
+   "[[{朝|あさ}ぼらけ|1]]",
+   "[[{宇治|うじ}|2]]の[[{川霧|かわぎり}|3]]",
+   "[[たえだえに|4]]",
+   "[[あらはれわたる|5]]",
+   "[[{瀬々|せぜ}|6]]の[[{網代木|あじろぎ}|7]]"
+  ],
+  "translation": "First light of dawn: / the river mist on the Uji / breaks here and there, / and all across the shallows / the stakes of the fish weirs appear.",
+  "grammar": "あらはれわたる is the old spelling of あらわれわたる: old kana writes は for a わ sound inside a word. It is {現|あらわ}れる (to appear) plus わたる, which after another verb means the action spreads over a whole area, so \"appearing one after another, all the way across\". The poem ends on a noun with no verb ({体言止|たいげんど}め), leaving the picture hanging in the air.",
+  "vocab": [
+   {
+    "w": "百人一首",
+    "r": "ひゃくにんいっしゅ",
+    "m": "Hyakunin Isshu, \"one hundred poets, one poem each\", the classic anthology"
+   },
+   {
+    "w": "朝ぼらけ",
+    "r": "あさぼらけ",
+    "m": "the first faint light of dawn ({朝|あさ} morning)"
+   },
+   {
+    "w": "宇治",
+    "r": "うじ",
+    "m": "Uji, a town and river south-east of Kyoto"
+   },
+   {
+    "w": "川霧",
+    "r": "かわぎり",
+    "m": "river mist ({川|かわ} river + {霧|きり} fog, mist)"
+   },
+   {
+    "w": "たえだえに",
+    "r": "たえだえに",
+    "m": "broken, in patches, on and off ({絶|た}える to break off, doubled)"
+   },
+   {
+    "w": "あらわれわたる",
+    "r": "あらわれわたる",
+    "m": "to appear one after another across a whole area ({現|あらわ}れる to appear + わたる to spread across)"
+   },
+   {
+    "w": "瀬々",
+    "r": "せぜ",
+    "m": "the shallows here and there ({瀬|せ} shallow, fast water; 々 repeats it)"
+   },
+   {
+    "w": "網代木",
+    "r": "あじろぎ",
+    "m": "the stakes holding an {網代|あじろ}, a woven bamboo fish weir set up in winter ({木|き} wood, post)"
+   }
+  ],
+  "note": "Fujiwara no Sadayori (995–1045), son of the poet Fujiwara no Kintō, wrote this on a trip to Uji, and it was placed in the winter section of the Senzaishū before becoming poem 64 of the Hyakunin Isshu. In winter, weirs of woven bamboo were staked across the Uji River's shallows to catch young sweetfish, and here their posts show through one by one as the dawn mist thins. On a still, foggy December morning in London it is a good way to watch the day come out of the murk; Shiki's snow can wait for a colder day."
+ },
+ "history": {
+  "year": "1952",
+  "text": "The Great Smog settled over London, killing an estimated 10,000–12,000 people. Better coal was being exported to pay war debts, so Londoners burned sulphurous \"nutty slack\"; a preliminary report blamed influenza.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Great_Smog_of_London"
+ },
+ "huangli": {
+  "year": {
+   "w": "丙午年",
+   "py": "bǐngwǔnián",
+   "jp": "bing2 ng5 nin4",
+   "m": "Fire Horse year in the 60-year cycle"
+  },
+  "date": {
+   "w": "十月廿七",
+   "py": "shíyuèniànqī",
+   "jp": "sap6 jyut6 jaa6 cat1",
+   "m": "27th day of the 10th lunar month"
+  },
+  "day": {
+   "w": "癸丑日",
+   "py": "guǐchǒurì",
+   "jp": "gwai3 cau2 jat6",
+   "m": "Water Ox day in the 60-day cycle"
+  },
+  "term": {
+   "w": "小雪",
+   "py": "xiǎoxuě",
+   "jp": "siu2 syut3",
+   "m": "Minor Snow, the solar term since 22 Nov"
+  },
+  "yi": [
+   {
+    "w": "塑繪",
+    "py": "sùhuì",
+    "jp": "sou3 kui2",
+    "m": "sculpting or painting images of deities"
+   },
+   {
+    "w": "會親友",
+    "py": "huìqīnyǒu",
+    "jp": "wui6 can1 jau5",
+    "m": "seeing relatives and friends"
+   },
+   {
+    "w": "安機械",
+    "py": "ānjīxiè",
+    "jp": "on1 gei1 haai6",
+    "m": "installing machinery"
+   },
+   {
+    "w": "塞穴",
+    "py": "sāixué",
+    "jp": "sak1 jyut6",
+    "m": "blocking up holes"
+   },
+   {
+    "w": "結網",
+    "py": "jiéwǎng",
+    "jp": "git3 mong5",
+    "m": "making nets"
+   },
+   {
+    "w": "裁衣",
+    "py": "cáiyī",
+    "jp": "coi4 ji1",
+    "m": "cutting cloth for new clothes"
+   }
+  ],
+  "ji": [
+   {
+    "w": "嫁娶",
+    "py": "jiàqǔ",
+    "jp": "gaa3 ceoi2",
+    "m": "weddings"
+   },
+   {
+    "w": "開市",
+    "py": "kāishì",
+    "jp": "hoi1 si5",
+    "m": "opening a business"
+   },
+   {
+    "w": "祈福",
+    "py": "qífú",
+    "jp": "kei4 fuk1",
+    "m": "praying for blessings"
+   },
+   {
+    "w": "齋醮",
+    "py": "zhāijiào",
+    "jp": "zaai1 ziu3",
+    "m": "Taoist fasting rites and ceremonies"
+   }
+  ]
+ }
+}
