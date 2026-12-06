@@ -1,0 +1,171 @@
+{
+ "date": "2026-12-06",
+ "kind": "poem",
+ "en": {
+  "type": "poem",
+  "title": "Those Winter Sundays",
+  "author": "Robert Hayden",
+  "year": "1962",
+  "source": "Poetry Foundation",
+  "url": "https://www.poetryfoundation.org/poems/46461/those-winter-sundays",
+  "text": null,
+  "part": null,
+  "quote": "Sundays too my father got up early",
+  "note": "Robert Hayden looks back at a father who got up in the cold dark every Sunday to warm the house for a family that never thanked him. Hayden was raised by foster parents in a poor neighbourhood, in a home that could be harsh, and the poem holds that harshness and a late, aching gratitude together without settling the account. Its closing question, about the kinds of love that go unseen because they look like chores, is one of the best-known endings in American poetry. On a still, misty December Sunday it is hard to imagine a better fit. Hayden went on to become the first African American Consultant in Poetry to the Library of Congress, the post now called Poet Laureate."
+ },
+ "ja": {
+  "type": "poem",
+  "title": "[[{乞食|こじき}|0]]",
+  "author": "{正岡|まさおか}{子規|しき} · Masaoka Shiki",
+  "year": "1892",
+  "source": "Aozora Bunko (Kanzan Rakuboku, vol. 1)",
+  "url": "https://www.aozora.gr.jp/cards/000305/files/1896.html",
+  "lines": [
+   "[[{初雪|はつゆき}|1]]の",
+   "[[{重|おも}さ|2]][[{加減|かげん}|3]][[や|4]]",
+   "[[こも|5]]の[[{上|うえ}|6]]"
+  ],
+  "translation": "The first snow, / just how heavy it lies / on the straw mat.",
+  "grammar": "や is a kireji, a cutting word that ends the first part with a pause, like a dash or \"ah\". {重|おも}さ is the noun from {重|おも}い (heavy), and {加減|かげん} adds \"degree\", so {重|おも}さ{加減|かげん} means \"just how heavy\". The rest is plain modern Japanese.",
+  "vocab": [
+   {
+    "w": "乞食",
+    "r": "こじき",
+    "m": "beggar (an old word, now considered rude). Here it is Shiki's headnote"
+   },
+   {
+    "w": "初雪",
+    "r": "はつゆき",
+    "m": "the first snow of the winter"
+   },
+   {
+    "w": "重さ",
+    "r": "おもさ",
+    "m": "weight (from {重|おも}い, heavy)"
+   },
+   {
+    "w": "加減",
+    "r": "かげん",
+    "m": "degree, extent. {重|おも}さ{加減|かげん}: how heavy something is"
+   },
+   {
+    "w": "や",
+    "r": "や",
+    "m": "cutting word (kireji) that marks a pause"
+   },
+   {
+    "w": "こも",
+    "r": "こも",
+    "m": "coarse woven straw matting ({菰|こも})"
+   },
+   {
+    "w": "上",
+    "r": "うえ",
+    "m": "top; on top of"
+   }
+  ],
+  "note": "This is the very next haiku after the 1 December poem in Shiki's notebook for the winter of 1892, set under its own headnote, {乞食|こじき}, \"beggar\". The earlier haiku played at being a lord sending a servant to measure the first snow; this one feels the same snow from the bottom of society, as a weight on a straw mat. Today is the last day of the solar term {小雪|しょうせつ}, Minor Snow, before {大雪|たいせつ}, Major Snow, begins tomorrow.",
+  "thread": {
+   "name": "{寒山落木|かんざんらくぼく}",
+   "n": 2,
+   "of": null,
+   "prev": "2026-12-01"
+  }
+ },
+ "history": {
+  "year": "1928",
+  "text": "Colombian troops fired on a Sunday crowd of striking United Fruit banana workers at Ciénaga. The army admitted 47 dead; US embassy cables relayed the company's own count of over 1,000.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Banana_Massacre"
+ },
+ "huangli": {
+  "year": {
+   "w": "丙午年",
+   "py": "bǐngwǔnián",
+   "jp": "bing2 ng5 nin4",
+   "m": "Fire Horse year in the 60-year cycle"
+  },
+  "date": {
+   "w": "十月廿八",
+   "py": "shíyuèniànbā",
+   "jp": "sap6 jyut6 jaa6 baat3",
+   "m": "28th day of the 10th lunar month"
+  },
+  "day": {
+   "w": "甲寅日",
+   "py": "jiǎyínrì",
+   "jp": "gaap3 jan4 jat6",
+   "m": "Wood Tiger day in the 60-day cycle"
+  },
+  "term": {
+   "w": "小雪",
+   "py": "xiǎoxuě",
+   "jp": "siu2 syut3",
+   "m": "Minor Snow, the solar term since 22 Nov"
+  },
+  "yi": [
+   {
+    "w": "納采",
+    "py": "nàcǎi",
+    "jp": "naap6 coi2",
+    "m": "sending betrothal gifts"
+   },
+   {
+    "w": "移徙",
+    "py": "yíxǐ",
+    "jp": "ji4 saai2",
+    "m": "moving house"
+   },
+   {
+    "w": "納財",
+    "py": "nàcái",
+    "jp": "naap6 coi4",
+    "m": "bringing in money"
+   },
+   {
+    "w": "開市",
+    "py": "kāishì",
+    "jp": "hoi1 si5",
+    "m": "opening a business"
+   },
+   {
+    "w": "交易",
+    "py": "jiāoyì",
+    "jp": "gaau1 jik6",
+    "m": "trading, doing business"
+   },
+   {
+    "w": "立券",
+    "py": "lìquàn",
+    "jp": "laap6 gyun3",
+    "m": "signing contracts"
+   }
+  ],
+  "ji": [
+   {
+    "w": "開倉",
+    "py": "kāicāng",
+    "jp": "hoi1 cong1",
+    "m": "opening a granary"
+   },
+   {
+    "w": "蓋屋",
+    "py": "gàiwū",
+    "jp": "goi3 uk1",
+    "m": "roofing a house"
+   },
+   {
+    "w": "造橋",
+    "py": "zàoqiáo",
+    "jp": "zou6 kiu4",
+    "m": "building a bridge"
+   },
+   {
+    "w": "祭祀",
+    "py": "jìsì",
+    "jp": "zai3 zi6",
+    "m": "making offerings to ancestors and gods"
+   }
+  ]
+ }
+}
