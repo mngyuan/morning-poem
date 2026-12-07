@@ -1,0 +1,130 @@
+{
+ "date": "2026-12-07",
+ "kind": "poem",
+ "en": {
+  "type": "poem",
+  "title": "Refuge",
+  "author": "Jill Osier",
+  "year": "2018",
+  "source": "Poets.org",
+  "url": "https://poets.org/poem/refuge",
+  "text": null,
+  "part": null,
+  "quote": "I’ll tell you this: I am the only part of winter left.",
+  "note": "Jill Osier's poem is only eight lines long. It opens with a claim that sounds like a riddle, then tells, in a few long lines, of being called into snowy woods and of the hard work of making a season by hand. What begins as exhaustion turns, without explaining itself, into something close to reverence. Today the Chinese almanac moves into Major Snow, yet London will sit grey and still at about 8°C, so a speaker who carries winter alone makes a good voice for a Monday. The poem first appeared in The Southern Review in winter 2018, and Osier's chapbook from won the Poetry Society of America's Alice Fay Di Castagnola Award in 2017."
+ },
+ "ja": {
+  "type": "poem",
+  "title": "[[{寒山落木|かんざんらくぼく}|0]]",
+  "author": "{正岡|まさおか}{子規|しき} · Masaoka Shiki",
+  "year": "1892",
+  "source": "Aozora Bunko (Kanzan Rakuboku, vol. 1)",
+  "url": "https://www.aozora.gr.jp/cards/000305/files/1896.html",
+  "lines": [
+   "[[{赤煉瓦|あかれんが}|1]]",
+   "[[{雪|ゆき}|2]]に[[ならびし|3]]",
+   "[[{日比谷|ひびや}|4]][[{哉|かな}|5]]"
+  ],
+  "translation": "Red brick, / standing in rows in the snow: / Hibiya!",
+  "grammar": "ならびし is {並|なら}ぶ (to stand in a row) plus し, the classical past ending き in its form before a noun, so ならびし{日比谷|ひびや} is like modern {並|なら}んだ{日比谷|ひびや}, \"Hibiya, where the red brick stood in rows\". {哉|かな} at the end is a kireji, a cutting word that closes the haiku with a feeling of \"ah!\", like modern なあ.",
+  "vocab": [
+   {
+    "w": "寒山落木",
+    "r": "かんざんらくぼく",
+    "m": "Kanzan Rakuboku, Shiki's own haiku notebooks; literally \"cold mountain, fallen trees\""
+   },
+   {
+    "w": "赤煉瓦",
+    "r": "あかれんが",
+    "m": "red brick ({赤|あか} red + {煉瓦|れんが} brick)"
+   },
+   {
+    "w": "雪",
+    "r": "ゆき",
+    "m": "snow"
+   },
+   {
+    "w": "並ぶ",
+    "r": "ならぶ",
+    "m": "to stand in a row, to line up. ならびし: \"that stood in rows\" (classical past)"
+   },
+   {
+    "w": "日比谷",
+    "r": "ひびや",
+    "m": "Hibiya, a district of central Tokyo next to the Imperial Palace"
+   },
+   {
+    "w": "哉",
+    "r": "かな",
+    "m": "cutting word (kireji) that ends a haiku with \"ah!\""
+   }
+  ],
+  "note": "This is the third haiku after yesterday's in Shiki's notebook for the winter of 1892, and the next snow poem but one: from snow on a beggar's straw mat, he turns to snow along the red brick of {日比谷|ひびや}, the Tokyo district where the Meiji government had built the Rokumeikan, a British-designed symbol of Westernisation, in 1883. Today is the first day of the solar term {大雪|たいせつ}, Major Snow. London is mild and grey this morning, but red brick in snow is a picture any Londoner can borrow.",
+  "thread": {
+   "name": "{寒山落木|かんざんらくぼく}",
+   "n": 3,
+   "of": null,
+   "prev": "2026-12-06"
+  }
+ },
+ "history": {
+  "year": "1975",
+  "text": "Indonesia invaded East Timor, beginning an occupation in which at least 102,000 Timorese died. The day before, Ford and Kissinger met Suharto and gave a green light; almost all the invasion's equipment was US-supplied.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Indonesian_invasion_of_East_Timor"
+ },
+ "huangli": {
+  "year": {
+   "w": "丙午年",
+   "py": "bǐngwǔnián",
+   "jp": "bing2 ng5 nin4",
+   "m": "Fire Horse year in the 60-year cycle"
+  },
+  "date": {
+   "w": "十月廿九",
+   "py": "shíyuèniànjiǔ",
+   "jp": "sap6 jyut6 jaa6 gau2",
+   "m": "29th day of the 10th lunar month"
+  },
+  "day": {
+   "w": "乙卯日",
+   "py": "yǐmǎorì",
+   "jp": "jyut6 maau5 jat6",
+   "m": "Wood Rabbit day in the 60-day cycle"
+  },
+  "term": {
+   "w": "大雪",
+   "py": "dàxuě",
+   "jp": "daai6 syut3",
+   "m": "Major Snow, the solar term since 7 Dec"
+  },
+  "yi": [
+   {
+    "w": "祭祀",
+    "py": "jìsì",
+    "jp": "zai3 zi6",
+    "m": "making offerings to ancestors and gods"
+   },
+   {
+    "w": "修飾垣牆",
+    "py": "xiūshìyuánqiáng",
+    "jp": "sau1 sik1 wun4 coeng4",
+    "m": "repairing walls"
+   },
+   {
+    "w": "餘事勿取",
+    "py": "yúshìwùqǔ",
+    "jp": "jyu4 si6 mat6 ceoi2",
+    "m": "nothing else is advised"
+   }
+  ],
+  "ji": [
+   {
+    "w": "諸事不宜",
+    "py": "zhūshìbùyí",
+    "jp": "zyu1 si6 bat1 ji4",
+    "m": "nothing is favourable today"
+   }
+  ]
+ }
+}
