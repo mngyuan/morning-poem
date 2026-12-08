@@ -1,0 +1,165 @@
+{
+ "date": "2026-12-08",
+ "kind": "poem",
+ "en": {
+  "type": "poem",
+  "title": "The Weighing",
+  "author": "Jane Hirshfield",
+  "year": "1994",
+  "source": "Poets.org",
+  "url": "https://poets.org/poem/weighing",
+  "text": null,
+  "part": null,
+  "quote": "The world asks of us / only the strength we have and we give it.",
+  "note": "A short poem that sets out to weigh things: it begins by asking forgiveness for the heart's hardest reasons, passes through one startling image of hunger and surrender in the wild, and ends on a plain, almost stubborn statement about strength. Hirshfield, born in New York in 1953, studied at the San Francisco Zen Center, and her poems tend to reach their wisdom by close looking rather than argument. It suits this morning: in Japan 8 December is Rōhatsu, when Zen temples mark the Buddha's enlightenment. On a grey, mild Tuesday with rain due by evening, it is a poem for picking up the ordinary load and carrying it."
+ },
+ "ja": {
+  "type": "poem",
+  "title": "[[{江戸|えど}|0]]への[[{道中|どうちゅう}|1]]",
+  "author": "{小林|こばやし}{一茶|いっさ} · Kobayashi Issa",
+  "year": "Edo period",
+  "source": "Wild Bird Society of Japan, Kyoto branch blog",
+  "url": "https://wbsjkyoto.official.jp/blog/2015/12/09/%E3%82%80%E3%81%8F%E3%81%A9%E3%82%8A%E9%80%9A%E4%BF%A1/",
+  "lines": [
+   "[[{椋鳥|むくどり}|2]]と",
+   "[[{人|ひと}|3]]に[[{呼|よ}ばるる|4]]",
+   "[[{寒|さむ}さ|5]][[かな|6]]"
+  ],
+  "translation": "Called a \"starling\" / by the people here — / ah, the cold of it.",
+  "grammar": "{呼|よ}ばるる is the classical passive of {呼|よ}ぶ (modern {呼|よ}ばれる), in the form that runs straight into a noun, so {人|ひと}に{呼|よ}ばるる{寒|さむ}さ is \"the cold of being called (a starling) by people\". かな at the end is a cutting word (kireji) of feeling, close to modern 〜だなあ.",
+  "vocab": [
+   {
+    "w": "江戸",
+    "r": "えど",
+    "m": "Edo, the old name of Tokyo"
+   },
+   {
+    "w": "道中",
+    "r": "どうちゅう",
+    "m": "on the road, during a journey"
+   },
+   {
+    "w": "椋鳥",
+    "r": "むくどり",
+    "m": "grey starling; in Edo also a sneering name for country people who came to the city to work through the winter"
+   },
+   {
+    "w": "人",
+    "r": "ひと",
+    "m": "people, other people"
+   },
+   {
+    "w": "呼ばるる",
+    "r": "よばるる",
+    "m": "to be called (classical form of {呼|よ}ばれる, from {呼|よ}ぶ, to call)"
+   },
+   {
+    "w": "寒さ",
+    "r": "さむさ",
+    "m": "the cold (from {寒|さむ}い, cold)"
+   },
+   {
+    "w": "かな",
+    "r": "かな",
+    "m": "kireji: an exclamation, \"ah…\", \"how…\""
+   }
+  ],
+  "note": "Issa was sent from his village in Shinano to Edo as an apprentice at fifteen, and Edo people sneeringly called the country folk who came to work in the city each winter mukudori, starlings, after the birds' noisy flocks. He wrote this after taking that insult himself on the road to Edo, so the cold is both the weather and the welcome. With {大雪|たいせつ} (Major Snow) begun yesterday, it is a winter poem about arriving somewhere as an outsider; the Shiki snow thread rests until real snow comes."
+ },
+ "history": {
+  "year": "1987",
+  "text": "An Israeli army vehicle killed four Palestinian refugees at the Erez Crossing, sparking the First Intifada. In 1989 Beit Sahour's tax strike demanded \"no taxation without representation\"; Israel seized property; the US vetoed UN censure.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Beit_Sahour_tax_strike"
+ },
+ "huangli": {
+  "year": {
+   "w": "丙午年",
+   "py": "bǐngwǔnián",
+   "jp": "bing2 ng5 nin4",
+   "m": "Fire Horse year in the 60-year cycle"
+  },
+  "date": {
+   "w": "十月三十",
+   "py": "shíyuèsānshí",
+   "jp": "sap6 jyut6 saam1 sap6",
+   "m": "30th day of the 10th lunar month"
+  },
+  "day": {
+   "w": "丙辰日",
+   "py": "bǐngchénrì",
+   "jp": "bing2 san4 jat6",
+   "m": "Fire Dragon day in the 60-day cycle"
+  },
+  "term": {
+   "w": "大雪",
+   "py": "dàxuě",
+   "jp": "daai6 syut3",
+   "m": "Major Snow, the solar term since 7 Dec"
+  },
+  "yi": [
+   {
+    "w": "入宅",
+    "py": "rùzhái",
+    "jp": "jap6 zaak6",
+    "m": "moving into a new home"
+   },
+   {
+    "w": "安牀",
+    "py": "ānchuáng",
+    "jp": "on1 cong4",
+    "m": "setting up a bed"
+   },
+   {
+    "w": "開光",
+    "py": "kāiguāng",
+    "jp": "hoi1 gwong1",
+    "m": "consecrating a statue or shrine"
+   },
+   {
+    "w": "祭祀",
+    "py": "jìsì",
+    "jp": "zai3 zi6",
+    "m": "making offerings to ancestors and gods"
+   },
+   {
+    "w": "出火",
+    "py": "chūhuǒ",
+    "jp": "ceot1 fo2",
+    "m": "moving the household shrine out"
+   },
+   {
+    "w": "拆卸",
+    "py": "chāixiè",
+    "jp": "caak3 se3",
+    "m": "demolition"
+   }
+  ],
+  "ji": [
+   {
+    "w": "嫁娶",
+    "py": "jiàqǔ",
+    "jp": "gaa3 ceoi2",
+    "m": "weddings"
+   },
+   {
+    "w": "開市",
+    "py": "kāishì",
+    "jp": "hoi1 si5",
+    "m": "opening a business"
+   },
+   {
+    "w": "作竈",
+    "py": "zuòzào",
+    "jp": "zok3 zou3",
+    "m": "building a stove"
+   },
+   {
+    "w": "置產",
+    "py": "zhìchǎn",
+    "jp": "zi3 caan2",
+    "m": "buying property"
+   }
+  ]
+ }
+}
