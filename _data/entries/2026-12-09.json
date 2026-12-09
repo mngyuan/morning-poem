@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-09",
+ "kind": "poem",
+ "en": {
+  "type": "poem",
+  "title": "Morning Song",
+  "author": "Sylvia Plath",
+  "year": "1965",
+  "source": "Poets.org",
+  "url": "https://poets.org/poem/morning-song",
+  "text": null,
+  "part": null,
+  "quote": "The window square / Whitens and swallows its dull stars.",
+  "note": "Plath wrote this in February 1961, living at 3 Chalcot Square near Primrose Hill with Ted Hughes and their daughter Frieda, born the April before. In eighteen lines it moves from a strange, almost clinical distance toward a new mother's close, sleepless attention, ending on the baby's first sounds at daybreak. It is a London poem about a dark early morning, which suits a mild, grey, drizzly December Wednesday when the light comes late and the sky barely whitens. It was collected in Ariel, published in 1965, two years after her death, and it is one of the gentlest poems in the book."
+ },
+ "ja": {
+  "type": "poem",
+  "title": "[[{天草|あまくさ}|0]]",
+  "author": "{夏目|なつめ}{漱石|そうせき} · Natsume Sōseki",
+  "year": "1896",
+  "source": "National Diet Library, Collaborative Reference Database",
+  "url": "https://crd.ndl.go.jp/reference/detail?page=ref_view&id=1000301590",
+  "lines": [
+   "[[{凩|こがらし}|1]][[や|2]]",
+   "[[{海|うみ}|3]]に[[{夕日|ゆうひ}|4]]を",
+   "[[{吹|ふ}き{落|おと}す|5]]"
+  ],
+  "translation": "The winter wind — / it blows the setting sun / down into the sea.",
+  "grammar": "や is a kireji, a cutting word that pauses after {凩|こがらし}, like a dash or \"ah\". {吹|ふ}き{落|おと}す is the older spelling of modern {吹|ふ}き{落|お}とす: {吹|ふ}く (to blow) joined to {落|お}とす (to drop), so the wind \"blows the setting sun down\" into the sea.",
+  "vocab": [
+   {
+    "w": "天草",
+    "r": "あまくさ",
+    "m": "Amakusa, islands off Kumamoto in Kyushu"
+   },
+   {
+    "w": "凩",
+    "r": "こがらし",
+    "m": "the cold, dry wind of early winter that strips the trees (also written {木枯|こがら}し)"
+   },
+   {
+    "w": "や",
+    "r": "や",
+    "m": "cutting word (kireji) that marks a pause"
+   },
+   {
+    "w": "海",
+    "r": "うみ",
+    "m": "the sea"
+   },
+   {
+    "w": "夕日",
+    "r": "ゆうひ",
+    "m": "the setting sun ({夕|ゆう} evening + {日|ひ} sun)"
+   },
+   {
+    "w": "吹き落す",
+    "r": "ふきおとす",
+    "m": "to blow down, to blow off (modern {吹|ふ}き{落|お}とす)"
+   }
+  ],
+  "note": "{夏目|なつめ}{漱石|そうせき} died at his Tokyo home on 9 December 1916, aged 49, and {漱石忌|そうせきき}, his death day, is a winter kigo. He learned haiku with his friend Masaoka Shiki, and wrote this in November 1896 as a young English teacher in Kumamoto, during a school study trip to {天草|あまくさ}; a Kumamoto guide reads the hard wind against the area's history of the Shimabara–Amakusa rebellion. The Shiki snow thread rests again, since London is mild and grey, but today belongs to Shiki's friend."
+ },
+ "history": {
+  "year": "1948",
+  "text": "The UN adopted the Genocide Convention. Early drafts also covered cultural genocide, but colonial powers and settler states that had displaced Indigenous peoples, including the US, Canada and Australia, opposed it; it was cut.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Genocide_Convention"
+ },
+ "huangli": {
+  "year": {
+   "w": "丙午年",
+   "py": "bǐngwǔnián",
+   "jp": "bing2 ng5 nin4",
+   "m": "Fire Horse year in the 60-year cycle"
+  },
+  "date": {
+   "w": "冬月初一",
+   "py": "dōngyuèchūyī",
+   "jp": "dung1 jyut6 co1 jat1",
+   "m": "1st day of the 11th lunar month"
+  },
+  "day": {
+   "w": "丁巳日",
+   "py": "dīngsìrì",
+   "jp": "ding1 zi6 jat6",
+   "m": "Fire Snake day in the 60-day cycle"
+  },
+  "term": {
+   "w": "大雪",
+   "py": "dàxuě",
+   "jp": "daai6 syut3",
+   "m": "Major Snow, the solar term since 7 Dec"
+  },
+  "yi": [
+   {
+    "w": "祭祀",
+    "py": "jìsì",
+    "jp": "zai3 zi6",
+    "m": "making offerings to ancestors and gods"
+   },
+   {
+    "w": "解除",
+    "py": "jiěchú",
+    "jp": "gaai2 ceoi4",
+    "m": "cleansing rites to remove bad luck"
+   },
+   {
+    "w": "餘事勿取",
+    "py": "yúshìwùqǔ",
+    "jp": "jyu4 si6 mat6 ceoi2",
+    "m": "nothing else is advised"
+   }
+  ],
+  "ji": [
+   {
+    "w": "諸事不宜",
+    "py": "zhūshìbùyí",
+    "jp": "zyu1 si6 bat1 ji4",
+    "m": "nothing is favourable today"
+   }
+  ]
+ }
+}
