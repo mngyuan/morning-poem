@@ -1,0 +1,151 @@
+{
+ "date": "2026-12-10",
+ "kind": "poem",
+ "en": {
+  "type": "poem",
+  "title": "There's a certain Slant of light",
+  "author": "Emily Dickinson",
+  "year": "1890",
+  "source": "Poetry Foundation",
+  "url": "https://www.poetryfoundation.org/poems/45723/theres-a-certain-slant-of-light-320",
+  "text": [
+   "There's a certain slant of light,\nOn winter afternoons,\nThat oppresses, like the weight\nOf cathedral tunes.",
+   "Heavenly hurt it gives us;\nWe can find no scar,\nBut internal difference\nWhere the meanings are.",
+   "None may teach it anything,\n'T is the seal, despair, —\nAn imperial affliction\nSent us of the air.",
+   "When it comes, the landscape listens,\nShadows hold their breath;\nWhen it goes, 't is like the distance\nOn the look of death."
+  ],
+  "part": null,
+  "quote": null,
+  "note": "Emily Dickinson was born on 10 December 1830, so today is her 196th birthday, and this is her poem about the low, heavy light of winter afternoons. It makes a slant of sun into something felt rather than seen, a hurt that leaves no scar, only an inward change, until even the landscape seems to hold its breath. The poem was found among her manuscripts after her death and first printed in 1890, when her editors titled it \"Winter\" and swapped her dashes for commas; that public-domain text is shown here, while the linked page has her own punctuation. London is under rain and cloud today with the sun setting at 3:51, the dim, weighted kind of December afternoon the poem knows by heart."
+ },
+ "ja": {
+  "type": "poem",
+  "title": "[[{猿蓑|さるみの}|0]]",
+  "author": "{野沢|のざわ}{凡兆|ぼんちょう} · Nozawa Bonchō",
+  "year": "1691",
+  "source": "Gendai Haiku Kyōkai (commentary by Moriya Shigeyasu)",
+  "url": "https://gendaihaiku.gr.jp/column/869/",
+  "lines": [
+   "[[{下京|しもぎょう}|1]][[や|2]]",
+   "[[{雪|ゆき}|3]][[つむ|4]][[{上|うえ}|5]]の",
+   "[[{夜|よる}|6]]の[[{雨|あめ}|7]]"
+  ],
+  "translation": "Lower Kyoto — / on the snow piled up, / the night rain.",
+  "grammar": "や is a kireji, a cutting word that pauses after the place name, like a dash or \"ah\". {雪|ゆき}つむ is a short clause describing {上|うえ}: here つむ ({積|つ}む) means what modern {積|つ}もる means, so {雪|ゆき}つむ{上|うえ} is like modern {雪|ゆき}が{積|つ}もった{上|うえ}, \"on top of the piled-up snow\".",
+  "vocab": [
+   {
+    "w": "猿蓑",
+    "r": "さるみの",
+    "m": "Sarumino, \"The Monkey's Straw Raincoat\", the 1691 anthology of Bashō's school ({猿|さる} monkey + {蓑|みの} straw raincoat)"
+   },
+   {
+    "w": "下京",
+    "r": "しもぎょう",
+    "m": "Shimogyō, the lower, southern part of Kyoto"
+   },
+   {
+    "w": "や",
+    "r": "や",
+    "m": "cutting word (kireji) that marks a pause"
+   },
+   {
+    "w": "雪",
+    "r": "ゆき",
+    "m": "snow"
+   },
+   {
+    "w": "積む",
+    "r": "つむ",
+    "m": "to pile up; here of snow, like modern {積|つ}もる"
+   },
+   {
+    "w": "上",
+    "r": "うえ",
+    "m": "top; on top of"
+   },
+   {
+    "w": "夜",
+    "r": "よる",
+    "m": "night"
+   },
+   {
+    "w": "雨",
+    "r": "あめ",
+    "m": "rain"
+   }
+  ],
+  "note": "{野沢|のざわ}{凡兆|ぼんちょう} co-edited {猿蓑|さるみの} (1691) with {去来|きょらい}, and has more hokku in it than any other poet, {芭蕉|ばしょう} included. In {去来抄|きょらいしょう}, {凡兆|ぼんちょう} had the last two lines but no opening, {芭蕉|ばしょう} gave him {下京|しもぎょう}や, and said he would give up haikai if anyone found a better one. London gets a mild 13°C of steady rain today before frost returns, and this is winter rain at its quietest, falling at night on snow already lying over the town."
+ },
+ "history": {
+  "year": "1979",
+  "text": "A Human Rights Day rally in Kaohsiung, under KMT martial law, ended in clashes, and eight organisers were court-martialled for sedition. The defendants and their defence lawyers later became Taiwan's president, vice president and premier.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kaohsiung_Incident"
+ },
+ "huangli": {
+  "year": {
+   "w": "丙午年",
+   "py": "bǐngwǔnián",
+   "jp": "bing2 ng5 nin4",
+   "m": "Fire Horse year in the 60-year cycle"
+  },
+  "date": {
+   "w": "冬月初二",
+   "py": "dōngyuèchūèr",
+   "jp": "dung1 jyut6 co1 ji6",
+   "m": "2nd day of the 11th lunar month"
+  },
+  "day": {
+   "w": "戊午日",
+   "py": "wùwǔrì",
+   "jp": "mou6 ng5 jat6",
+   "m": "Earth Horse day in the 60-day cycle"
+  },
+  "term": {
+   "w": "大雪",
+   "py": "dàxuě",
+   "jp": "daai6 syut3",
+   "m": "Major Snow, the solar term since 7 Dec"
+  },
+  "yi": [
+   {
+    "w": "破屋",
+    "py": "pòwū",
+    "jp": "po3 uk1",
+    "m": "tearing down a house"
+   },
+   {
+    "w": "壞垣",
+    "py": "huàiyuán",
+    "jp": "waai6 wun4",
+    "m": "knocking down walls"
+   },
+   {
+    "w": "祭祀",
+    "py": "jìsì",
+    "jp": "zai3 zi6",
+    "m": "making offerings to ancestors and gods"
+   },
+   {
+    "w": "沐浴",
+    "py": "mùyù",
+    "jp": "muk6 juk6",
+    "m": "bathing"
+   },
+   {
+    "w": "餘事勿取",
+    "py": "yúshìwùqǔ",
+    "jp": "jyu4 si6 mat6 ceoi2",
+    "m": "nothing else is advised"
+   }
+  ],
+  "ji": [
+   {
+    "w": "諸事不宜",
+    "py": "zhūshìbùyí",
+    "jp": "zyu1 si6 bat1 ji4",
+    "m": "nothing is favourable today"
+   }
+  ]
+ }
+}
