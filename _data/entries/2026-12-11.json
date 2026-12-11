@@ -1,0 +1,181 @@
+{
+ "date": "2026-12-11",
+ "kind": "poem",
+ "en": {
+  "type": "poem",
+  "title": "Winter Sun",
+  "author": "Molly Fisk",
+  "year": "2010",
+  "source": "Poetry Foundation",
+  "url": "https://www.poetryfoundation.org/poems/54997/winter-sun",
+  "text": null,
+  "part": null,
+  "quote": "How valuable it is in these short days",
+  "note": "Molly Fisk's short poem treats December light as something scarce and precious, almost a currency, and then turns at the very end toward what people save up to give each other once it is dark. In eleven lines it lets the cold be both beautiful and deadly without making a fuss about either. It is exactly today's weather in London: the night's rain clearing to a sunny, cold day of about 8°C, sunset before four, and near freezing again tonight. Fisk was born in San Francisco in 1955, lives in Nevada City in the California foothills, also writes radio essays, and was Nevada County's poet laureate from 2017 to 2019; the poem comes from her 2010 collection The More Difficult Beauty."
+ },
+ "ja": {
+  "type": "poem",
+  "title": "[[{恋衣|こいごろも}|0]]",
+  "author": "{与謝野|よさの}{晶子|あきこ} · Yosano Akiko",
+  "year": "1905",
+  "source": "National Diet Library, Collaborative Reference Database (citing Koigoromo in Meiji Bungaku Zenshū 51)",
+  "url": "https://crd.ndl.go.jp/reference/entry/index.php?id=1000200364&page=ref_view",
+  "lines": [
+   "[[{金色|こんじき}|1]]の[[ちひさき|2]][[{鳥|とり}|3]]の",
+   "[[かたち|4]]して",
+   "[[{銀杏|いちょう}|5]][[ちる|6]][[なり|7]]",
+   "[[{夕日|ゆうひ}|8]]の[[{岡|おか}|9]]に"
+  ],
+  "translation": "In the shape of little / golden birds / the ginkgo leaves are falling / on the hill in the evening sun.",
+  "grammar": "ちひさき is the classical attributive form of ちひさし, modern {小|ちい}さい; the ひ is old kana spelling for the sound い. {鳥|とり}のかたちして means {鳥|とり}の{形|かたち}をして, \"in the shape of birds\". なり after the verb asserts it, a bit like modern {散|ち}るのだ: \"(they) are falling\". In old spelling {銀杏|いちょう} was written いてふ.",
+  "vocab": [
+   {
+    "w": "恋衣",
+    "r": "こいごろも",
+    "m": "Koigoromo, \"Robe of Love\", a 1905 tanka collection Akiko shared with two other women poets"
+   },
+   {
+    "w": "金色",
+    "r": "こんじき",
+    "m": "golden, gold-coloured (everyday reading: きんいろ)"
+   },
+   {
+    "w": "ちひさき",
+    "r": "ちいさき",
+    "m": "small, little (classical form of {小|ちい}さい)"
+   },
+   {
+    "w": "鳥",
+    "r": "とり",
+    "m": "bird"
+   },
+   {
+    "w": "かたち",
+    "r": "かたち",
+    "m": "shape, form ({形|かたち}). 〜のかたちして: in the shape of ~"
+   },
+   {
+    "w": "銀杏",
+    "r": "いちょう",
+    "m": "ginkgo tree, and here its yellow fan-shaped leaves"
+   },
+   {
+    "w": "散る",
+    "r": "ちる",
+    "m": "to fall, to scatter (of leaves or petals)"
+   },
+   {
+    "w": "なり",
+    "r": "なり",
+    "m": "classical ending that states something firmly, like modern のだ or である"
+   },
+   {
+    "w": "夕日",
+    "r": "ゆうひ",
+    "m": "the evening sun, the setting sun"
+   },
+   {
+    "w": "岡",
+    "r": "おか",
+    "m": "hill (also written {丘|おか})"
+   }
+  ],
+  "note": "From Koigoromo (1905), the collection Yosano Akiko shared with two other women poets, among them Yamakawa Tomiko. A whole hill of ginkgo leaves becomes a flock of small gold birds coming down in the late light, and almost every word is one a learner already knows. With a clear, cold day forecast in London and the sun setting before four, it is a poem for the short golden hour this afternoon; the Shiki snow thread rests until there is snow to go with it."
+ },
+ "history": {
+  "year": "2005",
+  "text": "About 5,000 people rallied at Cronulla beach, Sydney, then attacked anyone of \"Middle Eastern appearance\". Australia's broadcast regulator later found talkback host Alan Jones's comments that week likely to encourage violence and vilify Lebanese Australians.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/2005_Cronulla_riots"
+ },
+ "huangli": {
+  "year": {
+   "w": "丙午年",
+   "py": "bǐngwǔnián",
+   "jp": "bing2 ng5 nin4",
+   "m": "Fire Horse year in the 60-year cycle"
+  },
+  "date": {
+   "w": "冬月初三",
+   "py": "dōngyuèchūsān",
+   "jp": "dung1 jyut6 co1 saam1",
+   "m": "3rd day of the 11th lunar month"
+  },
+  "day": {
+   "w": "己未日",
+   "py": "jǐwèirì",
+   "jp": "gei2 mei6 jat6",
+   "m": "Earth Goat day in the 60-day cycle"
+  },
+  "term": {
+   "w": "大雪",
+   "py": "dàxuě",
+   "jp": "daai6 syut3",
+   "m": "Major Snow, the solar term since 7 Dec"
+  },
+  "yi": [
+   {
+    "w": "安牀",
+    "py": "ānchuáng",
+    "jp": "on1 cong4",
+    "m": "setting up a bed"
+   },
+   {
+    "w": "祭祀",
+    "py": "jìsì",
+    "jp": "zai3 zi6",
+    "m": "making offerings to ancestors and gods"
+   },
+   {
+    "w": "祈福",
+    "py": "qífú",
+    "jp": "kei4 fuk1",
+    "m": "praying for blessings"
+   },
+   {
+    "w": "求嗣",
+    "py": "qiúsì",
+    "jp": "kau4 zi6",
+    "m": "praying for children"
+   },
+   {
+    "w": "冠笄",
+    "py": "guànjī",
+    "jp": "gun3 gai1",
+    "m": "coming-of-age ceremonies"
+   },
+   {
+    "w": "伐木",
+    "py": "fámù",
+    "jp": "fat6 muk6",
+    "m": "felling trees"
+   }
+  ],
+  "ji": [
+   {
+    "w": "安門",
+    "py": "ānmén",
+    "jp": "on1 mun4",
+    "m": "hanging a door"
+   },
+   {
+    "w": "栽種",
+    "py": "zāizhòng",
+    "jp": "zoi1 zung3",
+    "m": "planting"
+   },
+   {
+    "w": "作竈",
+    "py": "zuòzào",
+    "jp": "zok3 zou3",
+    "m": "building a stove"
+   },
+   {
+    "w": "治病",
+    "py": "zhìbìng",
+    "jp": "zi6 beng6",
+    "m": "treating illness"
+   }
+  ]
+ }
+}
