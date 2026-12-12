@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-12",
+ "kind": "poem",
+ "en": {
+  "type": "poem",
+  "title": "I Go Back to May 1937",
+  "author": "Sharon Olds",
+  "year": "1987",
+  "source": "Poetry Foundation",
+  "url": "https://www.poetryfoundation.org/poems/47057/i-go-back-to-may-1937",
+  "text": null,
+  "part": null,
+  "quote": "Do what you are going to do, and I will tell about it.",
+  "note": "Olds stands outside time and watches her parents as students in 1937, young and about to marry, and she wants to warn them about everything that will go wrong between them and to the children they will have. Then she does something harder than warning them: she lets it happen, because the marriage is also the reason she exists, and the telling is what she can do with it. It is one of the central poems of The Gold Cell (1987) and shows Olds at full strength, plain-spoken, bodily and unflinching about family. On a mild, grey Saturday, on the birthday of the film director Ozu Yasujirō, it pairs with Takuboku's tanka about his mother on the Japanese side."
+ },
+ "ja": {
+  "type": "poem",
+  "title": "[[{一握|いちあく}|0]]の[[{砂|すな}|1]]",
+  "author": "{石川|いしかわ}{啄木|たくぼく} · Ishikawa Takuboku",
+  "year": "1910",
+  "source": "Morioka City (Takuboku poem sheet, credited to Ichiaku no Suna)",
+  "url": "https://www.city.morioka.iwate.jp/geijutubunka/_res/projects/project_art/_page_/002/000/864/R7_main05.pdf",
+  "lines": [
+   "[[たはむれ|2]]に[[{母|はは}|3]]を[[{背負|せお}ひて|4]]",
+   "その[[あまり|5]][[{軽|かろ}き|6]]に[[{泣|な}きて|7]]",
+   "[[{三歩|さんぽ}|8]][[あゆまず|9]]"
+  ],
+  "translation": "Just for fun I carried / my mother on my back, / and she was so light I wept / and could not take three steps.",
+  "grammar": "{背負|せお}ひて and {泣|な}きて are older forms of {背負|せお}って and {泣|な}いて. {軽|かろ}き is the classical form of {軽|かる}い, used here like a noun, \"her lightness\", so そのあまり{軽|かろ}きに means \"at how very light she was\". あゆまず is the classical negative of あゆむ, like modern あゆまない: \"did not (could not) walk\".",
+  "vocab": [
+   {
+    "w": "一握",
+    "r": "いちあく",
+    "m": "one handful ({一|いち} one + {握|あく} grasp)"
+   },
+   {
+    "w": "砂",
+    "r": "すな",
+    "m": "sand"
+   },
+   {
+    "w": "たはむれ",
+    "r": "たわむれ",
+    "m": "play, a joke; たはむれに: for fun, jokingly (old spelling of たわむれ)"
+   },
+   {
+    "w": "母",
+    "r": "はは",
+    "m": "(my) mother"
+   },
+   {
+    "w": "背負ふ",
+    "r": "せおう",
+    "m": "to carry on one's back (old spelling of {背負|せお}う)"
+   },
+   {
+    "w": "あまり",
+    "r": "あまり",
+    "m": "so very, too much"
+   },
+   {
+    "w": "軽し",
+    "r": "かろし",
+    "m": "light (in weight); classical form of {軽|かる}い"
+   },
+   {
+    "w": "泣く",
+    "r": "なく",
+    "m": "to cry, to weep"
+   },
+   {
+    "w": "三歩",
+    "r": "さんぽ",
+    "m": "three steps ({三|さん} three + {歩|ほ} step)"
+   },
+   {
+    "w": "あゆむ",
+    "r": "あゆむ",
+    "m": "to walk, to step"
+   }
+  ],
+  "note": "From A Handful of Sand (1910), Takuboku's first collection of tanka, written in the plain three-line style that makes him so close to Tawara Machi. A son lifts his mother as a joke and is undone by how little she weighs. Today is the birthday of the film director Ozu Yasujirō, born on 12 December 1903, who also died on this date, his sixtieth birthday, in 1963; the Shiki snow thread pauses for a mild, grey Saturday."
+ },
+ "history": {
+  "year": "1969",
+  "text": "A bomb in a Milan bank killed 17, and police blamed anarchists; one, Giuseppe Pinelli, died falling from a police window. Courts later traced it to neo-fascists, and the military-intelligence chief was convicted of obstruction.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Piazza_Fontana_bombing"
+ },
+ "huangli": {
+  "year": {
+   "w": "丙午年",
+   "py": "bǐngwǔnián",
+   "jp": "bing2 ng5 nin4",
+   "m": "Fire Horse year in the 60-year cycle"
+  },
+  "date": {
+   "w": "冬月初四",
+   "py": "dōngyuèchūsì",
+   "jp": "dung1 jyut6 co1 sei3",
+   "m": "4th day of the 11th lunar month"
+  },
+  "day": {
+   "w": "庚申日",
+   "py": "gēngshēnrì",
+   "jp": "gang1 san1 jat6",
+   "m": "Metal Monkey day in the 60-day cycle"
+  },
+  "term": {
+   "w": "大雪",
+   "py": "dàxuě",
+   "jp": "daai6 syut3",
+   "m": "Major Snow, the solar term since 7 Dec"
+  },
+  "yi": [
+   {
+    "w": "解除",
+    "py": "jiěchú",
+    "jp": "gaai2 ceoi4",
+    "m": "cleansing rites to remove bad luck"
+   },
+   {
+    "w": "掃舍",
+    "py": "sǎoshě",
+    "jp": "sou3 se3",
+    "m": "cleaning the house"
+   },
+   {
+    "w": "餘事勿取",
+    "py": "yúshìwùqǔ",
+    "jp": "jyu4 si6 mat6 ceoi2",
+    "m": "nothing else is advised"
+   }
+  ],
+  "ji": [
+   {
+    "w": "諸事不宜",
+    "py": "zhūshìbùyí",
+    "jp": "zyu1 si6 bat1 ji4",
+    "m": "nothing is favourable today"
+   }
+  ]
+ }
+}
