@@ -1,0 +1,165 @@
+{
+ "date": "2026-12-13",
+ "kind": "poem",
+ "en": {
+  "type": "poem",
+  "title": "Burning the Old Year",
+  "author": "Naomi Shihab Nye",
+  "year": "1995",
+  "source": "Poetry Foundation",
+  "url": "https://www.poetryfoundation.org/poems/48597/burning-the-old-year",
+  "text": null,
+  "part": null,
+  "quote": "Letters swallow themselves in seconds.",
+  "note": "A short poem, fifteen lines, about putting a year's worth of paper to the flame and watching how fast it goes. It is quick and almost playful until its last turn, which is about what a fire can't burn: what stays with us is less what we did than what we didn't. Edo's old day for the year-end soot sweeping was the 13th, so it pairs with Bashō's carpenter across the page, and on a grey, mild London Sunday it's a good poem for clearing a desk. Nye, born in 1952 in St. Louis to a Palestinian father and an American mother, has spent decades writing about home, heritage and small daily kindnesses, and the poem comes from her 1995 selected poems, Words Under the Words."
+ },
+ "ja": {
+  "type": "poem",
+  "title": "[[{炭俵|すみだわら}|0]]",
+  "author": "{松尾|まつお}{芭蕉|ばしょう} · Matsuo Bashō",
+  "year": "1694",
+  "source": "Bashō DB, Yamanashi Prefectural University (Sumidawara, vol. 2)",
+  "url": "https://www2.yamanashi-ken.ac.jp/~itoyo/basho/shitibusyu/sumidawara20.htm",
+  "lines": [
+   "[[{煤|すす}はき|1]]は",
+   "[[{己|おの}が|2]][[{棚|たな}|3]][[つる|4]]",
+   "[[{大工|だいく}|5]][[かな|6]]"
+  ],
+  "translation": "Soot-sweeping day: / the carpenter puts up / shelves in his own house.",
+  "grammar": "{己|おの}が is an old way of saying {自分|じぶん}の, \"one's own\": here が marks possession, like の. つる is {吊|つ}る, \"to hang\", so {棚|たな}をつる means to put up a shelf. かな at the end is a kireji, a cutting word of quiet exclamation, roughly \"…, isn't it\" or \"look at that\".",
+  "vocab": [
+   {
+    "w": "炭俵",
+    "r": "すみだわら",
+    "m": "Sumidawara, \"Charcoal Sack\", a 1694 anthology of Bashō's school ({炭|すみ} charcoal + {俵|たわら} straw sack)"
+   },
+   {
+    "w": "煤はき",
+    "r": "すすはき",
+    "m": "year-end soot sweeping, the big house-cleaning before New Year (today usually {煤払|すすはら}い)"
+   },
+   {
+    "w": "己が",
+    "r": "おのが",
+    "m": "one's own (old; modern {自分|じぶん}の)"
+   },
+   {
+    "w": "棚",
+    "r": "たな",
+    "m": "shelf"
+   },
+   {
+    "w": "つる",
+    "r": "つる",
+    "m": "to hang, to put up ({吊|つ}る)"
+   },
+   {
+    "w": "大工",
+    "r": "だいく",
+    "m": "carpenter"
+   },
+   {
+    "w": "かな",
+    "r": "かな",
+    "m": "cutting word of exclamation at the end of a haiku"
+   }
+  ],
+  "note": "From Sumidawara, the anthology of Bashō's school compiled by Yaba, Koizumi Kooku and Ikeda Rigyū and published in 1694, where it is the first poem under the heading すゝはき (soot sweeping). JapanKnowledge notes that from the Kan'ei era Edo swept on the 13th, the day fixed for Edo Castle, so today is the old date for it. While everyone else cleans, the carpenter who builds for others is at last putting up shelves in his own house."
+ },
+ "history": {
+  "year": "1960",
+  "text": "Ethiopia's Imperial Guard seized Addis Ababa while Haile Selassie visited Brazil; its broadcast said ordinary Ethiopians' lives hadn't changed in three millennia. Crushed within days, it foreshadowed the 1974 revolution.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/1960_Ethiopian_coup_attempt"
+ },
+ "huangli": {
+  "year": {
+   "w": "丙午年",
+   "py": "bǐngwǔnián",
+   "jp": "bing2 ng5 nin4",
+   "m": "Fire Horse year in the 60-year cycle"
+  },
+  "date": {
+   "w": "冬月初五",
+   "py": "dōngyuèchūwǔ",
+   "jp": "dung1 jyut6 co1 ng5",
+   "m": "5th day of the 11th lunar month"
+  },
+  "day": {
+   "w": "辛酉日",
+   "py": "xīnyǒurì",
+   "jp": "san1 jau5 jat6",
+   "m": "Metal Rooster day in the 60-day cycle"
+  },
+  "term": {
+   "w": "大雪",
+   "py": "dàxuě",
+   "jp": "daai6 syut3",
+   "m": "Major Snow, the solar term since 7 Dec"
+  },
+  "yi": [
+   {
+    "w": "祭祀",
+    "py": "jìsì",
+    "jp": "zai3 zi6",
+    "m": "making offerings to ancestors and gods"
+   },
+   {
+    "w": "開光",
+    "py": "kāiguāng",
+    "jp": "hoi1 gwong1",
+    "m": "consecrating a statue or shrine"
+   },
+   {
+    "w": "理髮",
+    "py": "lǐfà",
+    "jp": "lei5 faat3",
+    "m": "having a haircut"
+   },
+   {
+    "w": "整手足甲",
+    "py": "zhěngshǒuzújiǎ",
+    "jp": "zing2 sau2 zuk1 gaap3",
+    "m": "trimming nails"
+   },
+   {
+    "w": "安牀",
+    "py": "ānchuáng",
+    "jp": "on1 cong4",
+    "m": "setting up a bed"
+   },
+   {
+    "w": "作竈",
+    "py": "zuòzào",
+    "jp": "zok3 zou3",
+    "m": "building a stove"
+   }
+  ],
+  "ji": [
+   {
+    "w": "伐木",
+    "py": "fámù",
+    "jp": "fat6 muk6",
+    "m": "felling trees"
+   },
+   {
+    "w": "納畜",
+    "py": "nàchù",
+    "jp": "naap6 cuk1",
+    "m": "buying livestock"
+   },
+   {
+    "w": "破土",
+    "py": "pòtǔ",
+    "jp": "po3 tou2",
+    "m": "digging the ground for a grave"
+   },
+   {
+    "w": "安葬",
+    "py": "ānzàng",
+    "jp": "on1 zong3",
+    "m": "burials"
+   }
+  ]
+ }
+}
