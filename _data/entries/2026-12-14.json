@@ -1,0 +1,163 @@
+{
+ "date": "2026-12-14",
+ "kind": "poem",
+ "en": {
+  "type": "poem",
+  "title": "from Parallax",
+  "author": "Nancy Cunard",
+  "year": "1925",
+  "source": "Poets.org",
+  "url": "https://poets.org/poem/parallax",
+  "text": [
+   "This thin edge of December\nWears out meagrely in the\nCold muds, rains, intolerable nauseas of the street.\nClosed doors, where are your keys?\nClosed hearts, does your embitteredness endure forever?\nTorpidly\nAfternoon settles on the town,\neach hour long as a street—",
+   "In the rooms\nA sombre carpet broods, stagnates beneath deliberate steps:\nHere drag a foot, there a foot, drop sighs, look round for nothing, shiver.\nSunday creeps in silence\nUnder suspended smoke,\nAnd curdles defiant in unreal sleep.\nThe gas-fire puffs, consumes, ticks out its minor chords—\nAnd at the door\nI guess the arrested knuckles of the one-time friend,\nOne foot on the stair delaying, that turns again."
+  ],
+  "part": null,
+  "quote": null,
+  "note": "Nancy Cunard was born in London in 1896, and Parallax, her book-length poem, came out in 1925 from the Hogarth Press, run by Leonard and Virginia Woolf; this passage is the London December of a century ago, all mud, rain, shut doors and afternoons that drag. The critic David Ayers, quoted on the page, reads the whole book as a sustained answer to T. S. Eliot rather than an imitation, and you can hear Prufrock's half-deserted streets in it. What lands this morning is the last image, a once-close friend whose knock stalls on the stairs, at the point in mid-December when the light is nearly at its lowest and the year's unfinished business starts to press. London is milder and brighter today than the poem, 13°C with sunny intervals after a damp start, so read it as the city's other December. Cunard went on to become an anti-racist and anti-fascist campaigner and edited Negro (1934), a huge anthology of Black writing, art and politics."
+ },
+ "ja": {
+  "type": "poem",
+  "title": "[[{冬|ふゆ}|0]]",
+  "author": "{高浜|たかはま}{虚子|きょし} · Takahama Kyoshi",
+  "year": "1900",
+  "source": "Highlighting Japan, Government of Japan (October 2022)",
+  "url": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202210/202210_12_jp.html",
+  "lines": [
+   "[[{遠山|とおやま}|1]]に",
+   "[[{日|ひ}|2]]の[[{当|あた}りたる|3]]",
+   "[[{枯野|かれの}|4]][[かな|5]]"
+  ],
+  "translation": "Sunlight resting / on the distant hills — / the withered fields.",
+  "grammar": "{当|あた}りたる is {当|あ}たる (to shine on) plus the classical auxiliary たり in its attributive form たる, which marks a continuing state: modern {当|あ}たっている. The の after {日|ひ} marks the subject inside a describing phrase, like が ({日|ひ}が{当|あ}たっている{遠山|とおやま}). かな at the end is a kireji, a cutting word of quiet feeling, roughly \"ah\".",
+  "vocab": [
+   {
+    "w": "冬",
+    "r": "ふゆ",
+    "m": "winter"
+   },
+   {
+    "w": "遠山",
+    "r": "とおやま",
+    "m": "distant mountains ({遠|とお}い far + {山|やま} mountain)"
+   },
+   {
+    "w": "日",
+    "r": "ひ",
+    "m": "the sun, sunlight"
+   },
+   {
+    "w": "当りたる",
+    "r": "あたりたる",
+    "m": "that the sun is shining on; classical form of {当|あ}たっている, from {当|あ}たる"
+   },
+   {
+    "w": "枯野",
+    "r": "かれの",
+    "m": "withered fields, a winter moor ({枯|か}れる to wither + {野|の} field)"
+   },
+   {
+    "w": "かな",
+    "r": "かな",
+    "m": "kireji (cutting word): \"ah\", \"how…\""
+   }
+  ],
+  "note": "Takahama Kyoshi studied haiku under {正岡|まさおか}{子規|しき} from his school days and took over editing the magazine Hototogisu in 1898; he wrote this in 1900, at 26. The winter sun lights only the far mountains while the withered fields in front stay cold, and Kyoshi later said this poem settled his whole approach to haiku, preferring that quiet edge of light to blazing sunshine. On a mild London day of sunny intervals during {大雪|たいせつ}, it gives winter light at a distance; Shiki's snow thread from {寒山落木|かんざんらくぼく} pauses until the weather turns colder."
+ },
+ "history": {
+  "year": "1918",
+  "text": "The UK held its first general election in which some women could vote. The first woman elected, Constance Markievicz, won from Holloway prison, refused her Westminster seat, and became labour minister in Ireland's breakaway Dáil.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Constance_Markievicz"
+ },
+ "huangli": {
+  "year": {
+   "w": "丙午年",
+   "py": "bǐngwǔnián",
+   "jp": "bing2 ng5 nin4",
+   "m": "Fire Horse year in the 60-year cycle"
+  },
+  "date": {
+   "w": "冬月初六",
+   "py": "dōngyuèchūliù",
+   "jp": "dung1 jyut6 co1 luk6",
+   "m": "6th day of the 11th lunar month"
+  },
+  "day": {
+   "w": "壬戌日",
+   "py": "rénxūrì",
+   "jp": "jam4 seot1 jat6",
+   "m": "Water Dog day in the 60-day cycle"
+  },
+  "term": {
+   "w": "大雪",
+   "py": "dàxuě",
+   "jp": "daai6 syut3",
+   "m": "Major Snow, the solar term since 7 Dec"
+  },
+  "yi": [
+   {
+    "w": "祭祀",
+    "py": "jìsì",
+    "jp": "zai3 zi6",
+    "m": "making offerings to ancestors and gods"
+   },
+   {
+    "w": "祈福",
+    "py": "qífú",
+    "jp": "kei4 fuk1",
+    "m": "praying for blessings"
+   },
+   {
+    "w": "求嗣",
+    "py": "qiúsì",
+    "jp": "kau4 zi6",
+    "m": "praying for children"
+   },
+   {
+    "w": "開光",
+    "py": "kāiguāng",
+    "jp": "hoi1 gwong1",
+    "m": "consecrating a statue or shrine"
+   },
+   {
+    "w": "拆卸",
+    "py": "chāixiè",
+    "jp": "caak3 se3",
+    "m": "demolition"
+   },
+   {
+    "w": "修造",
+    "py": "xiūzào",
+    "jp": "sau1 zou6",
+    "m": "building and repairs"
+   }
+  ],
+  "ji": [
+   {
+    "w": "嫁娶",
+    "py": "jiàqǔ",
+    "jp": "gaa3 ceoi2",
+    "m": "weddings"
+   },
+   {
+    "w": "進人口",
+    "py": "jìnrénkǒu",
+    "jp": "zeon3 jan4 hau2",
+    "m": "taking someone into the household"
+   },
+   {
+    "w": "安葬",
+    "py": "ānzàng",
+    "jp": "on1 zong3",
+    "m": "burials"
+   },
+   {
+    "w": "出行",
+    "py": "chūxíng",
+    "jp": "ceot1 hang4",
+    "m": "setting out on a journey"
+   }
+  ]
+ }
+}
