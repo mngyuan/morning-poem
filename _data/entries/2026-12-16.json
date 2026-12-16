@@ -1,0 +1,158 @@
+{
+ "date": "2026-12-16",
+ "kind": "poem",
+ "en": {
+  "type": "poem",
+  "title": "The Quiet World",
+  "author": "Jeffrey McDaniel",
+  "year": "1998",
+  "source": "Poetry Foundation",
+  "url": "https://www.poetryfoundation.org/poems/49238/the-quiet-world",
+  "text": null,
+  "part": null,
+  "quote": "When the phone rings, I put it to my ear / without saying hello.",
+  "note": "Jeffrey McDaniel imagines a government that rations speech, and then asks what happens to two people in love at opposite ends of a phone line. It begins as a deadpan joke about bureaucracy and ends somewhere very tender, with the silence doing more than the words. There is a reason to read it today: on 16 December 1890 Japan's first telephone service opened, between Tokyo and Yokohama. The rain is clearing out of London and cooler air is on its way, so it is a good evening to ring someone and not say much. The poem comes from The Forgiveness Parade (1998); McDaniel teaches at Sarah Lawrence College and lives in the Hudson Valley."
+ },
+ "ja": {
+  "type": "poem",
+  "title": "[[{小豆島|しょうどしま}|0]][[{時代|じだい}|1]]",
+  "author": "{尾崎|おざき}{放哉|ほうさい} · Ozaki Hōsai",
+  "year": "1926",
+  "source": "Aozora Bunko (Ozaki Hōsai senkushū, Shōdoshima section)",
+  "url": "https://www.aozora.gr.jp/cards/000195/files/974_318.html",
+  "lines": [
+   "[[せき|2]]を[[して|3]][[も|4]][[ひとり|5]]"
+  ],
+  "translation": "Even when I cough, / alone.",
+  "grammar": "Nothing here is classical: 〜ても is the everyday \"even if, even when\" you already know, as in {雨|あめ}が{降|ふ}っても, \"even if it rains\". What is unusual is the ending. ひとり stands alone with no だ or です after it, and the poem drops the usual 5-7-5 for just nine sounds.",
+  "vocab": [
+   {
+    "w": "小豆島",
+    "r": "しょうどしま",
+    "m": "Shōdoshima, the island where Hōsai spent his last months"
+   },
+   {
+    "w": "時代",
+    "r": "じだい",
+    "m": "period, era. Here, the poems of his Shōdoshima period"
+   },
+   {
+    "w": "せき",
+    "r": "せき",
+    "m": "a cough, written {咳|せき} in kanji. {咳|せき}をする: to cough"
+   },
+   {
+    "w": "する",
+    "r": "する",
+    "m": "to do (here in the て-form, して)"
+   },
+   {
+    "w": "〜ても",
+    "r": "ても",
+    "m": "even if, even when (て-form + も)"
+   },
+   {
+    "w": "ひとり",
+    "r": "ひとり",
+    "m": "alone; one person, written {一人|ひとり} in kanji"
+   }
+  ],
+  "note": "Hōsai, a Tokyo Imperial University law graduate, lost his insurance career to drink and ended up as keeper of a small hermitage, {南郷庵|なんごうあん}, on Shōdoshima, where he died of tuberculosis on 7 April 1926, aged 41. He wrote free-form haiku, and this is the best known of them: a cough, and nobody there to hear it. Yesterday {西行|さいぎょう} wished for someone just as lonely in the next hut; here nobody comes, which also makes it a stark partner for McDaniel's two people breathing down a phone line."
+ },
+ "history": {
+  "year": "1907",
+  "text": "Sixteen US battleships left Virginia to circle the world. The show was partly meant to deter Japan, in a war scare stoked by San Francisco segregating its 93 Japanese pupils and by anti-Japanese riots.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Great_White_Fleet"
+ },
+ "huangli": {
+  "year": {
+   "w": "丙午年",
+   "py": "bǐngwǔnián",
+   "jp": "bing2 ng5 nin4",
+   "m": "Fire Horse year in the 60-year cycle"
+  },
+  "date": {
+   "w": "冬月初八",
+   "py": "dōngyuèchūbā",
+   "jp": "dung1 jyut6 co1 baat3",
+   "m": "8th day of the 11th lunar month"
+  },
+  "day": {
+   "w": "甲子日",
+   "py": "jiǎzirì",
+   "jp": "gaap3 zi2 jat6",
+   "m": "Wood Rat day in the 60-day cycle"
+  },
+  "term": {
+   "w": "大雪",
+   "py": "dàxuě",
+   "jp": "daai6 syut3",
+   "m": "Major Snow, the solar term since 7 Dec"
+  },
+  "yi": [
+   {
+    "w": "交易",
+    "py": "jiāoyì",
+    "jp": "gaau1 jik6",
+    "m": "trading, doing business"
+   },
+   {
+    "w": "進人口",
+    "py": "jìnrénkǒu",
+    "jp": "zeon3 jan4 hau2",
+    "m": "taking someone into the household"
+   },
+   {
+    "w": "祭祀",
+    "py": "jìsì",
+    "jp": "zai3 zi6",
+    "m": "making offerings to ancestors and gods"
+   },
+   {
+    "w": "沐浴",
+    "py": "mùyù",
+    "jp": "muk6 juk6",
+    "m": "bathing"
+   },
+   {
+    "w": "捕捉",
+    "py": "bǔzhuō",
+    "jp": "bou6 zuk1",
+    "m": "catching pests and animals"
+   },
+   {
+    "w": "入殮",
+    "py": "rùliàn",
+    "jp": "jap6 lim5",
+    "m": "placing the dead in a coffin"
+   }
+  ],
+  "ji": [
+   {
+    "w": "齋醮",
+    "py": "zhāijiào",
+    "jp": "zaai1 ziu3",
+    "m": "Taoist fasting rites and ceremonies"
+   },
+   {
+    "w": "入宅",
+    "py": "rùzhái",
+    "jp": "jap6 zaak6",
+    "m": "moving into a new home"
+   },
+   {
+    "w": "修造",
+    "py": "xiūzào",
+    "jp": "sau1 zou6",
+    "m": "building and repairs"
+   },
+   {
+    "w": "動土",
+    "py": "dòngtǔ",
+    "jp": "dung6 tou2",
+    "m": "breaking ground"
+   }
+  ]
+ }
+}
