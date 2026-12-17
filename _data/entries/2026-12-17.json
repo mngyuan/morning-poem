@@ -1,0 +1,165 @@
+{
+ "date": "2026-12-17",
+ "kind": "poem",
+ "en": {
+  "type": "poem",
+  "title": "What Work Is",
+  "author": "Philip Levine",
+  "year": "1991",
+  "source": "Poetry Foundation",
+  "url": "https://www.poetryfoundation.org/poems/52173/what-work-is",
+  "text": null,
+  "part": null,
+  "quote": "Feeling the light rain falling like mist / into your hair,",
+  "note": "Men stand in a long wet queue outside a Ford plant, hoping to be hired, and the poem seems to be about exactly that until a brother comes into it. From there it turns out to be about love, and about how much easier a shift is than saying a plain thing to someone in your own family. Levine was born in Detroit in 1928, worked nights at the Chevrolet Gear and Axle factory while writing in his off hours, and became US Poet Laureate in 2011; this is the title poem of the book that won him the 1991 National Book Award. It suits a working Thursday in London with a shower forecast for mid-morning, and a week before Christmas it might be a nudge to ring someone."
+ },
+ "ja": {
+  "type": "poem",
+  "title": "[[{真蹟|しんせき}|0]]",
+  "author": "{加賀|かがの}{千代女|ちよじょ} · Kaga no Chiyo",
+  "year": "18th c.",
+  "source": "Kigosai Saijiki (under 年の市, citing a manuscript in her own hand)",
+  "url": "https://kigosai.sub.jp/001/archives/3120",
+  "lines": [
+   "[[{水仙|すいせん}|1]]の",
+   "[[{香|か}|2]][[も|3]][[{押合|おしあ}ふ|4]][[や|5]]",
+   "[[{年|とし}の{市|いち}|6]]"
+  ],
+  "translation": "The scent of narcissi, too, / is pushing through the crowd: / the year-end market.",
+  "grammar": "{押合|おしあ}ふ is the old spelling of {押|お}し{合|あ}う, \"to push against each other\": verbs that now end in う were often written with ふ. や is a kireji, a cutting word that makes a pause, so the last line stands apart as the scene. {香|か} is the older, poetic word for a scent; today you would usually say {香|かお}り.",
+  "vocab": [
+   {
+    "w": "真蹟",
+    "r": "しんせき",
+    "m": "a manuscript in the writer's own hand, the source given for this poem"
+   },
+   {
+    "w": "水仙",
+    "r": "すいせん",
+    "m": "narcissus, which flowers in winter in Japan"
+   },
+   {
+    "w": "香",
+    "r": "か",
+    "m": "scent (poetic; today usually {香|かお}り)"
+   },
+   {
+    "w": "も",
+    "r": "も",
+    "m": "too, also: the scent as well as the people"
+   },
+   {
+    "w": "押合う",
+    "r": "おしあう",
+    "m": "to push and jostle one another ({押|お}す push + {合|あ}う each other). Written {押合|おしあ}ふ in old spelling"
+   },
+   {
+    "w": "や",
+    "r": "や",
+    "m": "cutting word that makes a pause in a haiku"
+   },
+   {
+    "w": "年の市",
+    "r": "としのいち",
+    "m": "year-end market selling New Year decorations, food and lucky goods"
+   }
+  ],
+  "note": "The year-end market at Sensō-ji in Asakusa opens today and runs to the 19th, as it does every December; it is now better known as the Hagoita-ichi, the battledore market. Chiyo-jo (1703–1775) was a scroll mounter's daughter from Mattō, in what is now Hakusan, Ishikawa, and she became a nun in her early fifties. Here even the scent of the flowers has to elbow its way through, a happier crush than the queue in Levine's poem."
+ },
+ "history": {
+  "year": "1970",
+  "text": "Troops in communist Poland shot shipyard workers stepping off their trains at Gdynia. They were turning up as asked: the evening before, the deputy premier had urged them back to work on television.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/1970_Polish_protests"
+ },
+ "huangli": {
+  "year": {
+   "w": "丙午年",
+   "py": "bǐngwǔnián",
+   "jp": "bing2 ng5 nin4",
+   "m": "Fire Horse year in the 60-year cycle"
+  },
+  "date": {
+   "w": "冬月初九",
+   "py": "dōngyuèchūjiǔ",
+   "jp": "dung1 jyut6 co1 gau2",
+   "m": "9th day of the 11th lunar month"
+  },
+  "day": {
+   "w": "乙丑日",
+   "py": "yǐchǒurì",
+   "jp": "jyut6 cau2 jat6",
+   "m": "Wood Ox day in the 60-day cycle"
+  },
+  "term": {
+   "w": "大雪",
+   "py": "dàxuě",
+   "jp": "daai6 syut3",
+   "m": "Major Snow, the solar term since 7 Dec"
+  },
+  "yi": [
+   {
+    "w": "嫁娶",
+    "py": "jiàqǔ",
+    "jp": "gaa3 ceoi2",
+    "m": "weddings"
+   },
+   {
+    "w": "納采",
+    "py": "nàcǎi",
+    "jp": "naap6 coi2",
+    "m": "sending betrothal gifts"
+   },
+   {
+    "w": "訂盟",
+    "py": "dìngméng",
+    "jp": "ding6 mang4",
+    "m": "making a formal agreement or engagement"
+   },
+   {
+    "w": "造車器",
+    "py": "zàochēqì",
+    "jp": "zou6 ce1 hei3",
+    "m": "making carts and tools"
+   },
+   {
+    "w": "祭祀",
+    "py": "jìsì",
+    "jp": "zai3 zi6",
+    "m": "making offerings to ancestors and gods"
+   },
+   {
+    "w": "祈福",
+    "py": "qífú",
+    "jp": "kei4 fuk1",
+    "m": "praying for blessings"
+   }
+  ],
+  "ji": [
+   {
+    "w": "齋醮",
+    "py": "zhāijiào",
+    "jp": "zaai1 ziu3",
+    "m": "Taoist fasting rites and ceremonies"
+   },
+   {
+    "w": "伐木",
+    "py": "fámù",
+    "jp": "fat6 muk6",
+    "m": "felling trees"
+   },
+   {
+    "w": "作梁",
+    "py": "zuòliáng",
+    "jp": "zok3 loeng4",
+    "m": "making beams"
+   },
+   {
+    "w": "安葬",
+    "py": "ānzàng",
+    "jp": "on1 zong3",
+    "m": "burials"
+   }
+  ]
+ }
+}
