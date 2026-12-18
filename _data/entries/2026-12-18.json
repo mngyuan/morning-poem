@@ -1,0 +1,155 @@
+{
+ "date": "2026-12-18",
+ "kind": "poem",
+ "en": {
+  "type": "poem",
+  "title": "Small Kindnesses",
+  "author": "Danusha Laméris",
+  "year": "2020",
+  "source": "Poets.org",
+  "url": "https://poets.org/poem/small-kindnesses",
+  "text": null,
+  "part": null,
+  "quote": "fleeting temples we make together",
+  "note": "Laméris, raised in Northern California by a Dutch father and a Barbadian mother and Santa Cruz's poet laureate from 2018 to 2020, collected this in Bonfire Opera (2020). The poem gathers the tiny courtesies strangers still trade, like shifting out of the way or blessing a sneeze, and then asks, quite seriously, whether these passing exchanges might be where the holy actually lives. It is not naive about how far apart people have drifted, and that is what makes its small examples land. On the last Friday before Christmas, with London rain-soaked and the shops and trains at their most crowded, it is a good poem to carry out the door."
+ },
+ "ja": {
+  "type": "poem",
+  "title": "[[{冬|ふゆ}|0]]",
+  "author": "{正岡|まさおか}{子規|しき} · Masaoka Shiki",
+  "year": "1896",
+  "source": "National Diet Library, Collaborative Reference Database",
+  "url": "https://crd.ndl.go.jp/reference/entry/index.php?id=1000297691&page=ref_view",
+  "lines": [
+   "[[{八人|はちにん}|1]]の",
+   "[[{子|こ}ども|2]][[むつまし|3]]",
+   "[[クリスマス|4]]"
+  ],
+  "translation": "Eight children, / all so fond of one another: / Christmas.",
+  "grammar": "むつまし is the classical form of the adjective now written {睦|むつ}まじい, \"close, affectionate\", much like {仲|なか}がいい. Classical adjectives end in し where modern ones end in い, so the line simply says the children are close, and the poem pauses there before the last word.",
+  "vocab": [
+   {
+    "w": "冬",
+    "r": "ふゆ",
+    "m": "winter, the season of this haiku (Christmas is a winter season word)"
+   },
+   {
+    "w": "八人",
+    "r": "はちにん",
+    "m": "eight people ({八|はち} eight + {人|にん}, counter for people)"
+   },
+   {
+    "w": "子ども",
+    "r": "こども",
+    "m": "child, children"
+   },
+   {
+    "w": "むつまし",
+    "r": "むつまし",
+    "m": "close, getting along well (classical form of {睦|むつ}まじい)"
+   },
+   {
+    "w": "クリスマス",
+    "r": "クリスマス",
+    "m": "Christmas"
+   }
+  ],
+  "note": "Shiki wrote this in 1896 (Meiji 29), one of several Christmas haiku he wrote in the 1890s, when the holiday was still a novelty in Japan. A library enquiry recorded in the National Diet Library's reference database found that nobody knows who the eight children were; the Shiki Memorial Museum in Matsuyama suggested {八|はち} may just mean \"lots of\", as in other Shiki haiku. A week before Christmas, with London mild and wet rather than snowy, the {寒山落木|かんざんらくぼく} snow thread rests today."
+ },
+ "history": {
+  "year": "1912",
+  "text": "Charles Dawson unveiled \"Piltdown Man\" at London's Geological Society. Embraced as a \"first Briton\", the forgery helped experts dismiss South Africa's genuine Taung Child in 1925, delaying acceptance of humanity's African origins.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Piltdown_Man"
+ },
+ "huangli": {
+  "year": {
+   "w": "丙午年",
+   "py": "bǐngwǔnián",
+   "jp": "bing2 ng5 nin4",
+   "m": "Fire Horse year in the 60-year cycle"
+  },
+  "date": {
+   "w": "冬月初十",
+   "py": "dōngyuèchūshí",
+   "jp": "dung1 jyut6 co1 sap6",
+   "m": "10th day of the 11th lunar month"
+  },
+  "day": {
+   "w": "丙寅日",
+   "py": "bǐngyínrì",
+   "jp": "bing2 jan4 jat6",
+   "m": "Fire Tiger day in the 60-day cycle"
+  },
+  "term": {
+   "w": "大雪",
+   "py": "dàxuě",
+   "jp": "daai6 syut3",
+   "m": "Major Snow, the solar term since 7 Dec"
+  },
+  "yi": [
+   {
+    "w": "納采",
+    "py": "nàcǎi",
+    "jp": "naap6 coi2",
+    "m": "sending betrothal gifts"
+   },
+   {
+    "w": "訂盟",
+    "py": "dìngméng",
+    "jp": "ding6 mang4",
+    "m": "making a formal agreement or engagement"
+   },
+   {
+    "w": "開市",
+    "py": "kāishì",
+    "jp": "hoi1 si5",
+    "m": "opening a business"
+   },
+   {
+    "w": "交易",
+    "py": "jiāoyì",
+    "jp": "gaau1 jik6",
+    "m": "trading, doing business"
+   },
+   {
+    "w": "立券",
+    "py": "lìquàn",
+    "jp": "laap6 gyun3",
+    "m": "signing contracts"
+   },
+   {
+    "w": "出行",
+    "py": "chūxíng",
+    "jp": "ceot1 hang4",
+    "m": "setting out on a journey"
+   }
+  ],
+  "ji": [
+   {
+    "w": "嫁娶",
+    "py": "jiàqǔ",
+    "jp": "gaa3 ceoi2",
+    "m": "weddings"
+   },
+   {
+    "w": "動土",
+    "py": "dòngtǔ",
+    "jp": "dung6 tou2",
+    "m": "breaking ground"
+   },
+   {
+    "w": "破土",
+    "py": "pòtǔ",
+    "jp": "po3 tou2",
+    "m": "digging the ground for a grave"
+   },
+   {
+    "w": "祈福",
+    "py": "qífú",
+    "jp": "kei4 fuk1",
+    "m": "praying for blessings"
+   }
+  ]
+ }
+}
