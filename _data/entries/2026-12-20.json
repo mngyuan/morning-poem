@@ -1,0 +1,182 @@
+{
+ "date": "2026-12-20",
+ "kind": "poem",
+ "en": {
+  "type": "poem",
+  "title": "Wait",
+  "author": "Galway Kinnell",
+  "year": "1980",
+  "source": "Poets.org",
+  "url": "https://poets.org/poem/wait",
+  "text": null,
+  "part": null,
+  "quote": "Buds that open out of season will become interesting.",
+  "note": "Galway Kinnell wrote \"Wait\" for a student of his who was in despair after a love affair ended suddenly, and it talks the way you would to a friend at the worst hour, in short, urgent sentences. It never pretends things are fine; it asks only that you trust the hours to carry you a little further, and promises that ordinary things will grow interesting again, until the whole poem becomes a kind of music. It first appeared in Mortal Acts, Mortal Words (1980); Kinnell (1927–2014) is the poet of the tender, bodily \"Little Sleep's-Head Sprouting Hair in the Moonlight\". On the Sunday before the shortest day, with the solstice tomorrow evening, it is a poem about waiting for the light to turn, and in a mild, wet December the buds out of season are not only a figure of speech."
+ },
+ "ja": {
+  "type": "poem",
+  "title": "[[{百人一首|ひゃくにんいっしゅ}|0]]",
+  "author": "{中納言|ちゅうなごん}{家持|やかもち} · Ōtomo no Yakamochi",
+  "year": "8th century",
+  "source": "Saga Arashiyama Museum of Arts and Culture (Ogura Hyakunin Isshu, poem 6)",
+  "url": "https://www.samac.jp/search/poems_detail.php?id=6",
+  "lines": [
+   "[[かささぎ|1]]の",
+   "[[{渡|わた}せる|2]][[{橋|はし}|3]]に",
+   "[[{置|お}く|4]][[{霜|しも}|5]]の",
+   "[[{白|しろ}き|6]]を[[{見|み}れば|7]]",
+   "[[{夜|よ}|8]]ぞ[[ふけにける|9]]"
+  ],
+  "translation": "On the bridge / the magpies spread across the sky / the frost has settled: / seeing how white it is, / I know the night has grown late.",
+  "grammar": "{渡|わた}せる is {渡|わた}す plus the old helper り, \"have laid across\" (≈ {渡|わた}している), and {白|しろ}き is the old attributive of {白|しろ}い used as a noun, \"the whiteness\" (≈ {白|しろ}いの). {見|み}れば means \"when I look\" (≈ {見|み}ると). ぞ…ける is {係|かか}り{結|むす}び again, and ふけにける (ぬ + けり) ≈ modern {更|ふ}けてしまったなあ, \"the night has grown late, I see\".",
+  "vocab": [
+   {
+    "w": "百人一首",
+    "r": "ひゃくにんいっしゅ",
+    "m": "\"One Hundred Poets, One Poem Each\", the classic anthology of 100 waka"
+   },
+   {
+    "w": "かささぎ",
+    "r": "かささぎ",
+    "m": "magpie (also written {鵲|かささぎ})"
+   },
+   {
+    "w": "渡す",
+    "r": "わたす",
+    "m": "to lay across, to span (a bridge); also \"to hand over\""
+   },
+   {
+    "w": "橋",
+    "r": "はし",
+    "m": "bridge"
+   },
+   {
+    "w": "置く",
+    "r": "おく",
+    "m": "to put; of frost or dew, to settle ({霜|しも}が{置|お}く)"
+   },
+   {
+    "w": "霜",
+    "r": "しも",
+    "m": "frost"
+   },
+   {
+    "w": "白い",
+    "r": "しろい",
+    "m": "white. Classical form {白|しろ}し, attributive {白|しろ}き"
+   },
+   {
+    "w": "見る",
+    "r": "みる",
+    "m": "to look, to see"
+   },
+   {
+    "w": "夜",
+    "r": "よ",
+    "m": "night (here read よ, as in {夜中|よなか})"
+   },
+   {
+    "w": "ふける",
+    "r": "ふける",
+    "m": "of night, to grow late (modern {夜|よ}が{更|ふ}ける)"
+   }
+  ],
+  "note": "Poem 6 of the Hyakunin Isshu, taken from the winter book of the Shin Kokinshū and credited to Ōtomo no Yakamochi (c. 718–785), son of the poet Tabito and one of the Thirty-Six Immortal Poets. Magpies were said to line up their wings to make a bridge across the Milky Way, and the poet sees that sky-bridge in the frost on a bridge at court. With the {冬至|とうじ}, the longest night, tomorrow evening in London, it is a poem for noticing how deep the night has gone, even if this morning brings mild rain instead of frost."
+ },
+ "history": {
+  "year": "1860",
+  "text": "South Carolina voted to leave the Union, the first state to secede. Its declaration of causes blamed hostility to slavery and condemned Northern states for refusing to enforce a federal law, the Fugitive Slave Act.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/South_Carolina_Declaration_of_Secession"
+ },
+ "huangli": {
+  "year": {
+   "w": "丙午年",
+   "py": "bǐngwǔnián",
+   "jp": "bing2 ng5 nin4",
+   "m": "Fire Horse year in the 60-year cycle"
+  },
+  "date": {
+   "w": "冬月十二",
+   "py": "dōngyuèshíèr",
+   "jp": "dung1 jyut6 sap6 ji6",
+   "m": "12th day of the 11th lunar month"
+  },
+  "day": {
+   "w": "戊辰日",
+   "py": "wùchénrì",
+   "jp": "mou6 san4 jat6",
+   "m": "Earth Dragon day in the 60-day cycle"
+  },
+  "term": {
+   "w": "大雪",
+   "py": "dàxuě",
+   "jp": "daai6 syut3",
+   "m": "Major Snow, the solar term since 7 Dec"
+  },
+  "yi": [
+   {
+    "w": "納采",
+    "py": "nàcǎi",
+    "jp": "naap6 coi2",
+    "m": "sending betrothal gifts"
+   },
+   {
+    "w": "訂盟",
+    "py": "dìngméng",
+    "jp": "ding6 mang4",
+    "m": "making a formal agreement or engagement"
+   },
+   {
+    "w": "祭祀",
+    "py": "jìsì",
+    "jp": "zai3 zi6",
+    "m": "making offerings to ancestors and gods"
+   },
+   {
+    "w": "祈福",
+    "py": "qífú",
+    "jp": "kei4 fuk1",
+    "m": "praying for blessings"
+   },
+   {
+    "w": "開光",
+    "py": "kāiguāng",
+    "jp": "hoi1 gwong1",
+    "m": "consecrating a statue or shrine"
+   },
+   {
+    "w": "安香",
+    "py": "ānxiāng",
+    "jp": "on1 hoeng1",
+    "m": "setting up an incense altar"
+   }
+  ],
+  "ji": [
+   {
+    "w": "開市",
+    "py": "kāishì",
+    "jp": "hoi1 si5",
+    "m": "opening a business"
+   },
+   {
+    "w": "造廟",
+    "py": "zàomiào",
+    "jp": "zou6 miu2",
+    "m": "building a temple"
+   },
+   {
+    "w": "置產",
+    "py": "zhìchǎn",
+    "jp": "zi3 caan2",
+    "m": "buying property"
+   },
+   {
+    "w": "掘井",
+    "py": "juéjǐng",
+    "jp": "gwat6 zeng2",
+    "m": "digging a well"
+   }
+  ]
+ }
+}
