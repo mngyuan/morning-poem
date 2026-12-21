@@ -1,0 +1,165 @@
+{
+ "date": "2026-12-21",
+ "kind": "poem",
+ "en": {
+  "type": "poem",
+  "title": "Winter Solstice Recipe",
+  "author": "Kim Hyesoon, translated by Don Mee Choi",
+  "year": "2023",
+  "source": "Poetry Foundation",
+  "url": "https://www.poetryfoundation.org/poems/160158/winter-solstice-recipe",
+  "text": null,
+  "part": null,
+  "quote": "What am I going to do with dead Daddy all night long?",
+  "note": "In Korea the winter solstice is a day for red bean porridge, traditionally eaten to keep bad luck away, and this poem stands at the stove while the snow comes down. The cook has just lost her father, and grief keeps getting into the pot, until recipe, weather and body are hard to tell apart. It is raw, strange and very domestic at once. Kim Hyesoon, born in Uljin in 1955, began Phantom Pain Wings after her father died, and Don Mee Choi's English version won the 2023 National Book Critics Circle Award for Poetry. The solstice falls at 8.50 tonight, at the end of a grey, showery day with under eight hours of light, so it suits the long evening ahead."
+ },
+ "ja": {
+  "type": "poem",
+  "title": "[[{猿蓑|さるみの}|0]]",
+  "author": "{野沢|のざわ}{凡兆|ぼんちょう} · Nozawa Bonchō",
+  "year": "1691",
+  "source": "Bashō DB, Yamanashi Prefectural University (Sarumino, vol. 1)",
+  "url": "https://www2.yamanashi-ken.ac.jp/~itoyo/basho/shitibusyu/sarumino1.htm",
+  "lines": [
+   "[[{門前|もんぜん}|1]]の",
+   "[[{小家|こいえ}|2]][[も|3]][[あそぶ|4]]",
+   "[[{冬至|とうじ}|5]][[{哉|かな}|6]]"
+  ],
+  "translation": "Even the little houses / outside the temple gate take the day off: / winter solstice.",
+  "grammar": "{哉|かな} is a kireji, a cutting word that closes the poem with a soft \"ah\" and leaves you looking at the last noun; modern Japanese might end with だなあ. あそぶ describes {冬至|とうじ} directly, so the whole poem is one long noun phrase: \"the solstice on which even the small houses {遊|あそ}ぶ\".",
+  "vocab": [
+   {
+    "w": "猿蓑",
+    "r": "さるみの",
+    "m": "Sarumino, \"The Monkey's Straw Raincoat\", the 1691 anthology of Bashō's school"
+   },
+   {
+    "w": "門前",
+    "r": "もんぜん",
+    "m": "in front of the gate, here a temple's ({門|もん} gate + {前|ぜん} before)"
+   },
+   {
+    "w": "小家",
+    "r": "こいえ",
+    "m": "small, humble house ({小|こ} small + {家|いえ} house)"
+   },
+   {
+    "w": "も",
+    "r": "も",
+    "m": "too, even: the small houses as well as the temple"
+   },
+   {
+    "w": "遊ぶ",
+    "r": "あそぶ",
+    "m": "to play, to enjoy oneself; here, to take the day off work"
+   },
+   {
+    "w": "冬至",
+    "r": "とうじ",
+    "m": "the winter solstice, one of the 24 solar terms (Chinese dōngzhì, Korean dongji)"
+   },
+   {
+    "w": "哉",
+    "r": "かな",
+    "m": "cutting word (kireji) of quiet wonder at the end of a haiku"
+   }
+  ],
+  "note": "Zen temples seem to have rested from work at the solstice, and {凡兆|ぼんちょう} notices the holiday spilling out of the gate to the poor households that lived beside it. Rinzai monasteries still call the night before {冬至|とうじ} {冬夜|とうや}, the one evening when the usually forbidden sake is allowed and the rules are dropped. The solstice comes tonight in London but already on Tuesday morning in Japan, so tonight is that night."
+ },
+ "huangli": {
+  "year": {
+   "w": "丙午年",
+   "py": "bǐngwǔnián",
+   "jp": "bing2 ng5 nin4",
+   "m": "Fire Horse year in the 60-year cycle"
+  },
+  "date": {
+   "w": "冬月十三",
+   "py": "dōngyuèshísān",
+   "jp": "dung1 jyut6 sap6 saam1",
+   "m": "13th day of the 11th lunar month"
+  },
+  "day": {
+   "w": "己巳日",
+   "py": "jǐsìrì",
+   "jp": "gei2 zi6 jat6",
+   "m": "Earth Snake day in the 60-day cycle"
+  },
+  "term": {
+   "w": "大雪",
+   "py": "dàxuě",
+   "jp": "daai6 syut3",
+   "m": "Major Snow, the solar term since 7 Dec"
+  },
+  "yi": [
+   {
+    "w": "嫁娶",
+    "py": "jiàqǔ",
+    "jp": "gaa3 ceoi2",
+    "m": "weddings"
+   },
+   {
+    "w": "冠笄",
+    "py": "guànjī",
+    "jp": "gun3 gai1",
+    "m": "coming-of-age ceremonies"
+   },
+   {
+    "w": "祭祀",
+    "py": "jìsì",
+    "jp": "zai3 zi6",
+    "m": "making offerings to ancestors and gods"
+   },
+   {
+    "w": "祈福",
+    "py": "qífú",
+    "jp": "kei4 fuk1",
+    "m": "praying for blessings"
+   },
+   {
+    "w": "求嗣",
+    "py": "qiúsì",
+    "jp": "kau4 zi6",
+    "m": "praying for children"
+   },
+   {
+    "w": "齋醮",
+    "py": "zhāijiào",
+    "jp": "zaai1 ziu3",
+    "m": "Taoist fasting rites and ceremonies"
+   }
+  ],
+  "ji": [
+   {
+    "w": "開生墳",
+    "py": "kāishēngfén",
+    "jp": "hoi1 saang1 fan4",
+    "m": "building one's own tomb in advance"
+   },
+   {
+    "w": "破土",
+    "py": "pòtǔ",
+    "jp": "po3 tou2",
+    "m": "digging the ground for a grave"
+   },
+   {
+    "w": "行喪",
+    "py": "xíngsāng",
+    "jp": "hang4 song1",
+    "m": "funeral processions"
+   },
+   {
+    "w": "安葬",
+    "py": "ānzàng",
+    "jp": "on1 zong3",
+    "m": "burials"
+   }
+  ]
+ },
+ "history": {
+  "year": "1919",
+  "text": "The Buford left New York, deporting 249 radicals to Russia, Emma Goldman among them. She had lived there 34 years; officials undid her citizenship by revoking that of the immigrant she had married.",
+  "source": "FIRE",
+  "url": "https://www.fire.org/research-learn/deported-emma-goldman-and-activist-persecution-under-1917-espionage-act"
+ }
+}
