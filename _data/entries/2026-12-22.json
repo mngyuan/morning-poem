@@ -1,0 +1,131 @@
+{
+ "date": "2026-12-22",
+ "kind": "poem",
+ "en": {
+  "type": "poem",
+  "title": "The Coming of Light",
+  "author": "Mark Strand",
+  "year": "1978",
+  "source": "Poets.org",
+  "url": "https://poets.org/poem/coming-light",
+  "text": null,
+  "part": null,
+  "quote": "Even this late it happens: / the coming of love, the coming of light.",
+  "note": "Only seven lines long, this is from The Late Hour (1978), and it does one simple thing: it lets something arrive late. Love and light come into a room almost on their own, and in the last lines the poem turns to the body and to what it will one day become, so the brightness is warm but has its eyes open. Strand was born on Prince Edward Island in Canada, grew up in the US and in South America, became US Poet Laureate in 1990 and won the Pulitzer in 1999 for Blizzard of One. This is the first morning after the shortest day, with sunny spells forecast for London, and from here the light really does start coming back, a minute or two at a time."
+ },
+ "ja": {
+  "type": "poem",
+  "title": "[[{寒梅|かんばい}|0]]",
+  "author": "{服部|はっとり}{嵐雪|らんせつ} · Hattori Ransetsu",
+  "year": "before 1707",
+  "source": "Weblio Kogo Jiten (entry 梅一輪)",
+  "url": "https://kobun.weblio.jp/content/%E3%81%86%E3%82%81%E3%81%84%E3%81%A1%E3%82%8A%E3%82%93",
+  "lines": [
+   "[[{梅|うめ}|1]][[{一輪|いちりん}|2]]",
+   "[[{一輪|いちりん}|2]][[ほど|3]]の",
+   "[[{暖|あたた}かさ|4]]"
+  ],
+  "translation": "One plum blossom: / one blossom's worth / of warmth.",
+  "grammar": "Nothing classical here; it reads as plain modern Japanese. ほど after a noun means \"about as much as\", so {一輪|いちりん}ほどの{暖|あたた}かさ is \"warmth about the size of one blossom\". 〜さ turns an adjective into a noun: {暖|あたた}かい (warm) becomes {暖|あたた}かさ (warmth).",
+  "vocab": [
+   {
+    "w": "寒梅",
+    "r": "かんばい",
+    "m": "winter plum, a plum tree flowering in the cold ({寒|かん} cold + {梅|ばい} plum)"
+   },
+   {
+    "w": "梅",
+    "r": "うめ",
+    "m": "plum tree, plum blossom"
+   },
+   {
+    "w": "一輪",
+    "r": "いちりん",
+    "m": "one flower ({輪|りん} is the counter for flowers)"
+   },
+   {
+    "w": "ほど",
+    "r": "ほど",
+    "m": "about, as much as"
+   },
+   {
+    "w": "暖かさ",
+    "r": "あたたかさ",
+    "m": "warmth (from {暖|あたた}かい, warm)"
+   }
+  ],
+  "note": "Hattori Ransetsu (1654–1707) was one of Bashō's ten leading disciples. On its own the poem would sound like spring, since {梅|うめ} is a spring word, but its headnote {寒梅|かんばい} makes it a winter poem: one plum flower open in the cold, easing it just a little. Today is {冬至|とうじ} in Japan and China, and from here the days lengthen by about one blossom's worth at a time."
+ },
+ "history": {
+  "year": "1988",
+  "text": "Rubber-tapper union leader Chico Mendes was shot dead at his home in Xapuri, Brazil. Remembered as an environmentalist, he was a radical unionist, and the 90th rural activist murdered in Brazil that year.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Chico_Mendes"
+ },
+ "huangli": {
+  "year": {
+   "w": "丙午年",
+   "py": "bǐngwǔnián",
+   "jp": "bing2 ng5 nin4",
+   "m": "Fire Horse year in the 60-year cycle"
+  },
+  "date": {
+   "w": "冬月十四",
+   "py": "dōngyuèshísì",
+   "jp": "dung1 jyut6 sap6 sei3",
+   "m": "14th day of the 11th lunar month"
+  },
+  "day": {
+   "w": "庚午日",
+   "py": "gēngwǔrì",
+   "jp": "gang1 ng5 jat6",
+   "m": "Metal Horse day in the 60-day cycle"
+  },
+  "term": {
+   "w": "冬至",
+   "py": "dōngzhì",
+   "jp": "dung1 zi3",
+   "m": "Winter Solstice, the solar term since 22 Dec"
+  },
+  "yi": [
+   {
+    "w": "破屋",
+    "py": "pòwū",
+    "jp": "po3 uk1",
+    "m": "tearing down a house"
+   },
+   {
+    "w": "壞垣",
+    "py": "huàiyuán",
+    "jp": "waai6 wun4",
+    "m": "knocking down walls"
+   },
+   {
+    "w": "治病",
+    "py": "zhìbìng",
+    "jp": "zi6 beng6",
+    "m": "treating illness"
+   },
+   {
+    "w": "餘事勿取",
+    "py": "yúshìwùqǔ",
+    "jp": "jyu4 si6 mat6 ceoi2",
+    "m": "nothing else is advised"
+   }
+  ],
+  "ji": [
+   {
+    "w": "移徙",
+    "py": "yíxǐ",
+    "jp": "ji4 saai2",
+    "m": "moving house"
+   },
+   {
+    "w": "入宅",
+    "py": "rùzhái",
+    "jp": "jap6 zaak6",
+    "m": "moving into a new home"
+   }
+  ]
+ }
+}
