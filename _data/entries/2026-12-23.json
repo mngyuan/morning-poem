@@ -1,0 +1,180 @@
+{
+ "date": "2026-12-23",
+ "kind": "poem",
+ "en": {
+  "type": "poem",
+  "title": "Happiness",
+  "author": "Raymond Carver",
+  "year": "1985",
+  "source": "Poetry Foundation",
+  "url": "https://www.poetryfoundation.org/poetrymagazine/poems/36049/happiness-56d21961ec839",
+  "text": null,
+  "part": null,
+  "quote": "So early it's still almost dark out.",
+  "note": "Raymond Carver is remembered for his short stories, but he wrote poems all his life, and this one appeared in Poetry in February 1985. A man sits at a window with his coffee in the half-dark, watches two boys walk up the road delivering newspapers, and for a moment the things he usually turns over in his head simply fall away. It is plain-spoken almost to the point of shrugging, which is how it earns its quiet turn at the end. On a dark, mild morning two days before Christmas, with the lunar calendar at its full-moon fifteenth, it is a reminder that the good part of a season tends to arrive sideways. Carver died in 1988, at fifty, at home on the Olympic Peninsula, with the poet Tess Gallagher, who shared his last decade."
+ },
+ "ja": {
+  "type": "poem",
+  "title": "[[{一握|いちあく}|0]]の[[{砂|すな}|1]]",
+  "author": "{石川|いしかわ}{啄木|たくぼく} · Ishikawa Takuboku",
+  "year": "1910",
+  "source": "SnackRead (Aozora Bunko text of Ichiaku no Suna, section 煙 二)",
+  "url": "https://www.snackread.app/book/ichiaku",
+  "lines": [
+   "[[ふるさと|2]]の[[{訛|なまり}|3]][[なつかし|4]]",
+   "[[{停車場|ていしゃば}|5]]の[[{人|ひと}ごみ|6]]の{中|なか}に",
+   "[[そ|7]]を[[{聴|き}きに|8]][[ゆく|9]]"
+  ],
+  "translation": "The accent of home, how I miss it! / Into the crowds at the station / I go to listen for it.",
+  "grammar": "なつかし is the classical form of modern なつかしい: old adjectives ended in -し. そ is a classical word for \"that\" (modern それ), here meaning the accent. {聴|き}きにゆく is verb stem + に + {行|ゆ}く, \"go in order to listen\", the same pattern as modern {聴|き}きに{行|い}く; ゆく is an older, softer reading of {行|い}く.",
+  "vocab": [
+   {
+    "w": "一握",
+    "r": "いちあく",
+    "m": "a handful ({一|いち} one + {握|あく} grip)"
+   },
+   {
+    "w": "砂",
+    "r": "すな",
+    "m": "sand"
+   },
+   {
+    "w": "ふるさと",
+    "r": "ふるさと",
+    "m": "hometown, the place you come from"
+   },
+   {
+    "w": "訛",
+    "r": "なまり",
+    "m": "regional accent, dialect"
+   },
+   {
+    "w": "なつかし",
+    "r": "なつかし",
+    "m": "dear, longed-for (classical form of なつかしい)"
+   },
+   {
+    "w": "停車場",
+    "r": "ていしゃば",
+    "m": "railway station (old word; modern {駅|えき})"
+   },
+   {
+    "w": "人ごみ",
+    "r": "ひとごみ",
+    "m": "crowd, crush of people"
+   },
+   {
+    "w": "そ",
+    "r": "そ",
+    "m": "that (classical; modern それ)"
+   },
+   {
+    "w": "聴く",
+    "r": "きく",
+    "m": "to listen"
+   },
+   {
+    "w": "ゆく",
+    "r": "ゆく",
+    "m": "to go (older reading of {行|い}く)"
+   }
+  ],
+  "note": "In A Handful of Sand (1910) the tanka are grouped into sections, and this one opens the second part of {煙|けむり} (Smoke), a run of poems longing for home; the poem right after it names his village, {渋民村|しぶたみむら}. He goes to the station not to travel but only to hear his own accent in the crowd, and the poem is now carved on a monument at Tokyo's {上野駅|うえのえき}. Two days before Christmas, in the {冬至|とうじ} solar term, with London's stations full of people heading home, it is a poem for everyone staying put."
+ },
+ "history": {
+  "year": "1948",
+  "text": "Seven Japanese leaders, Tōjō among them, were hanged at Sugamo Prison after the Tokyo trial. Next day the US freed 19 untried suspects, including Kishi Nobusuke, signer of Manchukuo's slave-labour decree and later prime minister.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Nobusuke_Kishi"
+ },
+ "huangli": {
+  "year": {
+   "w": "丙午年",
+   "py": "bǐngwǔnián",
+   "jp": "bing2 ng5 nin4",
+   "m": "Fire Horse year in the 60-year cycle"
+  },
+  "date": {
+   "w": "冬月十五",
+   "py": "dōngyuèshíwǔ",
+   "jp": "dung1 jyut6 sap6 ng5",
+   "m": "15th day of the 11th lunar month"
+  },
+  "day": {
+   "w": "辛未日",
+   "py": "xīnwèirì",
+   "jp": "san1 mei6 jat6",
+   "m": "Metal Goat day in the 60-day cycle"
+  },
+  "term": {
+   "w": "冬至",
+   "py": "dōngzhì",
+   "jp": "dung1 zi3",
+   "m": "Winter Solstice, the solar term since 22 Dec"
+  },
+  "yi": [
+   {
+    "w": "安牀",
+    "py": "ānchuáng",
+    "jp": "on1 cong4",
+    "m": "setting up a bed"
+   },
+   {
+    "w": "架馬",
+    "py": "jiàmǎ",
+    "jp": "gaa3 maa5",
+    "m": "setting up a carpentry frame"
+   },
+   {
+    "w": "祭祀",
+    "py": "jìsì",
+    "jp": "zai3 zi6",
+    "m": "making offerings to ancestors and gods"
+   },
+   {
+    "w": "塑繪",
+    "py": "sùhuì",
+    "jp": "sou3 kui2",
+    "m": "sculpting or painting images of deities"
+   },
+   {
+    "w": "開光",
+    "py": "kāiguāng",
+    "jp": "hoi1 gwong1",
+    "m": "consecrating a statue or shrine"
+   },
+   {
+    "w": "出行",
+    "py": "chūxíng",
+    "jp": "ceot1 hang4",
+    "m": "setting out on a journey"
+   }
+  ],
+  "ji": [
+   {
+    "w": "作竈",
+    "py": "zuòzào",
+    "jp": "zok3 zou3",
+    "m": "building a stove"
+   },
+   {
+    "w": "安門",
+    "py": "ānmén",
+    "jp": "on1 mun4",
+    "m": "hanging a door"
+   },
+   {
+    "w": "造橋",
+    "py": "zàoqiáo",
+    "jp": "zou6 kiu4",
+    "m": "building a bridge"
+   },
+   {
+    "w": "開市",
+    "py": "kāishì",
+    "jp": "hoi1 si5",
+    "m": "opening a business"
+   }
+  ]
+ }
+}
