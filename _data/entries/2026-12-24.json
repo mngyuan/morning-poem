@@ -1,0 +1,165 @@
+{
+ "date": "2026-12-24",
+ "kind": "poem",
+ "en": {
+  "type": "poem",
+  "title": "Christmas Eve: My Mother Dressing",
+  "author": "Toi Derricotte",
+  "year": "1989",
+  "source": "Poetry Foundation",
+  "url": "https://www.poetryfoundation.org/poems/42873/christmas-eve-my-mother-dressing",
+  "text": null,
+  "part": null,
+  "quote": "once a year she put it on like a costume,",
+  "note": "Once a year, on Christmas Eve, Derricotte's mother gets ready to go out, and the child watches the whole ritual at the mirror: heirloom hairpins, heavy makeup, a pressed dress. The poem is clear-eyed about what that beauty costs, the hands it borrows from housework and the harsh self-scrutiny under it, and it ends not in judgment but in a small act of help. It belongs to exactly these hours, when someone you love is getting ready for the evening, and on a grey, mild Christmas Eve in London it is a reminder that the holiday is also a kind of work. Derricotte, born in 1941, co-founded Cave Canem, the organisation for African American poets, and the poem comes from her 1989 collection Captivity."
+ },
+ "ja": {
+  "type": "poem",
+  "title": "[[{蕪村句集|ぶそんくしゅう}|0]]",
+  "author": "{与謝|よさ}{蕪村|ぶそん} · Yosa Buson",
+  "year": "1784",
+  "source": "Kigosai BASE (Buson Kushū by season word, under 寒し)",
+  "url": "https://kigosai.sub.jp/bs/?page_id=25582",
+  "lines": [
+   "[[{皿|さら}|1]]を[[{蹈|ふむ}|2]]",
+   "[[{鼠|ねずみ}|3]]の[[{音|おと}|4]]の",
+   "[[さむさ|5]][[{哉|かな}|6]]"
+  ],
+  "translation": "A mouse treads / across a plate: the sound / of the cold.",
+  "grammar": "{蹈|ふむ} is an old kanji for {踏|ふ}む, \"to step on\", written here with no kana after it. {皿|さら}を{蹈|ふむ}{鼠|ねずみ} is a noun-modifying clause, \"the mouse that steps on a plate\", and the chain of の makes \"the coldness of the sound of that mouse\". {哉|かな} is a cutting word (kireji) of exclamation at the end, like modern 〜なあ.",
+  "vocab": [
+   {
+    "w": "蕪村句集",
+    "r": "ぶそんくしゅう",
+    "m": "Buson Kushū, the collected haiku of Buson ({句集|くしゅう}: haiku collection)"
+   },
+   {
+    "w": "皿",
+    "r": "さら",
+    "m": "plate, dish"
+   },
+   {
+    "w": "蹈",
+    "r": "ふむ",
+    "m": "to step on, to tread; an old way of writing {踏|ふ}む"
+   },
+   {
+    "w": "鼠",
+    "r": "ねずみ",
+    "m": "mouse, rat"
+   },
+   {
+    "w": "音",
+    "r": "おと",
+    "m": "sound"
+   },
+   {
+    "w": "さむさ",
+    "r": "さむさ",
+    "m": "coldness, the cold (from {寒|さむ}い); written in kana here. A winter season word"
+   },
+   {
+    "w": "哉",
+    "r": "かな",
+    "m": "classical exclamation at the end of a haiku, roughly \"how ...!\""
+   }
+  ],
+  "note": "Buson hears the cold rather than feels it: in a still winter house at night, the tiny clink of a mouse crossing a plate. The Kigosai saijiki lists it under the winter season word {寒|さむ}し in its arrangement of Buson Kushū, the collection compiled by Takai Kitō with a postscript dated 1784. On Christmas Eve, when in the old American poem not even a mouse is stirring, here is one that is, and with London grey and mild today, the cold can stay inside the poem."
+ },
+ "history": {
+  "year": "1777",
+  "text": "James Cook sighted an atoll on Christmas Eve, the island now called Kiritimati. Polynesians had used it centuries earlier; in 1957–62 Britain and the US exploded nuclear bombs over it, usually without evacuating its residents.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kiritimati"
+ },
+ "huangli": {
+  "year": {
+   "w": "丙午年",
+   "py": "bǐngwǔnián",
+   "jp": "bing2 ng5 nin4",
+   "m": "Fire Horse year in the 60-year cycle"
+  },
+  "date": {
+   "w": "冬月十六",
+   "py": "dōngyuèshíliù",
+   "jp": "dung1 jyut6 sap6 luk6",
+   "m": "16th day of the 11th lunar month"
+  },
+  "day": {
+   "w": "壬申日",
+   "py": "rénshēnrì",
+   "jp": "jam4 san1 jat6",
+   "m": "Water Monkey day in the 60-day cycle"
+  },
+  "term": {
+   "w": "冬至",
+   "py": "dōngzhì",
+   "jp": "dung1 zi3",
+   "m": "Winter Solstice, the solar term since 22 Dec"
+  },
+  "yi": [
+   {
+    "w": "嫁娶",
+    "py": "jiàqǔ",
+    "jp": "gaa3 ceoi2",
+    "m": "weddings"
+   },
+   {
+    "w": "祭祀",
+    "py": "jìsì",
+    "jp": "zai3 zi6",
+    "m": "making offerings to ancestors and gods"
+   },
+   {
+    "w": "祈福",
+    "py": "qífú",
+    "jp": "kei4 fuk1",
+    "m": "praying for blessings"
+   },
+   {
+    "w": "求嗣",
+    "py": "qiúsì",
+    "jp": "kau4 zi6",
+    "m": "praying for children"
+   },
+   {
+    "w": "開光",
+    "py": "kāiguāng",
+    "jp": "hoi1 gwong1",
+    "m": "consecrating a statue or shrine"
+   },
+   {
+    "w": "出行",
+    "py": "chūxíng",
+    "jp": "ceot1 hang4",
+    "m": "setting out on a journey"
+   }
+  ],
+  "ji": [
+   {
+    "w": "伐木",
+    "py": "fámù",
+    "jp": "fat6 muk6",
+    "m": "felling trees"
+   },
+   {
+    "w": "作梁",
+    "py": "zuòliáng",
+    "jp": "zok3 loeng4",
+    "m": "making beams"
+   },
+   {
+    "w": "動土",
+    "py": "dòngtǔ",
+    "jp": "dung6 tou2",
+    "m": "breaking ground"
+   },
+   {
+    "w": "安牀",
+    "py": "ānchuáng",
+    "jp": "on1 cong4",
+    "m": "setting up a bed"
+   }
+  ]
+ }
+}
