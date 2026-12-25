@@ -1,0 +1,182 @@
+{
+ "date": "2026-12-25",
+ "kind": "poem",
+ "en": {
+  "type": "poem",
+  "title": "Christmas, 1970",
+  "author": "Sandra M. Castillo",
+  "year": "2002",
+  "source": "Poetry Foundation",
+  "url": "https://www.poetryfoundation.org/poems/53741/christmas-1970",
+  "text": null,
+  "part": null,
+  "quote": "We assemble the silver tree, / our translated lives,",
+  "note": "Sandra M. Castillo was born in Havana in 1962, and her family left for Miami in 1970 on one of the last Freedom Flights; this poem, from her 2002 collection My Father Sings, to My Embarrassment, remembers their first Christmas in the new country. It works through the small objects of that winter, a silver tree, a Red Cross box kept for years, a photograph that no longer exists, and lets each one carry the weight of what was left behind. Most of the grief is the mother's, and the poem is honest about how a child can watch it without yet understanding it. On a Christmas morning that is mild and wet rather than white, it is a reminder that for many families the day is also about the people and places missing from the table."
+ },
+ "ja": {
+  "type": "poem",
+  "title": "[[{冬|ふゆ}|0]]",
+  "author": "{良寛|りょうかん} · Ryōkan",
+  "year": "before 1831",
+  "source": "Yamatouta (Ryōkan selection, asahi-net.or.jp, winter section)",
+  "url": "https://www.asahi-net.or.jp/~sg2h-ymst/yamatouta/sennin/ryoukan.html",
+  "lines": [
+   "{水|みず}や[[{汲|く}まむ|1]]",
+   "[[{薪|たきぎ}|2]]や[[{伐|こ}らむ|3]]",
+   "[[{菜|な}|4]]や[[{摘|つ}まむ|5]]",
+   "[[{朝|あさ}|6]]の[[{時雨|しぐれ}|7]]の",
+   "[[{降|ふ}らぬ|8]][[その{間|ま}に|9]]"
+  ],
+  "translation": "Shall I draw water, / or cut firewood, / or pick greens, / in the gap while the morning's / winter showers hold off?",
+  "grammar": "{汲|く}まむ, {伐|こ}らむ and {摘|つ}まむ end in the classical volitional む, \"shall I…?\" (modern {汲|く}もう, {切|き}ろう, {摘|つ}もう), and や turns each into a question: {水|みず}や{汲|く}まむ is about {水|みず}を{汲|く}もうか. {伐|こ}る is an old verb for cutting wood, and ぬ in {降|ふ}らぬ is the classical negative, modern {降|ふ}らない.",
+  "vocab": [
+   {
+    "w": "冬",
+    "r": "ふゆ",
+    "m": "winter (the section this poem comes from)"
+   },
+   {
+    "w": "汲む",
+    "r": "くむ",
+    "m": "to draw (water). {汲|く}まむ: \"shall I draw?\""
+   },
+   {
+    "w": "薪",
+    "r": "たきぎ",
+    "m": "firewood"
+   },
+   {
+    "w": "伐る",
+    "r": "こる",
+    "m": "to cut (trees or wood), an old verb. {伐|こ}らむ: \"shall I cut?\""
+   },
+   {
+    "w": "菜",
+    "r": "な",
+    "m": "greens, leafy vegetables"
+   },
+   {
+    "w": "摘む",
+    "r": "つむ",
+    "m": "to pick (leaves, flowers)"
+   },
+   {
+    "w": "朝",
+    "r": "あさ",
+    "m": "morning"
+   },
+   {
+    "w": "時雨",
+    "r": "しぐれ",
+    "m": "a passing shower of late autumn and early winter"
+   },
+   {
+    "w": "降る",
+    "r": "ふる",
+    "m": "to fall (of rain or snow). {降|ふ}らぬ = {降|ふ}らない"
+   },
+   {
+    "w": "その間に",
+    "r": "そのまに",
+    "m": "in that interval, while ({間|ま}: a gap, a pause)"
+   }
+  ],
+  "note": "Ryōkan (1758–1831) was a Sōtō Zen monk from Echigo, now Niigata, who from about 1804 lived alone in the Gokō-an hermitage on Mount Kugami. In this winter poem the whole morning is a short list of chores, water, firewood, greens, to be fitted into the pause between showers. On a mild, wet Christmas morning in London, a few days into the {冬至|とうじ} solar term, it is a small, practical poem about getting the day's work done between the rain."
+ },
+ "history": {
+  "year": "1831",
+  "text": "Up to 60,000 enslaved Jamaicans, led by Baptist deacon Samuel Sharpe, began a Christmas strike for wages. Abolition is usually credited to Westminster, but historians say this rising, and the planters' brutal reprisals, hastened it.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Baptist_War"
+ },
+ "huangli": {
+  "year": {
+   "w": "丙午年",
+   "py": "bǐngwǔnián",
+   "jp": "bing2 ng5 nin4",
+   "m": "Fire Horse year in the 60-year cycle"
+  },
+  "date": {
+   "w": "冬月十七",
+   "py": "dōngyuèshíqī",
+   "jp": "dung1 jyut6 sap6 cat1",
+   "m": "17th day of the 11th lunar month"
+  },
+  "day": {
+   "w": "癸酉日",
+   "py": "guǐyǒurì",
+   "jp": "gwai3 jau5 jat6",
+   "m": "Water Rooster day in the 60-day cycle"
+  },
+  "term": {
+   "w": "冬至",
+   "py": "dōngzhì",
+   "jp": "dung1 zi3",
+   "m": "Winter Solstice, the solar term since 22 Dec"
+  },
+  "yi": [
+   {
+    "w": "祭祀",
+    "py": "jìsì",
+    "jp": "zai3 zi6",
+    "m": "making offerings to ancestors and gods"
+   },
+   {
+    "w": "沐浴",
+    "py": "mùyù",
+    "jp": "muk6 juk6",
+    "m": "bathing"
+   },
+   {
+    "w": "理髮",
+    "py": "lǐfà",
+    "jp": "lei5 faat3",
+    "m": "having a haircut"
+   },
+   {
+    "w": "納財",
+    "py": "nàcái",
+    "jp": "naap6 coi4",
+    "m": "bringing in money"
+   },
+   {
+    "w": "進人口",
+    "py": "jìnrénkǒu",
+    "jp": "zeon3 jan4 hau2",
+    "m": "taking someone into the household"
+   },
+   {
+    "w": "栽種",
+    "py": "zāizhòng",
+    "jp": "zoi1 zung3",
+    "m": "planting"
+   }
+  ],
+  "ji": [
+   {
+    "w": "會親友",
+    "py": "huìqīnyǒu",
+    "jp": "wui6 can1 jau5",
+    "m": "seeing relatives and friends"
+   },
+   {
+    "w": "安葬",
+    "py": "ānzàng",
+    "jp": "on1 zong3",
+    "m": "burials"
+   },
+   {
+    "w": "入宅",
+    "py": "rùzhái",
+    "jp": "jap6 zaak6",
+    "m": "moving into a new home"
+   },
+   {
+    "w": "移徙",
+    "py": "yíxǐ",
+    "jp": "ji4 saai2",
+    "m": "moving house"
+   }
+  ]
+ }
+}
