@@ -1,0 +1,170 @@
+{
+ "date": "2026-12-26",
+ "kind": "poem",
+ "en": {
+  "type": "poem",
+  "title": "The Gift",
+  "author": "Li-Young Lee",
+  "year": "1986",
+  "source": "Poetry Foundation",
+  "url": "https://www.poetryfoundation.org/poems/43010/the-gift-56d221adc12b8",
+  "text": null,
+  "part": null,
+  "quote": "I did what a child does / when he's given something to keep.",
+  "note": "A boy watches his father's face instead of the blade while a splinter comes out of his palm, and years later the grown son bends over his wife's hand and finds he is doing the same gentle work. The poem folds those two afternoons together until it is hard to say who is giving what to whom. Boxing Day takes its name from the gifts passed on once Christmas is over, and this is a quiet answer to what a gift actually is: attention and care, something held onto for life. It comes from Rose (1986), Lee's first book; he was born in Jakarta to Chinese exiles, his father had been Mao's personal physician and spent a year as a political prisoner in Indonesia, and the family reached the US in 1964, where his father became a Presbyterian minister in Pennsylvania."
+ },
+ "ja": {
+  "type": "poem",
+  "title": "[[{野|の}ざらし{紀行|きこう}|0]]",
+  "author": "{松尾|まつお}{芭蕉|ばしょう} · Matsuo Bashō",
+  "year": "1684",
+  "source": "Yamatouta (Bashō selection, asahi-net.or.jp)",
+  "url": "https://www.asahi-net.or.jp/~SG2H-YMST/yamatouta/sennin/basyou.html",
+  "lines": [
+   "[[{年|とし}|1]][[{暮|く}れぬ|2]]",
+   "[[{笠|かさ}|3]][[きて|4]][[{草鞋|わらじ}|5]]",
+   "[[はき|6]][[ながら|7]]"
+  ],
+  "translation": "The year has ended / and here I am in my straw hat, / still in my straw sandals.",
+  "grammar": "Here ぬ marks something completed, not the negative: {暮|く}れぬ means {暮|く}れてしまった, \"has come to an end\". {笠|かさ}きて uses {着|き}る for putting on a hat, an old usage; today you would say {笠|かさ}をかぶって. ながら after はき means \"while still wearing\".",
+  "vocab": [
+   {
+    "w": "野ざらし紀行",
+    "r": "のざらしきこう",
+    "m": "Nozarashi Kikō, Bashō's travel journal of his 1684–85 journey; {野|の}ざらし is a skull left bleaching in a field, {紀行|きこう} a travel journal"
+   },
+   {
+    "w": "年",
+    "r": "とし",
+    "m": "year"
+   },
+   {
+    "w": "暮れる",
+    "r": "くれる",
+    "m": "to end, to grow dark; {年|とし}が{暮|く}れる: the year draws to a close"
+   },
+   {
+    "w": "笠",
+    "r": "かさ",
+    "m": "a wide hat of woven straw or bamboo, worn by travellers"
+   },
+   {
+    "w": "着る",
+    "r": "きる",
+    "m": "to put on, to wear (written in kana here)"
+   },
+   {
+    "w": "草鞋",
+    "r": "わらじ",
+    "m": "straw sandals, tied on with cords"
+   },
+   {
+    "w": "履く",
+    "r": "はく",
+    "m": "to put on or wear (on the feet)"
+   },
+   {
+    "w": "ながら",
+    "r": "ながら",
+    "m": "while, still (doing)"
+   }
+  ],
+  "note": "From Nozarashi Kikō, the journal of the journey Bashō began in the autumn of 1684; its headnote says he untied his sandals in one place and threw down his staff in another, and the year ran out while he was still sleeping on the road. By that year's end he had come back to his hometown of Iga. On Boxing Day, with so many people on trains and roads between relatives, it is a year-end haiku for anyone not quite unpacked; the Shiki snow thread stays paused while London is this mild."
+ },
+ "history": {
+  "year": "2004",
+  "text": "The Indian Ocean tsunami struck on Boxing Day 2004. In Sri Lanka, a ban on rebuilding by the shore moved fishing families inland, while hotels were exempted and got priority in new \"tourism zones\".",
+  "source": "Chazen Web Journal, Columbia Business School",
+  "url": "https://business.columbia.edu/sites/default/files-efs/pubfiles/2525/Land%20Reform%20in%20Posttsunami%20Sri%20Lanka_v02.pdf"
+ },
+ "huangli": {
+  "year": {
+   "w": "丙午年",
+   "py": "bǐngwǔnián",
+   "jp": "bing2 ng5 nin4",
+   "m": "Fire Horse year in the 60-year cycle"
+  },
+  "date": {
+   "w": "冬月十八",
+   "py": "dōngyuèshíbā",
+   "jp": "dung1 jyut6 sap6 baat3",
+   "m": "18th day of the 11th lunar month"
+  },
+  "day": {
+   "w": "甲戌日",
+   "py": "jiǎxūrì",
+   "jp": "gaap3 seot1 jat6",
+   "m": "Wood Dog day in the 60-day cycle"
+  },
+  "term": {
+   "w": "冬至",
+   "py": "dōngzhì",
+   "jp": "dung1 zi3",
+   "m": "Winter Solstice, the solar term since 22 Dec"
+  },
+  "yi": [
+   {
+    "w": "納采",
+    "py": "nàcǎi",
+    "jp": "naap6 coi2",
+    "m": "sending betrothal gifts"
+   },
+   {
+    "w": "訂盟",
+    "py": "dìngméng",
+    "jp": "ding6 mang4",
+    "m": "making a formal agreement or engagement"
+   },
+   {
+    "w": "祭祀",
+    "py": "jìsì",
+    "jp": "zai3 zi6",
+    "m": "making offerings to ancestors and gods"
+   },
+   {
+    "w": "祈福",
+    "py": "qífú",
+    "jp": "kei4 fuk1",
+    "m": "praying for blessings"
+   },
+   {
+    "w": "求嗣",
+    "py": "qiúsì",
+    "jp": "kau4 zi6",
+    "m": "praying for children"
+   },
+   {
+    "w": "塑繪",
+    "py": "sùhuì",
+    "jp": "sou3 kui2",
+    "m": "sculpting or painting images of deities"
+   }
+  ],
+  "ji": [
+   {
+    "w": "嫁娶",
+    "py": "jiàqǔ",
+    "jp": "gaa3 ceoi2",
+    "m": "weddings"
+   },
+   {
+    "w": "開市",
+    "py": "kāishì",
+    "jp": "hoi1 si5",
+    "m": "opening a business"
+   },
+   {
+    "w": "出火",
+    "py": "chūhuǒ",
+    "jp": "ceot1 fo2",
+    "m": "moving the household shrine out"
+   },
+   {
+    "w": "進人口",
+    "py": "jìnrénkǒu",
+    "jp": "zeon3 jan4 hau2",
+    "m": "taking someone into the household"
+   }
+  ]
+ }
+}
