@@ -1,0 +1,160 @@
+{
+ "date": "2026-12-27",
+ "kind": "poem",
+ "en": {
+  "type": "poem",
+  "title": "Enough Music",
+  "author": "Dorianne Laux",
+  "year": "1994",
+  "source": "Poetry Foundation",
+  "url": "https://www.poetryfoundation.org/poems/58676/enough-music",
+  "text": null,
+  "part": null,
+  "quote": "Maybe it's what we don't say / that saves us.",
+  "note": "Nine lines about the silence that settles in a car on a long drive, after the talking and the music have both run their course. Laux makes that silence into something physical, moving back and forth between two people, and then lets the last line turn a small observation into a quiet claim about how people hold on to each other. It comes from her first collection, What We Carry (1994), a finalist for the National Book Critics Circle Award. It suits 27 December, a Sunday when many people are on the road home from Christmas, and the almanac even marks today as good for setting out on a journey."
+ },
+ "ja": {
+  "type": "poem",
+  "title": "[[{鬼城句集|きじょうくしゅう}|0]]",
+  "author": "{村上|むらかみ}{鬼城|きじょう} · Murakami Kijō",
+  "year": "1917",
+  "source": "Haiku Textbook (Kijō kushū, 1917)",
+  "url": "https://haiku-textbook.com/fuyubachino/",
+  "lines": [
+   "[[{冬蜂|ふゆばち}|1]]の",
+   "[[{死|し}にどころ|2]][[なく|3]]",
+   "[[{歩|ある}き|4]][[けり|5]]"
+  ],
+  "translation": "A winter bee / with no place to die / keeps on walking.",
+  "grammar": "{歩|ある}きけり adds the classical ending けり, which marks a moment of noticing or feeling, roughly modern {歩|ある}いているなあ. なく is the adverb form of ない, so {死|し}にどころなく means \"without a place to die\" (modern {死|し}ぬ{場所|ばしょ}もなく).",
+  "vocab": [
+   {
+    "w": "鬼城句集",
+    "r": "きじょうくしゅう",
+    "m": "Kijō's Collected Haiku, his first collection (1917)"
+   },
+   {
+    "w": "冬蜂",
+    "r": "ふゆばち",
+    "m": "a winter bee, one still alive and slow in the cold; a winter season word ({冬|ふゆ} winter + {蜂|はち} bee)"
+   },
+   {
+    "w": "死にどころ",
+    "r": "しにどころ",
+    "m": "a place to die ({死|し}ぬ to die + ところ place)"
+   },
+   {
+    "w": "ない",
+    "r": "ない",
+    "m": "there is no…; here the form なく, \"without\""
+   },
+   {
+    "w": "歩く",
+    "r": "あるく",
+    "m": "to walk"
+   },
+   {
+    "w": "けり",
+    "r": "けり",
+    "m": "classical ending for something noticed or felt"
+   }
+  ],
+  "note": "From {鬼城句集|きじょうくしゅう} (1917); one reference dates the haiku to about 1915. Murakami Kijō lost his hearing at 18, gave up hope of a soldier's career and worked as a legal scrivener in Takasaki, raising a large family in poverty, and his haiku often take the side of weak creatures. On a chilly, bright Sunday in the slack days between Christmas and New Year, with the {冬至|とうじ} sun still low, this bee wandering in it feels close."
+ },
+ "history": {
+  "year": "1949",
+  "text": "The Netherlands transferred sovereignty to Indonesia after four years of war. The price of recognition: Indonesia assumed about ƒ4.5 billion of colonial debt, which Indonesians saw as partly paying for Dutch military action against them.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Dutch%E2%80%93Indonesian_Round_Table_Conference"
+ },
+ "huangli": {
+  "year": {
+   "w": "丙午年",
+   "py": "bǐngwǔnián",
+   "jp": "bing2 ng5 nin4",
+   "m": "Fire Horse year in the 60-year cycle"
+  },
+  "date": {
+   "w": "冬月十九",
+   "py": "dōngyuèshíjiǔ",
+   "jp": "dung1 jyut6 sap1 gau1",
+   "m": "19th day of the 11th lunar month"
+  },
+  "day": {
+   "w": "乙亥日",
+   "py": "yǐhàirì",
+   "jp": "jyut6 hoi6 jat6",
+   "m": "Wood Pig day in the 60-day cycle"
+  },
+  "term": {
+   "w": "冬至",
+   "py": "dōngzhì",
+   "jp": "dung1 zi3",
+   "m": "Winter Solstice, the solar term since 22 Dec"
+  },
+  "yi": [
+   {
+    "w": "入宅",
+    "py": "rùzhái",
+    "jp": "jap6 zaak6",
+    "m": "moving into a new home"
+   },
+   {
+    "w": "移徙",
+    "py": "yíxǐ",
+    "jp": "ji4 saai2",
+    "m": "moving house"
+   },
+   {
+    "w": "出行",
+    "py": "chūxíng",
+    "jp": "ceot1 hang4",
+    "m": "setting out on a journey"
+   },
+   {
+    "w": "進人口",
+    "py": "jìnrénkǒu",
+    "jp": "zeon3 jan4 hau2",
+    "m": "taking someone into the household"
+   },
+   {
+    "w": "修造",
+    "py": "xiūzào",
+    "jp": "sau1 zou6",
+    "m": "building and repairs"
+   },
+   {
+    "w": "動土",
+    "py": "dòngtǔ",
+    "jp": "dung6 tou2",
+    "m": "breaking ground"
+   }
+  ],
+  "ji": [
+   {
+    "w": "嫁娶",
+    "py": "jiàqǔ",
+    "jp": "gaa3 ceoi2",
+    "m": "weddings"
+   },
+   {
+    "w": "開市",
+    "py": "kāishì",
+    "jp": "hoi1 si5",
+    "m": "opening a business"
+   },
+   {
+    "w": "安牀",
+    "py": "ānchuáng",
+    "jp": "on1 cong4",
+    "m": "setting up a bed"
+   },
+   {
+    "w": "栽種",
+    "py": "zāizhòng",
+    "jp": "zoi1 zung3",
+    "m": "planting"
+   }
+  ]
+ }
+}
