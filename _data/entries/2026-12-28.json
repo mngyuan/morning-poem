@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-28",
+ "kind": "poem",
+ "en": {
+  "type": "poem",
+  "title": "Failing and Flying",
+  "author": "Jack Gilbert",
+  "year": "2005",
+  "source": "Poets.org",
+  "url": "https://poets.org/poem/failing-and-flying",
+  "text": null,
+  "part": null,
+  "quote": "Everyone forgets that Icarus also flew.",
+  "note": "Gilbert starts with the half of the Icarus story everyone leaves out, then turns it on a marriage that has ended, refusing the onlookers' verdict that it was simply a failure. In the middle he remembers that marriage plainly and bodily, a summer on an island and a woman walking back up a hot, stony field from her swim, and the memory does the arguing for him. It suits these slack, windy days between Christmas and New Year, when it is tempting to tally the year by what fell apart. Gilbert (1925–2012) received the National Book Critics Circle Award and a Lannan Literary Award; this poem comes from Refusing Heaven (2005)."
+ },
+ "ja": {
+  "type": "poem",
+  "title": "[[{澄江堂|ちょうこうどう}{句集|くしゅう}|0]]",
+  "author": "{芥川|あくたがわ}{龍之介|りゅうのすけ} · Akutagawa Ryūnosuke",
+  "year": "c. 1917",
+  "source": "JapanKnowledge (Haijin Meyasuchō essay on Akutagawa's haiku)",
+  "url": "https://japanknowledge.com/articles/meyasucho/08.html",
+  "lines": [
+   "[[{木|こ}がらし|1]][[や|2]]",
+   "[[{目刺|めざし}|3]]に[[のこる|4]]",
+   "[[{海|うみ}|5]]の[[いろ|6]]"
+  ],
+  "translation": "Winter wind— / in the dried sardines, what is left / of the colour of the sea",
+  "grammar": "や is a kireji, a cutting word that makes a pause after {木|こ}がらし, the cold wind that strips the trees (also written {木枯|こが}らし or {凩|こがらし}). のこる and いろ are simply {残|のこ}る and {色|いろ} written in kana, and {目刺|めざし} is usually written {目刺|めざ}し today.",
+  "vocab": [
+   {
+    "w": "澄江堂句集",
+    "r": "ちょうこうどうくしゅう",
+    "m": "Chōkōdō Kushū, Akutagawa's own selection of 77 haiku ({澄江堂|ちょうこうどう} was one of his pen names; {句集|くしゅう} = haiku collection)"
+   },
+   {
+    "w": "木がらし",
+    "r": "こがらし",
+    "m": "the cold, tree-stripping wind of early winter (木枯らし, 凩)"
+   },
+   {
+    "w": "や",
+    "r": "や",
+    "m": "cutting word (kireji): a pause, like a dash"
+   },
+   {
+    "w": "目刺",
+    "r": "めざし",
+    "m": "dried sardines, skewered through the eyes ({目|め} eye + {刺|さ}す to pierce)"
+   },
+   {
+    "w": "のこる",
+    "r": "のこる",
+    "m": "to remain, to be left ({残|のこ}る)"
+   },
+   {
+    "w": "海",
+    "r": "うみ",
+    "m": "the sea"
+   },
+   {
+    "w": "いろ",
+    "r": "いろ",
+    "m": "colour ({色|いろ})"
+   }
+  ],
+  "note": "Better known as a short-story writer, Akutagawa also wrote haiku and chose 77 of them for Chōkōdō Kushū, printed in 1927; Haiku Textbook dates this one to about 1917 and links it to a Nagasaki acquaintance who sent him dried sardines. On a windy Monday in the quiet days between Christmas and New Year, when meals come from whatever is in the cupboard, it finds the whole winter sea in a strip of dried fish. The Shiki snow thread is paused until a properly wintry day."
+ },
+ "history": {
+  "year": "1836",
+  "text": "Governor Hindmarsh proclaimed South Australia at Glenelg. Its founding Letters Patent protected Aboriginal people's rights to lands they occupied, yet no treaties followed and settlers bought, leased and were granted the land anyway.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Letters_Patent_establishing_the_Province_of_South_Australia"
+ },
+ "huangli": {
+  "year": {
+   "w": "丙午年",
+   "py": "bǐngwǔnián",
+   "jp": "bing2 ng5 nin4",
+   "m": "Fire Horse year in the 60-year cycle"
+  },
+  "date": {
+   "w": "冬月二十",
+   "py": "dōngyuèèrshí",
+   "jp": "dung1 jyut6 ji6 sap6",
+   "m": "20th day of the 11th lunar month"
+  },
+  "day": {
+   "w": "丙子日",
+   "py": "bǐngzirì",
+   "jp": "bing2 zi2 jat6",
+   "m": "Fire Rat day in the 60-day cycle"
+  },
+  "term": {
+   "w": "冬至",
+   "py": "dōngzhì",
+   "jp": "dung1 zi3",
+   "m": "Winter Solstice, the solar term since 22 Dec"
+  },
+  "yi": [
+   {
+    "w": "造畜稠",
+    "py": "zàochùchóu",
+    "jp": "zou6 cuk1 cau4",
+    "m": "building pens for livestock"
+   },
+   {
+    "w": "教牛馬",
+    "py": "jiàoniúmǎ",
+    "jp": "gaau3 ngau4 maa5",
+    "m": "training oxen and horses"
+   }
+  ],
+  "ji": [
+   {
+    "w": "入宅",
+    "py": "rùzhái",
+    "jp": "jap6 zaak6",
+    "m": "moving into a new home"
+   },
+   {
+    "w": "移徙",
+    "py": "yíxǐ",
+    "jp": "ji4 saai2",
+    "m": "moving house"
+   },
+   {
+    "w": "分居",
+    "py": "fēnjū",
+    "jp": "fan1 geoi1",
+    "m": "dividing a household"
+   },
+   {
+    "w": "作竈",
+    "py": "zuòzào",
+    "jp": "zok3 zou3",
+    "m": "building a stove"
+   }
+  ]
+ }
+}
