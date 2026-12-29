@@ -1,0 +1,180 @@
+{
+ "date": "2026-12-29",
+ "kind": "news",
+ "en": {
+  "type": "news",
+  "title": "US strikes Havana, and Cuba cuts diplomatic ties",
+  "summary": [
+   "US F-35s hit a naval shipyard and a military site at the port of Havana before dawn on Monday, after months of rising tension between the two countries.",
+   "Donald Trump said the raid wiped out a Cuban drone and missile programme that threatened the US, and warned that more could follow; Cuba denies having offensive weapons and says one person was hurt.",
+   "Havana has broken off diplomatic relations and will send US diplomats home, and China and Russia have called an emergency meeting of the UN Security Council."
+  ],
+  "source": "AP (via PBS NewsHour)",
+  "url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions"
+ },
+ "ja": {
+  "type": "news",
+  "title": "アメリカがキューバを{攻撃|こうげき}",
+  "author": null,
+  "year": null,
+  "source": "NHK News Web Easy",
+  "url": "https://www3.nhk.or.jp/news/easy/20261228de98957/20261228de98957.html",
+  "lines": [
+   "アメリカが、キューバの[[{首都|しゅと}|1]]ハバナにある[[{軍|ぐん}|2]]の[[{施設|しせつ}|3]]を[[{攻撃|こうげき}しました|0]]。",
+   "トランプ[[{大統領|だいとうりょう}|4]]は「キューバのドローンとミサイルを[[{壊|こわ}した|5]]」と{言|い}っています。",
+   "キューバはこの{攻撃|こうげき}に{反対|はんたい}して、アメリカとの[[{国交|こっこう}|6]]をやめると[[{発表|はっぴょう}しました|7]]。",
+   "[[{国連|こくれん}|8]]は{急|いそ}いで[[{会議|かいぎ}|9]]を{開|ひら}きます。"
+  ],
+  "translation": "The United States attacked military facilities in Havana, the capital of Cuba. / President Trump says, \"We destroyed Cuba's drones and missiles.\" / Cuba opposed the attack and announced that it is ending diplomatic relations with the United States. / The United Nations will hold an urgent meeting.",
+  "grammar": "「…」と{言|い}っています puts a quotation before と and means \"is saying that…\"; the ている form shows the claim still stands. {国交|こっこう}をやめる is a plain way to say \"end diplomatic relations\"; in the news you will also see the formal word {国交断絶|こっこうだんぜつ}.",
+  "vocab": [
+   {
+    "w": "攻撃する",
+    "r": "こうげきする",
+    "m": "to attack"
+   },
+   {
+    "w": "首都",
+    "r": "しゅと",
+    "m": "capital city"
+   },
+   {
+    "w": "軍",
+    "r": "ぐん",
+    "m": "armed forces, the military"
+   },
+   {
+    "w": "施設",
+    "r": "しせつ",
+    "m": "facility, installation"
+   },
+   {
+    "w": "大統領",
+    "r": "だいとうりょう",
+    "m": "president (of a country)"
+   },
+   {
+    "w": "壊す",
+    "r": "こわす",
+    "m": "to break, to destroy"
+   },
+   {
+    "w": "国交",
+    "r": "こっこう",
+    "m": "diplomatic relations ({国|くに} country + {交|まじ}わる to mix)"
+   },
+   {
+    "w": "発表する",
+    "r": "はっぴょうする",
+    "m": "to announce"
+   },
+   {
+    "w": "国連",
+    "r": "こくれん",
+    "m": "the United Nations (short for {国際連合|こくさいれんごう})"
+   },
+   {
+    "w": "会議",
+    "r": "かいぎ",
+    "m": "meeting, conference"
+   }
+  ],
+  "note": "NHK's easy-Japanese service ran this story on the evening of 28 December, Japan time, hours after the strikes. Cuba's government has called the attack a breach of international law, and Japan's foreign ministry says the roughly 50 Japanese nationals in Cuba are unharmed. The sentences here are a fresh summary, so open the NHK page to read their own easy-Japanese version."
+ },
+ "history": {
+  "year": "1845",
+  "text": "Texas joined the United States as a slave state. Many Anglo settlers had arrived illegally: Mexico banned American immigration in 1830, but thousands crossed anyway, and by 1834 outnumbered Mexican Texans nearly four to one.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mexican_Texas"
+ },
+ "huangli": {
+  "year": {
+   "w": "丙午年",
+   "py": "bǐngwǔnián",
+   "jp": "bing2 ng5 nin4",
+   "m": "Fire Horse year in the 60-year cycle"
+  },
+  "date": {
+   "w": "冬月廿一",
+   "py": "dōngyuèniànyī",
+   "jp": "dung1 jyut6 jaa6 jat1",
+   "m": "21st day of the 11th lunar month"
+  },
+  "day": {
+   "w": "丁丑日",
+   "py": "dīngchǒurì",
+   "jp": "ding1 cau2 jat6",
+   "m": "Fire Ox day in the 60-day cycle"
+  },
+  "term": {
+   "w": "冬至",
+   "py": "dōngzhì",
+   "jp": "dung1 zi3",
+   "m": "Winter Solstice, the solar term since 22 Dec"
+  },
+  "yi": [
+   {
+    "w": "訂盟",
+    "py": "dìngméng",
+    "jp": "ding6 mang4",
+    "m": "making a formal agreement or engagement"
+   },
+   {
+    "w": "納采",
+    "py": "nàcǎi",
+    "jp": "naap6 coi2",
+    "m": "sending betrothal gifts"
+   },
+   {
+    "w": "造車器",
+    "py": "zàochēqì",
+    "jp": "zou6 ce1 hei3",
+    "m": "making carts and tools"
+   },
+   {
+    "w": "祭祀",
+    "py": "jìsì",
+    "jp": "zai3 zi6",
+    "m": "making offerings to ancestors and gods"
+   },
+   {
+    "w": "祈福",
+    "py": "qífú",
+    "jp": "kei4 fuk1",
+    "m": "praying for blessings"
+   },
+   {
+    "w": "出行",
+    "py": "chūxíng",
+    "jp": "ceot1 hang4",
+    "m": "setting out on a journey"
+   }
+  ],
+  "ji": [
+   {
+    "w": "破土",
+    "py": "pòtǔ",
+    "jp": "po3 tou2",
+    "m": "digging the ground for a grave"
+   },
+   {
+    "w": "安葬",
+    "py": "ānzàng",
+    "jp": "on1 zong3",
+    "m": "burials"
+   },
+   {
+    "w": "行喪",
+    "py": "xíngsāng",
+    "jp": "hang4 song1",
+    "m": "funeral processions"
+   },
+   {
+    "w": "開生墳",
+    "py": "kāishēngfén",
+    "jp": "hoi1 saang1 fan4",
+    "m": "building one's own tomb in advance"
+   }
+  ]
+ }
+}
