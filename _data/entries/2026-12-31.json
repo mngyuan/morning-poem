@@ -1,0 +1,160 @@
+{
+ "date": "2026-12-31",
+ "kind": "poem",
+ "en": {
+  "type": "poem",
+  "title": "blessing the boats",
+  "author": "Lucille Clifton",
+  "year": "1991",
+  "source": "Poets.org",
+  "url": "https://poets.org/poem/blessing-boats",
+  "text": null,
+  "part": null,
+  "quote": "may the tide / that is entering even now",
+  "note": "Thirteen short lower-case lines with no punctuation at all, so the whole poem runs as one breath: a blessing spoken over someone about to set out, wishing them safe passage past their fear and into what lies beyond. It asks for nothing grand, only trust and openness, which makes it a better thing to carry into a new year than any resolution. On the last day of 2026, with a cold northerly wind and showers coming down on London, it reads like a hand on the shoulder at the door. Clifton, born in Depew, New York, in 1936, traced her family back to the West African kingdom of Dahomey; the poem appeared in Quilting (1991) and later gave its name to the collection that won her the National Book Award in 2000."
+ },
+ "ja": {
+  "type": "poem",
+  "title": "[[{類題発句集|るいだいほっくしゅう}|0]]",
+  "author": "{井原|いはら}{西鶴|さいかく} · Ihara Saikaku",
+  "year": "before 1693",
+  "source": "JapanKnowledge (Nihon Kokugo Daijiten entry おおみそか, citing Ruidai Hokku Shū, 1774)",
+  "url": "https://japanknowledge.com/introduction/keyword.html?i=2302",
+  "lines": [
+   "[[{大三十日|おおみそか}|1]]",
+   "[[{定|さだめ}|2]][[なき|3]][[{世|よ}|4]]の",
+   "[[{定|さだめ}|2]][[{哉|かな}|5]]"
+  ],
+  "translation": "New Year's Eve: / in a world where nothing is fixed, / the one fixed thing.",
+  "grammar": "{定|さだめ}なき is classical for {定|さだ}めのない, \"without anything fixed, uncertain\": なき is the noun-modifying form of the old adjective なし (modern ない). {哉|かな} (often written かな) is a cutting word that ends a haiku with a sigh of feeling, like modern 〜だなあ. {定|さだめ} is written here without the okurigana め that modern spelling adds ({定|さだ}め).",
+  "vocab": [
+   {
+    "w": "類題発句集",
+    "r": "るいだいほっくしゅう",
+    "m": "Ruidai Hokku Shū, a 1774 anthology of hokku arranged by topic"
+   },
+   {
+    "w": "大三十日",
+    "r": "おおみそか",
+    "m": "New Year's Eve, the last day of the year; usually written {大晦日|おおみそか}. みそか ({三十日|みそか}) is the last day of a month"
+   },
+   {
+    "w": "定",
+    "r": "さだめ",
+    "m": "a rule, something fixed or settled; also fate (modern {定|さだ}め)"
+   },
+   {
+    "w": "なき",
+    "r": "なき",
+    "m": "without, not having (classical form of ない)"
+   },
+   {
+    "w": "世",
+    "r": "よ",
+    "m": "the world, this life"
+   },
+   {
+    "w": "哉",
+    "r": "かな",
+    "m": "\"ah!\", a cutting word that ends a haiku with feeling"
+   }
+  ],
+  "note": "Today is {大晦日|おおみそか}, and Saikaku (1642–1693), an Osaka merchant's son famous for dashing off thousands of verses in a single day and night, turns the date into a joke with an edge: nothing in this world is certain, except that the year ends today. In Edo-period towns it was also the day all debts fell due, and a dictionary note on the page reads the verse as being about that year-end settling of accounts, the subject of his stories in {世間胸算用|せけんむねさんよう}. The {寒山落木|かんざんらくぼく} thread pauses today and can be picked up in the new year."
+ },
+ "history": {
+  "year": "1999",
+  "text": "Just after noon, the US handed the last Canal Zone lands to Panama. The canal was built largely by Caribbean labourers on a racially coded \"silver roll\", paid in silver, not gold, under Jim Crow.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Gold_roll"
+ },
+ "huangli": {
+  "year": {
+   "w": "丙午年",
+   "py": "bǐngwǔnián",
+   "jp": "bing2 ng5 nin4",
+   "m": "Fire Horse year in the 60-year cycle"
+  },
+  "date": {
+   "w": "冬月廿三",
+   "py": "dōngyuèniànsān",
+   "jp": "dung1 jyut6 jaa6 saam1",
+   "m": "23rd day of the 11th lunar month"
+  },
+  "day": {
+   "w": "己卯日",
+   "py": "jǐmǎorì",
+   "jp": "gei2 maau5 jat6",
+   "m": "Earth Rabbit day in the 60-day cycle"
+  },
+  "term": {
+   "w": "冬至",
+   "py": "dōngzhì",
+   "jp": "dung1 zi3",
+   "m": "Winter Solstice, the solar term since 22 Dec"
+  },
+  "yi": [
+   {
+    "w": "祭祀",
+    "py": "jìsì",
+    "jp": "zai3 zi6",
+    "m": "making offerings to ancestors and gods"
+   },
+   {
+    "w": "平治道塗",
+    "py": "píngzhìdàotú",
+    "jp": "ping4 zi6 dou6 tou4",
+    "m": "levelling roads"
+   },
+   {
+    "w": "修墳",
+    "py": "xiūfén",
+    "jp": "sau1 fan4",
+    "m": "repairing a grave"
+   },
+   {
+    "w": "除服",
+    "py": "chúfú",
+    "jp": "ceoi4 fuk6",
+    "m": "taking off mourning clothes"
+   },
+   {
+    "w": "成服",
+    "py": "chéngfú",
+    "jp": "sing4 fuk6",
+    "m": "putting on mourning clothes"
+   },
+   {
+    "w": "餘事勿取",
+    "py": "yúshìwùqǔ",
+    "jp": "jyu4 si6 mat6 ceoi2",
+    "m": "nothing else is advised"
+   }
+  ],
+  "ji": [
+   {
+    "w": "移徙",
+    "py": "yíxǐ",
+    "jp": "ji4 saai2",
+    "m": "moving house"
+   },
+   {
+    "w": "入宅",
+    "py": "rùzhái",
+    "jp": "jap6 zaak6",
+    "m": "moving into a new home"
+   },
+   {
+    "w": "嫁娶",
+    "py": "jiàqǔ",
+    "jp": "gaa3 ceoi2",
+    "m": "weddings"
+   },
+   {
+    "w": "掘井",
+    "py": "juéjǐng",
+    "jp": "gwat6 zeng2",
+    "m": "digging a well"
+   }
+  ]
+ }
+}
