@@ -1,0 +1,166 @@
+{
+ "date": "2027-01-01",
+ "kind": "poem",
+ "en": {
+  "type": "poem",
+  "title": "New Year’s Day",
+  "author": "Kim Addonizio",
+  "year": "2000",
+  "source": "Poetry Foundation",
+  "url": "https://www.poetryfoundation.org/poems/42518/new-years-day-56d2211123c2e",
+  "text": null,
+  "part": null,
+  "quote": "The rain this morning falls / on the last of the snow",
+  "note": "Kim Addonizio, born in Washington, DC in 1954 and long based in San Francisco, is best known for wised-up, streetwise speakers, so this poem from Tell Me (2000), the collection nominated for a National Book Award, comes as a surprise: a solitary walk through wet country fields, far from the people she loves. Its thoughts drift somewhere unexpected, back to girls she once knew, and find a shared loneliness there without trying to fix it. What makes it right for the first morning of the year is that it makes no resolutions at all and asks only to be out in the weather. With Storm Eric bringing rain, wind and sleet to southern England today, it is a poem to take outdoors."
+ },
+ "ja": {
+  "type": "poem",
+  "title": "[[{寒山落木|かんざんらくぼく}|0]]",
+  "author": "{正岡|まさおか}{子規|しき} · Masaoka Shiki",
+  "year": "1892",
+  "source": "Aozora Bunko (Kanzan Rakuboku, vol. 1)",
+  "url": "https://www.aozora.gr.jp/cards/000305/files/1896.html",
+  "lines": [
+   "[[うつかりと|1]]",
+   "[[{元日|がんじつ}|2]]の[[{朝|あさ}|3]]の",
+   "[[{長寢|ながね}|4]][[{哉|かな}|5]]"
+  ],
+  "translation": "Without meaning to, / on the morning of New Year’s Day, / such a long lie-in!",
+  "grammar": "うつかり is the old spelling of うっかり: older texts wrote the small っ as a full-size つ. {寢|ね} is the old form of the kanji {寝|ね}, so {長寢|ながね} is modern {長寝|ながね}. {哉|かな} is a kireji (cutting word) that closes the poem with a sigh, like modern 〜だなあ.",
+  "vocab": [
+   {
+    "w": "寒山落木",
+    "r": "かんざんらくぼく",
+    "m": "Kanzan Rakuboku, Shiki's own haiku notebooks; literally \"cold mountain, fallen trees\""
+   },
+   {
+    "w": "うつかり",
+    "r": "うっかり",
+    "m": "carelessly, without meaning to (old spelling of うっかり)"
+   },
+   {
+    "w": "元日",
+    "r": "がんじつ",
+    "m": "New Year's Day ({元|がん} origin + {日|じつ} day)"
+   },
+   {
+    "w": "朝",
+    "r": "あさ",
+    "m": "morning"
+   },
+   {
+    "w": "長寢",
+    "r": "ながね",
+    "m": "sleeping late, a long lie-in ({長|なが}い long + {寝|ね}る sleep). Written 長寢 in old texts"
+   },
+   {
+    "w": "哉",
+    "r": "かな",
+    "m": "exclamation at the end of a haiku: \"how…!\", \"such…!\""
+   }
+  ],
+  "note": "From the New Year section of 1892 in Kanzan Rakuboku, Shiki's year-by-year notebooks, where it sits among poems of the first sunrise, the first crow and the year's first water. After all that ceremony, someone has simply overslept on the most important morning of the year. It picks up this thread after the year-end haiku of 30 December, and the very next poem in the notebook is another New Year sleeper, snoring away unaware.",
+  "thread": {
+   "name": "{寒山落木|かんざんらくぼく}",
+   "n": 5,
+   "of": null,
+   "prev": "2026-12-30"
+  }
+ },
+ "history": {
+  "year": "1994",
+  "text": "As NAFTA took effect, about 3,000 Zapatista insurgents, mostly Maya, seized six Chiapas towns. Their grievance was land: a 1992 amendment, driven by the trade deal, had ended Mexico's land redistribution.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Zapatista_uprising"
+ },
+ "huangli": {
+  "year": {
+   "w": "丙午年",
+   "py": "bǐngwǔnián",
+   "jp": "bing2 ng5 nin4",
+   "m": "Fire Horse year in the 60-year cycle"
+  },
+  "date": {
+   "w": "冬月廿四",
+   "py": "dōngyuèniànsì",
+   "jp": "dung1 jyut6 jaa6 sei3",
+   "m": "24th day of the 11th lunar month"
+  },
+  "day": {
+   "w": "庚辰日",
+   "py": "gēngchénrì",
+   "jp": "gang1 san4 jat6",
+   "m": "Metal Dragon day in the 60-day cycle"
+  },
+  "term": {
+   "w": "冬至",
+   "py": "dōngzhì",
+   "jp": "dung1 zi3",
+   "m": "Winter Solstice, the solar term since 22 Dec"
+  },
+  "yi": [
+   {
+    "w": "嫁娶",
+    "py": "jiàqǔ",
+    "jp": "gaa3 ceoi2",
+    "m": "weddings"
+   },
+   {
+    "w": "冠笄",
+    "py": "guànjī",
+    "jp": "gun3 gai1",
+    "m": "coming-of-age ceremonies"
+   },
+   {
+    "w": "祭祀",
+    "py": "jìsì",
+    "jp": "zai3 zi6",
+    "m": "making offerings to ancestors and gods"
+   },
+   {
+    "w": "祈福",
+    "py": "qífú",
+    "jp": "kei4 fuk1",
+    "m": "praying for blessings"
+   },
+   {
+    "w": "求嗣",
+    "py": "qiúsì",
+    "jp": "kau4 zi6",
+    "m": "praying for children"
+   },
+   {
+    "w": "雕刻",
+    "py": "diāokè",
+    "jp": "tiu1 hak1",
+    "m": "carving"
+   }
+  ],
+  "ji": [
+   {
+    "w": "開市",
+    "py": "kāishì",
+    "jp": "hoi1 si5",
+    "m": "opening a business"
+   },
+   {
+    "w": "納采",
+    "py": "nàcǎi",
+    "jp": "naap6 coi2",
+    "m": "sending betrothal gifts"
+   },
+   {
+    "w": "訂盟",
+    "py": "dìngméng",
+    "jp": "ding6 mang4",
+    "m": "making a formal agreement or engagement"
+   },
+   {
+    "w": "作竈",
+    "py": "zuòzào",
+    "jp": "zok3 zou3",
+    "m": "building a stove"
+   }
+  ]
+ }
+}
