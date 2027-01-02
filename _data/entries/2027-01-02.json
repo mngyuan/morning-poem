@@ -1,0 +1,175 @@
+{
+ "date": "2027-01-02",
+ "kind": "news",
+ "en": {
+  "type": "news",
+  "title": "US and Israel resume war on Iran, aiming at its top leaders",
+  "summary": [
+   "The US and Israel launched a new wave of air, missile and drone strikes on Iran early on Saturday, with explosions reported in Tehran, Mashhad and Isfahan, reviving the war they began last February.",
+   "US media report that Israel tried to kill Supreme Leader Mojtaba Khamenei, whose fate is unknown; Iranian media say Saeed Jalili, the former chief nuclear negotiator, was killed along with his wife and son.",
+   "Iran has answered with missile fire, and Israel has closed schools and halted nonessential work."
+  ],
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports"
+ },
+ "ja": {
+  "type": "news",
+  "title": "アメリカとイスラエル イランをまた[[{攻撃|こうげき}|0]]",
+  "author": null,
+  "year": null,
+  "source": "NHK News",
+  "url": "https://news.web.nhk/newsweb/na/nd-20270102de00308",
+  "lines": [
+   "アメリカとイスラエルが、またイランを[[{攻撃|こうげき}しました|0]]。",
+   "[[{首都|しゅと}|1]]のテヘランなど、いくつかの[[{町|まち}|2]]で[[{爆発|ばくはつ}|3]]がありました。",
+   "イランも[[{仕返|しかえ}し|4]]に、イスラエルへミサイルを[[{撃|う}ちました|5]]。",
+   "[[{去年|きょねん}|6]]{始|はじ}まった[[{戦争|せんそう}|7]]が、また[[{激|はげ}しく|8]]なっています。"
+  ],
+  "translation": "The United States and Israel have attacked Iran again. / There were explosions in several cities, including the capital, Tehran. / Iran in turn fired missiles at Israel in retaliation. / The war that began last year is growing fierce again.",
+  "grammar": "{仕返|しかえ}しに uses に to mean \"as, for the purpose of\": \"as payback\". In the news you will more often see the formal word {報復|ほうふく}. {激|はげ}しくなっています turns the い-adjective {激|はげ}しい into its く form before なる (\"become\"), and ている shows the change is still going on.",
+  "vocab": [
+   {
+    "w": "攻撃する",
+    "r": "こうげきする",
+    "m": "to attack"
+   },
+   {
+    "w": "首都",
+    "r": "しゅと",
+    "m": "capital city"
+   },
+   {
+    "w": "町",
+    "r": "まち",
+    "m": "town, city"
+   },
+   {
+    "w": "爆発",
+    "r": "ばくはつ",
+    "m": "explosion"
+   },
+   {
+    "w": "仕返し",
+    "r": "しかえし",
+    "m": "revenge, payback ({仕返|しかえ}しに: in retaliation)"
+   },
+   {
+    "w": "撃つ",
+    "r": "うつ",
+    "m": "to fire, to shoot (a gun or missile)"
+   },
+   {
+    "w": "去年",
+    "r": "きょねん",
+    "m": "last year"
+   },
+   {
+    "w": "戦争",
+    "r": "せんそう",
+    "m": "war"
+   },
+   {
+    "w": "激しい",
+    "r": "はげしい",
+    "m": "fierce, violent, intense"
+   }
+  ],
+  "note": "NHK's desk commentary on the attacks went up at 10:21 on 2 January, Japan time, in the middle of the New Year holidays. It reports that Iran announced a first wave of missile strikes on US and Israeli bases in retaliation, and warns that the fighting could widen and hit energy supplies. The link is NHK's regular news site, which is much harder than News Web Easy, so the sentences here are a fresh, simpler summary."
+ },
+ "history": {
+  "year": "1900",
+  "text": "John Hay announced the Open Door Policy, calling for equal access to China's trade, in notes sent to the powers, not to China. America's own door stayed shut: Chinese exclusion became permanent in 1902.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Open_Door_Policy"
+ },
+ "huangli": {
+  "year": {
+   "w": "丙午年",
+   "py": "bǐngwǔnián",
+   "jp": "bing2 ng5 nin4",
+   "m": "Fire Horse year in the 60-year cycle"
+  },
+  "date": {
+   "w": "冬月廿五",
+   "py": "dōngyuèniànwǔ",
+   "jp": "dung1 jyut6 jaa6 ng5",
+   "m": "25th day of the 11th lunar month"
+  },
+  "day": {
+   "w": "辛巳日",
+   "py": "xīnsìrì",
+   "jp": "san1 zi6 jat6",
+   "m": "Metal Snake day in the 60-day cycle"
+  },
+  "term": {
+   "w": "冬至",
+   "py": "dōngzhì",
+   "jp": "dung1 zi3",
+   "m": "Winter Solstice, the solar term since 22 Dec"
+  },
+  "yi": [
+   {
+    "w": "嫁娶",
+    "py": "jiàqǔ",
+    "jp": "gaa3 ceoi2",
+    "m": "weddings"
+   },
+   {
+    "w": "訂盟",
+    "py": "dìngméng",
+    "jp": "ding6 mang4",
+    "m": "making a formal agreement or engagement"
+   },
+   {
+    "w": "納采",
+    "py": "nàcǎi",
+    "jp": "naap6 coi2",
+    "m": "sending betrothal gifts"
+   },
+   {
+    "w": "祭祀",
+    "py": "jìsì",
+    "jp": "zai3 zi6",
+    "m": "making offerings to ancestors and gods"
+   },
+   {
+    "w": "祈福",
+    "py": "qífú",
+    "jp": "kei4 fuk1",
+    "m": "praying for blessings"
+   },
+   {
+    "w": "求嗣",
+    "py": "qiúsì",
+    "jp": "kau4 zi6",
+    "m": "praying for children"
+   }
+  ],
+  "ji": [
+   {
+    "w": "出行",
+    "py": "chūxíng",
+    "jp": "ceot1 hang4",
+    "m": "setting out on a journey"
+   },
+   {
+    "w": "掘井",
+    "py": "juéjǐng",
+    "jp": "gwat6 zeng2",
+    "m": "digging a well"
+   },
+   {
+    "w": "破土",
+    "py": "pòtǔ",
+    "jp": "po3 tou2",
+    "m": "digging the ground for a grave"
+   },
+   {
+    "w": "行喪",
+    "py": "xíngsāng",
+    "jp": "hang4 song1",
+    "m": "funeral processions"
+   }
+  ]
+ }
+}
